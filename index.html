@@ -89,7 +89,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     /* HIGH-PERFORMANCE SEMANTIC HERO IMAGE ARCHITECTURE */
     .ph-standard-hero {
       position: relative; 
-      min-height: 100vh; /* Changed from fixed height to min-height */
+      min-height: 100vh;
       height: auto;
       width: 100%;
       display: flex;
@@ -97,7 +97,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       justify-content: center;
       text-align: center;
       padding-top: 100px;
-      padding-bottom: 60px; /* Added padding to protect button from clipping */
+      padding-bottom: 60px;
       overflow: hidden;
       background-color: #f7faf8;
     }
@@ -121,9 +121,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
     @media (max-width: 768px) {
       .ph-standard-hero {
-        min-height: 100vh; /* Replaced height: 90vh with min-height */
-        padding-top: 120px; /* Extra breathing room for the mobile header */
-        padding-bottom: 60px; /* Ensure bottom isn't cropped */
+        min-height: 100vh;
+        padding-top: 120px;
+        padding-bottom: 60px;
       }
       .hero-gradient-overlay {
         background: linear-gradient(to bottom, rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0.98));
@@ -326,6 +326,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       margin: 0 auto;
     }
     .team-card-large {
+      display: block;
+      text-decoration: none;
       position: relative;
       flex: 1 1 0; 
       min-width: 0; 
@@ -353,7 +355,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .tc-info {
       position: absolute;
       bottom: 0; left: 0; right: 0;
-      padding: 4rem 1rem 1.5rem 1rem;
+      padding: 4rem 0.85rem 1.5rem 0.85rem;
       background: linear-gradient(to top, rgba(30,53,40,0.95), transparent);
       color: #fff;
       pointer-events: none;
@@ -362,18 +364,18 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .tc-name {
       display: block;
       font-family: 'Libre Caslon Text', serif;
-      font-size: clamp(1rem, 1.5vw, 1.25rem); 
+      font-size: clamp(0.95rem, 1.25vw, 1.2rem); 
       margin-bottom: 0.25rem;
     }
     .tc-title {
       display: block;
       font-family: 'DM Sans', sans-serif;
-      font-size: clamp(0.7rem, 1vw, 0.85rem);
+      font-size: clamp(0.68rem, 0.9vw, 0.82rem);
       text-transform: uppercase;
       letter-spacing: 0.05em;
       opacity: 0.9;
     }
-    @media (max-width: 1024px) {
+    @media (max-width: 1120px) {
       .full-width-track {
         overflow-x: auto;
         padding: 1rem 5vw 3rem 5vw;
@@ -381,7 +383,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       }
       .full-width-track::-webkit-scrollbar { display: none; }
       .team-card-large {
-        flex: 0 0 280px; 
+        flex: 0 0 265px; 
       }
     }
 
@@ -508,11 +510,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             </a>
             <a href="/cat-iv-therapy.html" class="nav-dd-item">
               <div class="nav-dd-icon"><i class="fa-solid fa-droplet"></i></div>
-              <div class="nav-dd-text"><strong>Testing & IV Therapy</strong><span>Lead: Dr. Jill Nazar, ND</span></div>
+              <div class="nav-dd-text"><strong>Testing &amp; IV Therapy</strong><span>Lead: Dr. Jill Nazar, ND</span></div>
             </a>
             <a href="/cat-acupuncture.html" class="nav-dd-item">
               <div class="nav-dd-icon"><i class="fa-solid fa-hand-sparkles"></i></div>
-              <div class="nav-dd-text"><strong>Acupuncture & TCM</strong><span>Leads: Dr. Taylor & Dr. Joseph Wei</span></div>
+              <div class="nav-dd-text"><strong>Acupuncture &amp; TCM</strong><span>Leads: Dr. Taylor &amp; Dr. Joseph Wei</span></div>
             </a>
             <a href="/cat-massage-therapy.html" class="nav-dd-item">
               <div class="nav-dd-icon"><i class="fa-solid fa-hand-holding-heart"></i></div>
@@ -520,7 +522,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             </a>
             <a href="/cat-osteopathy.html" class="nav-dd-item">
               <div class="nav-dd-icon"><i class="fa-solid fa-person-rays"></i></div>
-              <div class="nav-dd-text"><strong>Osteopathy</strong><span>Lead: Amy Lutz, MOMSc</span></div>
+              <div class="nav-dd-text"><strong>Osteopathy</strong><span>Leads: Amy Lutz &amp; Larissa Harper</span></div>
             </a>
           </div>
         </li>
@@ -620,7 +622,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="accord-item">
               <button class="accord-trigger" data-image="images/Treatments/IV%20therapy.webp" data-name="Lab Testing & IV Therapy" data-link="cat-iv-therapy.html">
                 <span class="accord-num">02</span>
-                <span class="accord-label">Lab Testing & IV Therapy</span> 
+                <span class="accord-label">Lab Testing &amp; IV Therapy</span> 
                 <span class="accord-svc-icon"><i class="fa-solid fa-droplet"></i></span>
                 <i class="fa-solid fa-plus accord-icon"></i>
               </button>
@@ -635,7 +637,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="accord-item">
               <button class="accord-trigger" data-image="images/Treatments/acupunture.webp" data-name="Acupuncture & TCM" data-link="cat-acupuncture.html">
                 <span class="accord-num">03</span>
-                <span class="accord-label">Acupuncture & TCM</span> 
+                <span class="accord-label">Acupuncture &amp; TCM</span> 
                 <span class="accord-svc-icon"><i class="fa-solid fa-hand-sparkles"></i></span>
                 <i class="fa-solid fa-plus accord-icon"></i>
               </button>
@@ -700,7 +702,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </section>
 
-  <!-- WHY CHOOSE US (Moved ABOVE the Team Section per request) -->
+  <!-- WHY CHOOSE US -->
   <section class="wcu-section">
     <div class="container">
       <div class="wcu-header">
@@ -739,7 +741,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <path d="M14 34l-2 8h24l-2-8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
             <path d="M18 34h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
           </svg>
-          <h3 class="wcu-item-title">Safety & Hygiene Standards</h3> 
+          <h3 class="wcu-item-title">Safety &amp; Hygiene Standards</h3> 
           <p class="wcu-item-text">Strict clinical protocols protect your health and safety at every visit. </p>
         </div>
       </div>
@@ -758,7 +760,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <i class="fa-solid fa-certificate wcu-cert-icon"></i>
             <div>
               <div class="wcu-cert-badge-title">Certified Practitioners</div>
-              <div class="wcu-cert-badge-sub">Licensed & Regulated</div>
+              <div class="wcu-cert-badge-sub">Licensed &amp; Regulated</div>
             </div>
           </div>
           <div class="wcu-cert-divider"></div>
@@ -781,7 +783,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <i class="fa-solid fa-heart"></i> Top-Rated Care
       </div>
       <h2>Meet Our Expert<br /><em>Calgary Practitioners</em></h2>
-      <p>Our team includes Dr. Jill Nazar, ND (<a href="/cat-naturopathic.html" class="text-link">Naturopathic Medicine</a> and <a href="/cat-iv-therapy.html" class="text-link">IV Therapy</a>), Dr. Viktoriia Taylor, DTCM, and Dr. Joseph Wei (<a href="/cat-acupuncture.html" class="text-link">Acupuncture and TCM</a>), Jianing Chen (<a href="/cat-massage-therapy.html" class="text-link">Massage Therapy</a> and <a href="/cat-acupuncture.html" class="text-link">TCM</a>), and Amy Lutz, MOMSc (<a href="/cat-osteopathy.html" class="text-link">Osteopathy</a>). Each practitioner brings years of specialized training and a compassionate, whole-person approach to care. Meet the full team on our <a href="/practitioners.html" class="text-link">Practitioners</a> page.</p>
+      <p>Our team includes Dr. Jill Nazar, ND (<a href="/cat-naturopathic.html" class="text-link">Naturopathic Medicine</a> and <a href="/cat-iv-therapy.html" class="text-link">IV Therapy</a>), Dr. Viktoriia Taylor, DTCM, and Dr. Joseph Wei (<a href="/cat-acupuncture.html" class="text-link">Acupuncture and TCM</a>), Jianing Chen (<a href="/cat-massage-therapy.html" class="text-link">Massage Therapy</a> and <a href="/cat-acupuncture.html" class="text-link">TCM</a>), and Amy Lutz, MOMSc, and Larissa Harper, MOT (<a href="/cat-osteopathy.html" class="text-link">Osteopathy</a>). Each practitioner brings years of specialized training and a compassionate, whole-person approach to care. Meet the full team on our <a href="/practitioners.html" class="text-link">Practitioners</a> page.</p>
       <a href="/practitioners.html" class="btn-ihb btn-ihb--primary">
         <span class="btn-ihb-blob"></span>
         <span class="btn-ihb-default">Meet the full team</span> 
@@ -790,41 +792,48 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
     
     <div class="full-width-track">
-      <div class="team-card-large">
+      <a href="/dr-jill-nazar.html" class="team-card-large">
         <img src="images/Practitioner%20Main%20page/Dr.%20Jill%20Nazar,%20ND.webp" alt="Dr. Jill Nazar, ND" loading="lazy" decoding="async" onerror="this.src='images/placeholder-practitioner.webp'" />
         <div class="tc-info">
           <span class="tc-name">Dr. Jill Nazar</span>
           <span class="tc-title">Naturopathic Doctor</span>
         </div>
-      </div>
-      <div class="team-card-large">
+      </a>
+      <a href="/dr-viktoriia-taylor.html" class="team-card-large">
         <img src="images/Practitioner%20Main%20page/Dr.%20Viktoriia%20Taylor,%20DTCM.webp" alt="Dr. Viktoriia Taylor, DTCM" loading="lazy" decoding="async" onerror="this.src='images/placeholder-practitioner.webp'" />
         <div class="tc-info">
           <span class="tc-name">Dr. Viktoriia Taylor</span>
           <span class="tc-title">DTCM</span>
         </div>
-      </div>
-      <div class="team-card-large">
+      </a>
+      <a href="/joseph-wei.html" class="team-card-large">
         <img src="images/Practitioner%20Main%20page/Joseph%20Wei.webp" alt="Dr. Joseph Wei" loading="lazy" decoding="async" onerror="this.src='images/placeholder-practitioner.webp'" />
         <div class="tc-info">
           <span class="tc-name">Dr. Joseph Wei</span>
           <span class="tc-title">Acupuncturist</span>
         </div>
-      </div>
-      <div class="team-card-large">
+      </a>
+      <a href="/jianing-chen.html" class="team-card-large">
         <img src="images/Practitioner%20Main%20page/Jianing%20Chen.webp" alt="Jianing Chen" loading="lazy" decoding="async" onerror="this.src='images/placeholder-practitioner.webp'" />
         <div class="tc-info">
           <span class="tc-name">Jianing Chen</span>
           <span class="tc-title">R.Ac, TCMP, RMT</span>
         </div>
-      </div>
-      <div class="team-card-large">
+      </a>
+      <a href="/amy-lutz.html" class="team-card-large">
         <img src="images/Practitioner%20Main%20page/Amy%20lutz%20Main%20page.webp" alt="Amy Lutz, MOMSc" loading="lazy" decoding="async" onerror="this.src='images/placeholder-practitioner.webp'" />
         <div class="tc-info">
           <span class="tc-name">Amy Lutz</span>
           <span class="tc-title">MOMSc</span>
         </div>
-      </div>
+      </a>
+      <a href="/larissa-harper.html" class="team-card-large">
+        <img src="images/Practitioner%20Main%20page/Larissa%20Harper.webp" alt="Larissa Harper, MOT, BSc (Kin)" loading="lazy" decoding="async" onerror="this.src='images/placeholder-practitioner.webp'" />
+        <div class="tc-info">
+          <span class="tc-name">Larissa Harper</span>
+          <span class="tc-title">MOT, BSc (Kin)</span>
+        </div>
+      </a>
     </div>
   </section>
 
@@ -1061,8 +1070,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <h3 class="sf-col-title">Services</h3>
           <ul class="sf-links">
             <li><a href="/cat-naturopathic.html">Naturopathic Medicine</a></li>
-            <li><a href="/cat-iv-therapy.html">Testing & IV Therapy</a></li>
-            <li><a href="/cat-acupuncture.html">Acupuncture & TCM</a></li>
+            <li><a href="/cat-iv-therapy.html">Testing &amp; IV Therapy</a></li>
+            <li><a href="/cat-acupuncture.html">Acupuncture &amp; TCM</a></li>
             <li><a href="/cat-massage-therapy.html">Massage Therapy</a></li>
             <li><a href="/cat-osteopathy.html">Osteopathy</a></li>
           </ul>

@@ -13,7 +13,10 @@
 
   const currentPath = window.location.pathname;
   const isHome = currentPath === '/' || currentPath.endsWith('index.html');
-  
+  const isPractitionerPage =
+    currentPath.includes('practitioners') ||
+    document.querySelector('.pd-hero') !== null;
+
   navbarElement.innerHTML = `
     <div class="container">
       <div class="navbar-inner">
@@ -21,7 +24,6 @@
         <a href="/" class="navbar-logo">
           <img src="images/Logo/logo.png" alt="VeraVita" class="logo-img logo-img--desktop"
                onerror="this.style.display='none'; var nx=this.nextElementSibling; nx.style.display='flex'; nx.nextElementSibling.style.display='inline';" />
-          <!-- UPDATED: Using full logo for mobile instead of the favicon/hand icon -->
           <img src="images/Logo/logo.png" alt="VeraVita" class="logo-img logo-img--mobile" />
           <div class="logo-icon" style="display:none;">
             <img src="images/Logo/logo.png" alt="VeraVita" style="width:100%;height:100%;object-fit:contain;" />
@@ -32,7 +34,7 @@
         <ul class="navbar-nav">
           <li><a href="/" class="nav-link ${isHome ? 'active' : ''}">Home</a></li>
           <li class="nav-dropdown">
-            <a href="#" class="nav-link ${currentPath.includes('cat-') || currentPath.includes('services') ? 'active' : ''}">Services <i class="fa-solid fa-chevron-down" style="font-size:0.6rem;opacity:0.7;margin-left:0.1rem"></i></a>
+            <a href="#" class="nav-link ${currentPath.includes('cat-') || currentPath.includes('service') ? 'active' : ''}">Services <i class="fa-solid fa-chevron-down" style="font-size:0.6rem;opacity:0.7;margin-left:0.1rem"></i></a>
             <div class="nav-dropdown-menu">
               <a href="/cat-naturopathic.html" class="nav-dd-item">
                 <div class="nav-dd-icon"><i class="fa-solid fa-leaf"></i></div>
@@ -40,24 +42,24 @@
               </a>
               <a href="/cat-iv-therapy.html" class="nav-dd-item">
                 <div class="nav-dd-icon"><i class="fa-solid fa-droplet"></i></div>
-                <div class="nav-dd-text"><strong>Testing & IV Therapy</strong><span>Lead: Dr. Jill Nazar, ND</span></div>
+                <div class="nav-dd-text"><strong>Testing &amp; IV Therapy</strong><span>Lead: Dr. Jill Nazar, ND</span></div>
               </a>
               <a href="/cat-acupuncture.html" class="nav-dd-item">
                 <div class="nav-dd-icon"><i class="fa-solid fa-hand-sparkles"></i></div>
-                <div class="nav-dd-text"><strong>Acupuncture & TCM</strong><span>Leads: Dr. Viktoriia Taylor & Dr. Joseph Wei</span></div>
+                <div class="nav-dd-text"><strong>Acupuncture &amp; TCM</strong><span>Leads: Dr. Viktoriia Taylor &amp; Dr. Joseph Wei</span></div>
               </a>
               <a href="/cat-massage-therapy.html" class="nav-dd-item">
                 <div class="nav-dd-icon"><i class="fa-solid fa-hand-holding-heart"></i></div>
-                <div class="nav-dd-text"><strong>Massage Therapy</strong><span>Lead: Jianing Chen, RMT</span></div>
+                <div class="nav-dd-text"><strong>Massage Therapy</strong><span>Leads: Jean-Wilson, Lisseth &amp; Johnvel</span></div>
               </a>
               <a href="/cat-osteopathy.html" class="nav-dd-item">
                 <div class="nav-dd-icon"><i class="fa-solid fa-person-rays"></i></div>
-                <div class="nav-dd-text"><strong>Osteopathy</strong><span>Lead: Amy Lutz, MOMSc</span></div>
+                <div class="nav-dd-text"><strong>Osteopathy</strong><span>Leads: Amy Lutz &amp; Larissa Harper</span></div>
               </a>
             </div>
           </li>
           <li><a href="/about.html" class="nav-link ${currentPath.includes('about') ? 'active' : ''}">About</a></li>
-          <li><a href="/practitioners.html" class="nav-link ${currentPath.includes('practitioners') ? 'active' : ''}">Practitioners</a></li>
+          <li><a href="/practitioners.html" class="nav-link ${isPractitionerPage ? 'active' : ''}">Practitioners</a></li>
           <li><a href="/contact.html" class="nav-link ${currentPath.includes('contact') ? 'active' : ''}">Contact</a></li>
         </ul>
 
