@@ -173,3 +173,51 @@
 .prac-card img {
   object-position: center 15% !important;
 }
+/* Legal Pages Full-Bleed Hero Layout */
+.legal-hero {
+  position: relative !important;
+  min-height: 48vh !important;
+  display: flex !important;
+  align-items: center !important;
+  padding: 8rem 0 5rem !important;
+  overflow: hidden !important;
+}
+
+.legal-hero picture {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  z-index: 0 !important;
+  pointer-events: none !important;
+}
+
+.legal-hero-bg {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center !important;
+  z-index: 0 !important;
+  display: block !important;
+}
+
+.legal-hero .page-hero-overlay {
+  position: absolute !important;
+  inset: 0 !important;
+  z-index: 1 !important;
+}
+
+.legal-hero .container-medium {
+  position: relative !important;
+  z-index: 2 !important;
+  width: 100% !important;
+}
+
+@media (max-width: 768px) {
+  .legal-hero {
+    min-height: 38vh !important;
+    padding: 6.5rem 0 3.5rem !important;
+  }
+}
