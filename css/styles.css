@@ -62,3 +62,133 @@
     padding-top: 1rem !important;
   }
 }
+/* =========================================================
+   EXACT MOBILE FIX: Meet & Greet Banner + Location Card
+   ========================================================= */
+@media (max-width: 768px) {
+  /* 1. Fix "Book your complimentary 15-minute Meet & Greet" dark card */
+  .wcu-cert-card {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 1.5rem !important;
+    padding: 1.75rem 1.35rem !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    overflow: hidden !important;
+  }
+
+  .wcu-cert-left,
+  .wcu-cert-right {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+  }
+
+  .wcu-cert-title {
+    font-size: clamp(1.35rem, 5.5vw, 1.65rem) !important;
+    line-height: 1.25 !important;
+    word-wrap: break-word !important;
+    overflow-wrap: break-word !important;
+  }
+
+  .wcu-cert-left .btn-ihb {
+    width: 100% !important;
+    justify-content: center !important;
+  }
+
+  .wcu-cert-right {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 1rem !important;
+    padding-top: 1.15rem !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.14) !important;
+  }
+
+  .wcu-cert-divider {
+    display: none !important;
+  }
+
+  /* 2. Fix "Visit VeraVita on Bannister Road SE" right-edge clipping */
+  .hp-location-section {
+    overflow-x: hidden !important;
+  }
+
+  .hp-loc-card {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 1.5rem !important;
+    padding: 1.65rem 1.2rem !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+    overflow: hidden !important;
+  }
+
+  .hp-loc-left,
+  .hp-loc-right {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  .hp-loc-desc {
+    width: 100% !important;
+    max-width: 100% !important;
+    overflow-wrap: break-word !important;
+    word-wrap: break-word !important;
+  }
+
+  .hp-loc-meta-grid {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 0.75rem !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .hp-loc-meta-item {
+    display: flex !important;
+    align-items: flex-start !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+    padding: 0.9rem 1rem !important;
+  }
+
+  .hp-loc-meta-item > div {
+    min-width: 0 !important;
+    flex: 1 1 auto !important;
+    overflow-wrap: break-word !important;
+    word-break: break-word !important;
+  }
+
+  .hp-loc-actions {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    gap: 0.75rem !important;
+  }
+
+  .hp-loc-actions .btn-ihb,
+  .hp-loc-actions .btn {
+    width: 100% !important;
+    justify-content: center !important;
+    text-align: center !important;
+  }
+
+  .hp-loc-right {
+    padding: 1.4rem 1.15rem !important;
+    margin: 0 !important;
+  }
+
+  .hp-hours-list li {
+    gap: 0.5rem !important;
+    flex-wrap: wrap !important;
+  }
+}
