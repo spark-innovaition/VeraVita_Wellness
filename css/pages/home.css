@@ -1112,3 +1112,109 @@
   .cr-art-sprig-right,
   .faq-art-sprig { opacity: 0.12; width: 170px; }
 }
+/* =========================================================
+   Mobile Homepage Overflow & CTA Card Fixes (<= 640px)
+   ========================================================= */
+@media (max-width: 640px) {
+  /* 1. Fix "Visit VeraVita on Bannister Road SE" right-edge clipping */
+  .loc-section,
+  .home-location,
+  .location-section {
+    overflow-x: hidden !important;
+  }
+
+  .loc-card,
+  .loc-shell,
+  .loc-grid,
+  .location-card,
+  .location-grid {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+    padding-left: 1.15rem !important;
+    padding-right: 1.15rem !important;
+  }
+
+  .loc-card *,
+  .location-card * {
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    overflow-wrap: break-word !important;
+    word-wrap: break-word !important;
+  }
+
+  .loc-info-item,
+  .loc-detail-card,
+  .loc-item,
+  .loc-hours-card,
+  .loc-hours {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+
+  .loc-actions,
+  .loc-btns {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    gap: 0.75rem !important;
+  }
+
+  .loc-actions .btn,
+  .loc-actions .btn-ihb,
+  .loc-btns .btn,
+  .loc-btns .btn-ihb {
+    width: 100% !important;
+    justify-content: center !important;
+    text-align: center !important;
+  }
+
+  /* 2. Fix "Ready to Begin Your Root-Cause Wellness Journey?" narrow column squeeze */
+  .sf-cta-card,
+  .footer-cta-card,
+  .cta-banner-card,
+  .home-cta-card {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center !important;
+    padding: 2rem 1.35rem !important;
+    gap: 1rem !important;
+  }
+
+  .sf-cta-icon,
+  .footer-cta-icon,
+  .cta-banner-icon {
+    margin: 0 auto 0.25rem !important;
+    flex-shrink: 0 !important;
+  }
+
+  .sf-cta-content,
+  .footer-cta-content,
+  .cta-banner-content {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .sf-cta-actions,
+  .footer-cta-actions,
+  .cta-banner-actions {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    gap: 0.75rem !important;
+  }
+
+  .sf-cta-actions a,
+  .footer-cta-actions a,
+  .cta-banner-actions a {
+    width: 100% !important;
+    justify-content: center !important;
+  }
+}
