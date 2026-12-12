@@ -19,49 +19,7 @@
 @import url('./pages/misc.css');
 @import url("pages/service.css");
 
-/* Mobile Practitioner Card Polish (practitioners.html) */
-@media (max-width: 640px) {
-  .prac-card,
-  .tcm-card,
-  .lead-prac-card {
-    padding: 1.5rem 1.15rem !important;
-    border-radius: 1.25rem !important;
-  }
 
-  .prac-photo-ring,
-  .prac-avatar,
-  .tcm-photo-ring,
-  .lead-photo-ring {
-    width: 148px !important;
-    height: 148px !important;
-    aspect-ratio: 1 / 1 !important;
-    border-radius: 50% !important;
-    overflow: hidden !important;
-    margin: 0 auto 1.1rem !important;
-    flex-shrink: 0 !important;
-  }
-
-  .prac-card img,
-  .prac-photo-ring img,
-  .prac-avatar img,
-  .tcm-photo-ring img,
-  .lead-photo-ring img {
-    width: 100% !important;
-    height: 100% !important;
-    aspect-ratio: 1 / 1 !important;
-    object-fit: cover !important;
-    object-position: 50% 18% !important;
-    border-radius: 50% !important;
-    display: block !important;
-  }
-
-  .prac-actions,
-  .tcm-actions,
-  .lead-actions {
-    gap: 0.65rem !important;
-    padding-top: 1rem !important;
-  }
-}
 /* =========================================================
    EXACT MOBILE FIX: Meet & Greet Banner + Location Card
    ========================================================= */
@@ -191,4 +149,27 @@
     gap: 0.5rem !important;
     flex-wrap: wrap !important;
   }
+}
+/* Keep Practitioner Category Pill Off Faces */
+.prac-card-badge,
+.prac-badge,
+.prac-cat-pill,
+.prac-img-badge,
+.practitioner-badge,
+.prac-photo-wrap > span,
+.prac-img-wrap > span,
+.prac-media > span {
+  top: auto !important;
+  bottom: 0.85rem !important;
+  left: 0.85rem !important;
+  right: auto !important;
+  z-index: 3 !important;
+  box-shadow: 0 4px 14px rgba(24, 43, 33, 0.16) !important;
+}
+
+.prac-photo-wrap img,
+.prac-img-wrap img,
+.prac-media img,
+.prac-card img {
+  object-position: center 15% !important;
 }
