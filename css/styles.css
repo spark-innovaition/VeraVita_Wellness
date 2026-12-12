@@ -3475,7 +3475,7 @@ ul.contact-info-list { padding: 0; margin: 0; }
 }
 .team-tooltip::after {
   content: '';
-  position: absolute top: 100%; left: 50%;
+  position: absolute; top: 100%; left: 50%;
   transform: translateX(-50%);
   border: 6px solid transparent; border-top-color: var(--dark);
 }
@@ -5389,4 +5389,523 @@ body { overflow-x: hidden; }
   .ptab-note { padding: 1rem 1.25rem; }
   .ptab-cta { padding: 2rem 1.25rem; }
   .ptab-btn { font-size: 0.8rem; padding: 0.5rem 1rem; }
+}
+
+/* =========================================================
+   BOTANICAL REDESIGN — GLOBAL NAVBAR & STICKY FOOTER
+   ========================================================= */
+
+/* Adjust desktop body offset for slim top clinical bar */
+@media (min-width: 961px) {
+  body { padding-top: 104px !important; }
+}
+
+/* ---- Navbar Shell ---- */
+.navbar {
+  padding: 0 !important;
+  background: rgba(255, 255, 255, 0.94) !important;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(114, 140, 105, 0.18) !important;
+  box-shadow: 0 4px 24px rgba(30, 53, 40, 0.05);
+}
+
+/* ---- Slim Top Clinical Info Bar (Desktop) ---- */
+.nav-topbar {
+  background: #1e3528;
+  color: rgba(255, 255, 255, 0.88);
+  font-family: var(--font-b);
+  font-size: 0.76rem;
+  letter-spacing: 0.02em;
+  max-height: 36px;
+  overflow: hidden;
+  border-bottom: 1px solid rgba(201, 169, 98, 0.28);
+  transition: max-height 0.32s ease, opacity 0.25s ease;
+}
+.navbar--scrolled .nav-topbar {
+  max-height: 0;
+  opacity: 0;
+  border-bottom-color: transparent;
+}
+.nav-topbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  height: 34px;
+}
+.nav-topbar-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: rgba(255, 255, 255, 0.86);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+.nav-topbar-item:hover { color: #e9dfc4; }
+.nav-topbar-item i { color: #c9a962; font-size: 0.72rem; }
+.nav-topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+.nav-topbar-divider {
+  width: 1px;
+  height: 12px;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* ---- Main Navbar Row ---- */
+.navbar-main {
+  padding: 0.65rem 0;
+  transition: padding 0.3s ease;
+}
+.navbar--scrolled .navbar-main {
+  padding: 0.55rem 0;
+}
+
+/* Pill Navigation Track */
+.navbar-nav {
+  background: rgba(247, 250, 248, 0.92);
+  border: 1px solid rgba(114, 140, 105, 0.28);
+  padding: 5px;
+  box-shadow: 0 2px 12px rgba(30, 53, 40, 0.04);
+}
+.nav-link {
+  font-weight: 500;
+  font-size: 0.9rem;
+  padding: 0.48rem 1.05rem;
+  color: #1e3528;
+}
+.nav-link:hover {
+  background: #eaf2ea;
+  color: #1e3528;
+}
+.nav-link.active {
+  background: #1e3528;
+  color: #ffffff;
+}
+
+/* ---- Botanical Mega-Dropdown ---- */
+.nav-dropdown-menu {
+  min-width: 360px;
+  padding: 0.75rem;
+  border-radius: 1.25rem;
+  border: 1px solid rgba(201, 169, 98, 0.42);
+  background: #ffffff;
+  box-shadow: 0 22px 54px rgba(20, 38, 28, 0.16);
+  overflow: hidden;
+}
+.nav-dd-watermark {
+  position: absolute;
+  bottom: 38px;
+  right: -12px;
+  width: 120px;
+  height: 120px;
+  opacity: 0.07;
+  pointer-events: none;
+}
+.nav-dd-item {
+  position: relative;
+  z-index: 1;
+  border-radius: 0.85rem !important;
+  padding: 0.7rem 0.85rem !important;
+  transition: background 0.22s ease, transform 0.22s ease;
+}
+.nav-dd-item:hover {
+  background: #f2f7f2 !important;
+  transform: translateX(2px);
+}
+.nav-dd-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: #eef4ee;
+  border: 1px solid rgba(114, 140, 105, 0.2);
+  color: #2b5c43;
+}
+.nav-dd-item:hover .nav-dd-icon {
+  background: #1e3528;
+  border-color: #1e3528;
+  color: #e9dfc4;
+}
+.nav-dd-text strong {
+  font-size: 0.91rem;
+  font-weight: 600;
+  color: #1e3528;
+}
+.nav-dd-text span {
+  font-size: 0.76rem;
+  color: #546559;
+}
+.nav-dd-footer {
+  position: relative;
+  z-index: 1;
+  margin-top: 0.55rem;
+  padding: 0.7rem 0.85rem 0.35rem;
+  border-top: 1px solid rgba(114, 140, 105, 0.18);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+.nav-dd-footer-link {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.3rem 0.5rem !important;
+  font-size: 0.79rem !important;
+  font-weight: 600;
+  color: #2b5c43 !important;
+}
+.nav-dd-footer-link:hover {
+  background: transparent !important;
+  text-decoration: underline;
+}
+.nav-dd-meet-pill {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.38rem 0.8rem !important;
+  border-radius: 999px !important;
+  background: #eef4ee !important;
+  border: 1px solid rgba(201, 169, 98, 0.45);
+  font-size: 0.76rem !important;
+  font-weight: 600;
+  color: #1e3528 !important;
+}
+.nav-dd-meet-pill:hover {
+  background: #1e3528 !important;
+  color: #ffffff !important;
+}
+
+/* Mobile Drawer Contact Strip (hidden on desktop) */
+.nav-mobile-meta { display: none; }
+
+/* Tablet & Mobile Navbar Breakpoint (<= 960px prevents centered pill collisions) */
+@media (max-width: 960px) {
+  body { padding-top: 66px !important; }
+  .nav-topbar { display: none; }
+  .navbar-main { padding: 0.55rem 0; }
+  .navbar .btn-ihb { display: none; }
+  .navbar-toggle { display: flex; }
+  .navbar-logo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  .logo-img--desktop { display: none; }
+  .logo-img--mobile { display: block; height: 54px; width: auto; }
+
+  .navbar-nav {
+    display: none;
+    position: static;
+    transform: none;
+    background: none;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+  }
+  .navbar-nav.open {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    position: fixed;
+    top: 65px;
+    left: 0;
+    right: 0;
+    background: #ffffff;
+    padding: 1rem 1.25rem 1.5rem;
+    border-bottom: 1px solid rgba(114, 140, 105, 0.25);
+    box-shadow: 0 18px 42px rgba(20, 38, 28, 0.14);
+    border-radius: 0 0 1.25rem 1.25rem;
+    z-index: 998;
+    max-height: calc(100vh - 65px);
+    overflow-y: auto;
+  }
+  .navbar-nav.open > li { width: 100%; }
+  .navbar-nav.open .nav-link {
+    border-radius: 0.75rem;
+    padding: 0.75rem 0.9rem;
+    font-size: 0.98rem;
+    justify-content: space-between;
+  }
+
+  .nav-dropdown-menu,
+  .nav-dropdown:hover .nav-dropdown-menu,
+  .nav-dropdown:focus-within .nav-dropdown-menu {
+    position: static !important;
+    transform: none !important;
+    opacity: 1;
+    visibility: visible;
+    min-width: 0;
+    box-shadow: none;
+    border: none;
+    border-left: 2px solid rgba(201, 169, 98, 0.55);
+    border-radius: 0;
+    background: #f8fbf8;
+    margin: 0.25rem 0 0.5rem 0.75rem;
+    padding: 0.35rem 0.5rem;
+    display: none;
+  }
+  .nav-dropdown.open .nav-dropdown-menu { display: block !important; }
+  .nav-dd-watermark { display: none; }
+  .nav-dd-icon { display: flex !important; width: 32px; height: 32px; font-size: 0.78rem; }
+  .nav-dd-item { gap: 0.7rem !important; padding: 0.55rem 0.5rem !important; }
+  .nav-dd-footer { flex-wrap: wrap; padding-top: 0.5rem; }
+
+  .nav-mobile-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-top: 0.85rem;
+    padding-top: 0.95rem;
+    border-top: 1px solid rgba(114, 140, 105, 0.18);
+    font-size: 0.83rem;
+    color: #3f4f44;
+  }
+  .nav-mobile-meta a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #1e3528;
+    font-weight: 500;
+  }
+  .nav-mobile-meta i { color: #728C69; width: 16px; text-align: center; }
+}
+
+/* =========================================================
+   BOTANICAL STICKY-REVEAL FOOTER
+   ========================================================= */
+.sf-footer {
+  height: 550px;
+}
+.sf-fixed {
+  height: 550px;
+  background:
+    linear-gradient(180deg, rgba(245, 249, 245, 0.93) 0%, rgba(235, 243, 235, 0.96) 100%),
+    url('../images/bg-hero-footer.webp') center / cover no-repeat !important;
+  border-top: 1px solid rgba(201, 169, 98, 0.38) !important;
+}
+
+/* Fallback to normal flow on tablets, phones, or short laptop screens */
+@media (max-width: 1024px), (max-height: 700px) {
+  .sf-footer { height: auto !important; clip-path: none !important; }
+  .sf-fixed { position: static !important; height: auto !important; }
+}
+
+.sf-botanical-art {
+  position: absolute;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.16;
+}
+.sf-botanical-art--left {
+  bottom: -20px;
+  left: -25px;
+  width: 270px;
+}
+.sf-botanical-art--right {
+  top: -15px;
+  right: -25px;
+  width: 260px;
+  transform: rotate(180deg);
+}
+
+.sf-body {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 2rem var(--gap) 1.5rem !important;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+/* Top Booking Callout Ribbon inside Footer */
+.sf-cta-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 1.15rem 1.75rem;
+  border-radius: 1.15rem;
+  background: linear-gradient(135deg, #1e3528 0%, #294736 100%);
+  border: 1px solid rgba(201, 169, 98, 0.42);
+  color: #ffffff;
+  box-shadow: 0 12px 30px rgba(20, 38, 28, 0.12);
+}
+.sf-cta-strip-text {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+.sf-cta-strip-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(201, 169, 98, 0.16);
+  border: 1px solid rgba(201, 169, 98, 0.4);
+  color: #e9dfc4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.sf-cta-strip-text strong {
+  display: block;
+  font-family: var(--font-h);
+  font-size: 1.2rem;
+  font-weight: 400;
+  color: #ffffff;
+  line-height: 1.2;
+}
+.sf-cta-strip-text span {
+  font-size: 0.83rem;
+  color: rgba(255, 255, 255, 0.78);
+}
+.sf-cta-strip-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-shrink: 0;
+}
+.sf-strip-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.62rem 1.35rem;
+  border-radius: 999px;
+  background: #728C69;
+  color: #ffffff;
+  font-size: 0.86rem;
+  font-weight: 600;
+  transition: background 0.25s ease, transform 0.2s ease;
+}
+.sf-strip-btn-primary:hover {
+  background: #849f7a;
+  transform: translateY(-1px);
+}
+.sf-strip-btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.6rem 1.2rem;
+  border-radius: 999px;
+  border: 1px solid rgba(233, 223, 196, 0.42);
+  color: #f3ede0;
+  font-size: 0.84rem;
+  font-weight: 500;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+.sf-strip-btn-ghost:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+}
+
+/* Footer Columns */
+.sf-top {
+  display: grid !important;
+  grid-template-columns: 1.35fr 0.85fr 1fr 1.2fr;
+  gap: 2.25rem !important;
+  align-items: start;
+}
+.sf-brand { flex: unset; }
+.sf-logo { margin-bottom: 0.85rem; }
+.sf-logo-img {
+  height: 58px;
+  filter: none !important;
+}
+.sf-desc {
+  font-size: 0.9rem !important;
+  color: #36463b !important;
+  line-height: 1.62 !important;
+  margin-bottom: 0.9rem !important;
+}
+.sf-trust-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.32rem 0.78rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(114, 140, 105, 0.28);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #1e3528;
+  margin-bottom: 0.95rem;
+}
+.sf-trust-badge i { color: #728C69; }
+
+.sf-col-title {
+  color: #1e3528 !important;
+  font-size: 0.74rem !important;
+  letter-spacing: 0.12em !important;
+  margin-bottom: 0.75rem !important;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+.sf-col-title::after {
+  content: '';
+  flex: 1;
+  max-width: 28px;
+  height: 1px;
+  background: rgba(201, 169, 98, 0.65);
+}
+.sf-links { gap: 0.42rem !important; }
+.sf-links li, .sf-links a {
+  font-size: 0.88rem !important;
+  color: #2f3e34 !important;
+}
+.sf-links a:hover {
+  color: #1e3528 !important;
+  font-weight: 600;
+}
+.sf-contact-icon {
+  color: #728C69 !important;
+  width: 16px;
+  text-align: center;
+}
+
+/* Footer Bottom Legal & Copyright Bar */
+.sf-bottom {
+  border-top: 1px solid rgba(30, 53, 40, 0.14) !important;
+  padding-top: 1rem !important;
+  font-size: 0.82rem;
+}
+.sf-bottom p { font-size: 0.82rem !important; color: #3f4f44 !important; margin: 0; }
+.sf-legal-inline {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.sf-legal-inline a {
+  font-size: 0.82rem;
+  color: #3f4f44;
+  transition: color 0.2s ease;
+}
+.sf-legal-inline a:hover {
+  color: #1e3528;
+  text-decoration: underline;
+}
+.sf-powered { margin-left: 0 !important; }
+
+@media (max-width: 960px) {
+  .sf-cta-strip {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1.25rem;
+  }
+  .sf-cta-strip-actions { width: 100%; flex-wrap: wrap; }
+  .sf-top {
+    grid-template-columns: 1fr 1fr !important;
+    gap: 2rem !important;
+  }
+}
+@media (max-width: 768px) {
+  .sf-fixed { padding-bottom: calc(82px + env(safe-area-inset-bottom, 0px)) !important; }
+}
+@media (max-width: 580px) {
+  .sf-top { grid-template-columns: 1fr !important; gap: 1.65rem !important; }
+  .sf-bottom { flex-direction: column; align-items: flex-start; text-align: left; gap: 0.65rem; }
 }

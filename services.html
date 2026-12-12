@@ -11,113 +11,77 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" type="image/png" href="images/Logo/favicon.png" />
-  
-  <!-- SEO UPGRADES: METADATA -->
+
+  <!-- SEO & SOCIAL METADATA -->
   <title>Naturopathic Services in Calgary | Naturopathic Medicine Near Me</title>
-  <meta name="description" content="Explore Expert naturopathic services in Calgary — naturopathic medicine, IV therapy, acupuncture, massage, and osteopathy. Top-Rated integrative care. Book online today." />
-  
+  <meta name="description" content="Explore integrative wellness services in South Calgary — naturopathic medicine, IV therapy, acupuncture &amp; TCM, 2,200-hour RMT massage therapy, and manual osteopathy at VeraVita Clinic." />
+  <link rel="canonical" href="https://www.veravitaclinic.com/services.html" />
+  <meta property="og:title" content="Integrative Naturopathic Services in Calgary | VeraVita Clinic" />
+  <meta property="og:description" content="Five specialist-led disciplines under one roof in South Calgary: Naturopathic Medicine, Lab Testing &amp; IV Therapy, Acupuncture &amp; TCM, Registered Massage Therapy, and Manual Osteopathy." />
+  <meta property="og:image" content="https://www.veravitaclinic.com/images/Service%20page%20-%20Hero%20desktop.webp" />
+  <meta property="og:type" content="website" />
+
+  <!-- FONTS & CORE STYLES -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
   <link rel="stylesheet" href="css/styles.css" />
 
-  <!-- PERFORMANCE UPGRADE 1: SMART DEVICE-SPLIT HERO PRELOADING & PRECONNECT -->
-  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
+  <!-- PERFORMANCE: NON-RENDER-BLOCKING FONT AWESOME -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" /></noscript>
+
+  <!-- PERFORMANCE: SMART DEVICE-SPLIT HERO PRELOADING -->
   <link rel="preload" as="image" href="images/Service%20page%20-%20Hero%20Mobile.webp" media="(max-width: 767px)" fetchpriority="high" />
   <link rel="preload" as="image" href="images/Service%20page%20-%20Hero%20desktop.webp" media="(min-width: 768px)" fetchpriority="high" />
 
+  <!-- STRUCTURED DATA: SERVICES CATALOG -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalClinic",
+    "name": "VeraVita Naturopathic Clinic",
+    "url": "https://www.veravitaclinic.com/services.html",
+    "telephone": "+1-587-585-2524",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "14505 Bannister Road SE, Unit 104",
+      "addressLocality": "Calgary",
+      "addressRegion": "AB",
+      "postalCode": "T2X 3J3",
+      "addressCountry": "CA"
+    },
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Integrative Clinical Disciplines",
+      "itemListElement": [
+        { "@type": "Offer", "itemOffered": { "@type": "MedicalSpecialty", "name": "Naturopathic Medicine", "url": "https://www.veravitaclinic.com/cat-naturopathic.html" } },
+        { "@type": "Offer", "itemOffered": { "@type": "MedicalSpecialty", "name": "Lab Testing & IV Therapy", "url": "https://www.veravitaclinic.com/cat-iv-therapy.html" } },
+        { "@type": "Offer", "itemOffered": { "@type": "MedicalSpecialty", "name": "Acupuncture & Traditional Chinese Medicine", "url": "https://www.veravitaclinic.com/cat-acupuncture.html" } },
+        { "@type": "Offer", "itemOffered": { "@type": "MedicalSpecialty", "name": "Registered Massage Therapy (RMT)", "url": "https://www.veravitaclinic.com/cat-massage-therapy.html" } },
+        { "@type": "Offer", "itemOffered": { "@type": "MedicalSpecialty", "name": "Osteopathic Manual Therapy", "url": "https://www.veravitaclinic.com/cat-osteopathy.html" } }
+      ]
+    }
+  }
+  </script>
+
   <style>
-    /* PERFORMANCE & TAB SIZE OPTIMIZATIONS */
-    .svc-hero {
-      position: relative;
-      height: 80vh;
-      min-height: 600px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      overflow: hidden;
-      background: #000;
-      transform: translate3d(0,0,0);
+    body { background-color: #fbfcfb; }
+
+    /* BELOW-THE-FOLD RENDERING PERFORMANCE */
+    .svc-hub-section,
+    .svc-collab-section {
+      content-visibility: auto;
+      contain-intrinsic-size: auto 700px;
     }
 
-    /* STATIC IMAGE HERO CSS */
-    .svc-hero-img {
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      opacity: 0.8;
-      z-index: 0;
-    }
-    .svc-hero-img--desktop { display: block; }
-    .svc-hero-img--mobile { display: none; }
-    
-    .svc-hero-overlay {
-      position: absolute;
-      inset: 0;
-      background: rgba(0, 0, 0, 0.4);
-      z-index: 1;
-    }
-    
-    .svc-hero-content {
-      position: relative;
-      z-index: 2;
-      text-align: center;
-      max-width: 900px;
-      padding: 0 20px;
-    }
-
-    /* 3-Column Grid */
-    .svc-grid--hub {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr); 
-      gap: 0;
-      border-top: 1px solid var(--gray-5);
-      border-left: 1px solid var(--gray-5);
-      background: #fff;
-    }
-
-    .svc-cell--hub {
-      border-right: 1px solid var(--gray-5);
-      border-bottom: 1px solid var(--gray-5);
-      padding: 2.5rem; 
-      display: flex;
-      flex-direction: column;
-      transition: background 0.3s ease;
-      grid-column: span 1 !important; 
-    }
-
-    .svc-cell--hub:hover { background: #f9fbf9; }
-
-    /* IMAGE RATIO FIX: Strict 3:2 to prevent cropping */
-    .svc-cell-img {
-      width: 100%;
-      aspect-ratio: 3 / 2; 
-      overflow: hidden;
-      margin-bottom: 1.5rem;
-      border-radius: 0.4rem;
-      background: #f1f5f1;
-    }
-
-    .svc-cell-img img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-      transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-
-    .svc-cell--hub:hover .svc-cell-img img { transform: scale(1.04); }
-
-    /* INLINE TEXT LINKS (Clean bold green, underline on hover only) */
+    /* INLINE TEXT LINKS */
     .text-link {
       color: #2b5c43;
       text-decoration: none;
       font-weight: 600;
-      transition: color 0.3s ease, text-decoration 0.3s ease;
+      transition: color 0.3s ease;
     }
     .text-link:hover {
       color: #1e3528;
@@ -126,36 +90,455 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       text-underline-offset: 3px;
     }
 
-    /* REMOVE UNDERLINES FROM HERO/H1 SECTION */
+    /* SHARED BOTANICAL DIVIDER */
+    .botanical-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.85rem;
+      margin-bottom: 0.9rem;
+    }
+    .botanical-divider::before,
+    .botanical-divider::after {
+      content: '';
+      width: 56px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(201, 169, 98, 0.78), transparent);
+    }
+
+    /* ====================================================
+       ARTWORK-FRAMED CINEMATIC HERO
+       ==================================================== */
+    .svc-hero {
+      position: relative;
+      height: auto;
+      min-height: 66vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      padding: 5.5rem 20px 6.5rem;
+      background: #14241b;
+    }
+    .svc-hero-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.65;
+      z-index: 0;
+    }
+    .svc-hero-img--desktop { display: block; }
+    .svc-hero-img--mobile { display: none; }
+
+    .svc-hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 50% 40%, rgba(24, 44, 33, 0.56) 0%, rgba(16, 30, 22, 0.84) 100%);
+      z-index: 1;
+    }
+
+    .hero-botanical {
+      position: absolute;
+      pointer-events: none;
+      z-index: 1;
+      opacity: 0.3;
+    }
+    .hero-botanical--left {
+      bottom: -15px;
+      left: -20px;
+      width: clamp(180px, 24vw, 330px);
+    }
+    .hero-botanical--right {
+      top: -15px;
+      right: -20px;
+      width: clamp(180px, 24vw, 330px);
+      transform: rotate(180deg);
+    }
+
+    .svc-hero-content {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      max-width: 900px;
+      padding: 0 12px;
+    }
+    .hero-gold-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.42rem 1.15rem;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(201, 169, 98, 0.48);
+      backdrop-filter: blur(6px);
+      color: #e9dfc4;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 1.25rem;
+    }
+    .hero-gold-eyebrow i { color: #c9a962; font-size: 0.75rem; }
+
+    .svc-hero-heading {
+      color: #ffffff;
+      font-family: 'Libre Caslon Text', serif;
+      font-size: clamp(2.6rem, 5.8vw, 4.4rem);
+      line-height: 1.1;
+      margin-bottom: 1.35rem;
+      text-shadow: 0 4px 20px rgba(0, 0, 0, 0.32);
+    }
+    .svc-hero-heading em { color: #dceada; font-style: italic; }
+
+    .svc-hero-sub {
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 1.07rem;
+      line-height: 1.72;
+      max-width: 820px;
+      margin: 0 auto 2rem;
+    }
     .svc-hero-sub .text-link {
+      color: #c7e5cc;
       text-decoration: none;
     }
     .svc-hero-sub .text-link:hover {
+      color: #ffffff;
       text-decoration: underline;
-      text-decoration-color: #fff;
     }
 
-    /* Media Queries */
-    @media (max-width: 1100px) {
-      .svc-grid--hub { grid-template-columns: repeat(2, 1fr); } 
+    /* FLOATING TRUST RIBBON */
+    .svc-trust-wrap {
+      position: relative;
+      z-index: 5;
+      margin-top: -2.25rem;
+      padding: 0 1.25rem;
     }
-
+    .svc-trust-bar {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      border: 1px solid rgba(114, 140, 105, 0.22);
+      border-radius: 1.25rem;
+      padding: 1.15rem 2rem;
+      box-shadow: 0 16px 40px rgba(30, 53, 40, 0.08);
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.25rem;
+    }
+    .svc-trust-item {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.75rem;
+      font-size: 0.88rem;
+      color: #1e3528;
+      font-weight: 500;
+    }
+    .svc-trust-item:not(:last-child) {
+      border-right: 1px solid rgba(114, 140, 105, 0.18);
+      padding-right: 1rem;
+    }
+    .svc-trust-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: #eef4ee;
+      color: #2b5c43;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 0.88rem;
+    }
     @media (max-width: 860px) {
-      .svc-grid--hub {
-        grid-template-columns: 1fr; 
-        border-left: none;
-        border-top: none;
-      }
-      .svc-cell--hub {
-        padding: 2rem 0;
-        border-right: none;
-      }
-      .svc-cell--hub:last-child { border-bottom: none; }
-      .svc-hero { height: 70vh; }
-      
+      .svc-hero { padding: 4.5rem 16px 5.5rem; min-height: 58vh; }
       .svc-hero-img--desktop { display: none !important; }
       .svc-hero-img--mobile { display: block !important; }
+      .svc-trust-bar { grid-template-columns: 1fr; padding: 1.2rem; gap: 0.85rem; }
+      .svc-trust-item { justify-content: flex-start; border-right: none !important; padding-right: 0 !important; }
     }
+
+    /* ====================================================
+       BOUTIQUE 3x2 CARE DISCIPLINES GRID
+       ==================================================== */
+    .svc-hub-section {
+      position: relative;
+      padding: 4.5rem 0 6rem;
+      overflow: hidden;
+      background:
+        radial-gradient(ellipse at top left, rgba(220, 234, 218, 0.35) 0%, transparent 55%),
+        radial-gradient(ellipse at bottom right, rgba(201, 169, 98, 0.08) 0%, transparent 50%),
+        #fbfcfb;
+    }
+    .svc-bg-artwork {
+      position: absolute;
+      top: 3rem;
+      right: -60px;
+      width: 400px;
+      opacity: 0.065;
+      pointer-events: none;
+      z-index: 0;
+    }
+    .svc-hub-head {
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto 3.25rem;
+      position: relative;
+      z-index: 1;
+    }
+    .svc-hub-head h2 {
+      font-size: clamp(2rem, 3.8vw, 2.85rem);
+      color: #1e3528;
+      margin-bottom: 0.75rem;
+    }
+    .svc-hub-head h2 em { color: #5b785f; }
+    .svc-hub-head p {
+      color: #46544a;
+      font-size: 1.03rem;
+      line-height: 1.7;
+    }
+
+    .svc-boutique-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.85rem;
+      position: relative;
+      z-index: 1;
+    }
+    @media (max-width: 1080px) {
+      .svc-boutique-grid { grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+    }
+    @media (max-width: 640px) {
+      .svc-boutique-grid { grid-template-columns: 1fr; }
+    }
+
+    .svc-hub-card {
+      position: relative;
+      background: #ffffff;
+      border: 1px solid rgba(114, 140, 105, 0.22);
+      border-radius: 1.35rem;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 10px 28px rgba(30, 53, 40, 0.05);
+      transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+    }
+    .svc-hub-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 44px rgba(30, 53, 40, 0.11);
+      border-color: rgba(201, 169, 98, 0.58);
+    }
+
+    .svc-hub-media {
+      position: relative;
+      aspect-ratio: 3 / 2;
+      overflow: hidden;
+      background: #eaf2ea;
+    }
+    .svc-hub-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .svc-hub-card:hover .svc-hub-media img { transform: scale(1.05); }
+
+    .svc-hub-badge {
+      position: absolute;
+      top: 0.9rem;
+      left: 0.9rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.32rem 0.8rem;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.93);
+      backdrop-filter: blur(6px);
+      border: 1px solid rgba(114, 140, 105, 0.25);
+      color: #1e3528;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+    .svc-hub-badge i { color: #728C69; }
+
+    .svc-hub-body {
+      position: relative;
+      padding: 1.75rem 1.75rem 1.6rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .card-leaf-watermark {
+      position: absolute;
+      bottom: 42px;
+      right: -12px;
+      width: 105px;
+      height: 105px;
+      opacity: 0.055;
+      pointer-events: none;
+      transition: opacity 0.3s ease, transform 0.3s ease;
+    }
+    .svc-hub-card:hover .card-leaf-watermark {
+      opacity: 0.12;
+      transform: scale(1.05) rotate(-4deg);
+    }
+
+    .svc-hub-leads {
+      display: inline-flex;
+      align-items: flex-start;
+      gap: 0.45rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: #4a6b53;
+      margin-bottom: 0.55rem;
+      line-height: 1.4;
+    }
+    .svc-hub-leads i { margin-top: 0.15rem; color: #728C69; flex-shrink: 0; }
+
+    .svc-hub-title {
+      font-family: 'Libre Caslon Text', serif;
+      font-size: 1.45rem;
+      color: #1e3528;
+      margin: 0 0 0.65rem;
+      line-height: 1.2;
+    }
+    .svc-hub-title em { color: #5b785f; font-style: italic; }
+
+    .svc-hub-desc {
+      font-size: 0.93rem;
+      color: #46544a;
+      line-height: 1.65;
+      margin: 0 0 1.2rem;
+      flex: 1;
+    }
+
+    .svc-hub-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      margin-bottom: 1.3rem;
+    }
+    .svc-hub-chip {
+      font-size: 0.72rem;
+      font-weight: 500;
+      color: #2b4a37;
+      background: #f2f7f2;
+      border: 1px solid rgba(114, 140, 105, 0.2);
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+    }
+
+    .svc-hub-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 1.05rem;
+      border-top: 1px solid rgba(114, 140, 105, 0.16);
+      margin-top: auto;
+    }
+    .svc-hub-link {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: #1e3528;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      transition: color 0.2s ease, gap 0.2s ease;
+    }
+    .svc-hub-link:hover { color: #728C69; gap: 0.65rem; }
+
+    .svc-hub-book {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #2b5c43;
+      padding: 0.38rem 0.85rem;
+      border-radius: 999px;
+      background: #eef4ee;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+    .svc-hub-book:hover {
+      background: #1e3528;
+      color: #ffffff;
+    }
+
+    /* 6TH CARD: DEEP FOREST & GOLD "NOT SURE WHERE TO START?" CARD */
+    .svc-hub-card--cta {
+      background: linear-gradient(155deg, #1e3528 0%, #274434 100%);
+      border-color: rgba(201, 169, 98, 0.45);
+      color: #ffffff;
+      padding: 2.35rem 2rem;
+      justify-content: space-between;
+    }
+    .svc-cta-card-art {
+      position: absolute;
+      bottom: -24px;
+      right: -20px;
+      width: 210px;
+      opacity: 0.15;
+      pointer-events: none;
+    }
+    .svc-cta-icon {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: rgba(201, 169, 98, 0.16);
+      border: 1px solid rgba(201, 169, 98, 0.45);
+      color: #e9dfc4;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      margin-bottom: 1.35rem;
+    }
+    .svc-hub-card--cta h3 {
+      font-family: 'Libre Caslon Text', serif;
+      font-size: 1.65rem;
+      color: #ffffff;
+      line-height: 1.2;
+      margin-bottom: 0.85rem;
+    }
+    .svc-hub-card--cta h3 em { color: #dceada; }
+    .svc-hub-card--cta p {
+      font-size: 0.94rem;
+      color: rgba(255, 255, 255, 0.82);
+      line-height: 1.68;
+      margin-bottom: 1.5rem;
+    }
+    .svc-cta-perks {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+      margin-bottom: 1.75rem;
+    }
+    .svc-cta-perks li {
+      font-size: 0.86rem;
+      color: rgba(233, 223, 196, 0.92);
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+    }
+    .svc-cta-perks i { color: #c9a962; font-size: 0.8rem; }
+    .svc-cta-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 0.7rem;
+      position: relative;
+      z-index: 1;
+    }
+    .svc-cta-actions .btn-ihb { width: 100%; justify-content: center; }
+    .svc-cta-pricing-link {
+      text-align: center;
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: #e9dfc4;
+      padding: 0.5rem;
+    }
+    .svc-cta-pricing-link:hover { color: #ffffff; text-decoration: underline; }
   </style>
 </head>
 <body>
@@ -164,175 +547,314 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 
-  <nav class="navbar">
-    <div class="container">
-      <div class="navbar-inner">
-        <a href="/" class="navbar-logo">
-          <picture>
-            <source media="(max-width: 860px)" srcset="images/Header%20-%20Mobile.png" />
-            <img src="images/Logo/logo.png" alt="VeraVita" class="logo-img" width="203" height="90" onerror="this.style.display='none'; var nx=this.nextElementSibling; nx.style.display='flex'; nx.nextElementSibling.style.display='inline';" />
-          </picture>
-          <div class="logo-icon" style="display:none;"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3C9.5 3 7 5 7 7.5c0 3.5 3.5 7 5 9.5 1.5-2.5 5-6 5-9.5C17 5 14.5 3 12 3Z" fill="#728C69"/></svg></div>
-          <span class="logo-text" style="display:none;">VeraVita</span>
-        </a>
-        <ul class="navbar-nav">
-          <li><a href="/" class="nav-link">Home</a></li>
-          <li class="nav-dropdown">
-            <a href="#" class="nav-link active">Services <i class="fa-solid fa-chevron-down" style="font-size:0.6rem;opacity:0.7;margin-left:0.1rem"></i></a>
-            <div class="nav-dropdown-menu">
-              <a href="/cat-naturopathic.html" class="nav-dd-item"><div class="nav-dd-icon"><i class="fa-solid fa-leaf"></i></div><div class="nav-dd-text"><strong>Naturopathic Medicine</strong><span>Lead: Dr. Jill Nazar, ND</span></div></a>
-              <a href="/cat-iv-therapy.html" class="nav-dd-item"><div class="nav-dd-icon"><i class="fa-solid fa-droplet"></i></div><div class="nav-dd-text"><strong>Testing &amp; IV Therapy</strong><span>Lead: Dr. Jill Nazar, ND</span></div></a>
-              <a href="/cat-acupuncture.html" class="nav-dd-item"><div class="nav-dd-icon"><i class="fa-solid fa-hand-sparkles"></i></div><div class="nav-dd-text"><strong>Acupuncture &amp; TCM</strong><span>Leads: Dr. Viktoriia Taylor, DTCM & Dr. Joseph Wei</span></div></a>
-              <a href="/cat-massage-therapy.html" class="nav-dd-item"><div class="nav-dd-icon"><i class="fa-solid fa-hand-holding-heart"></i></div><div class="nav-dd-text"><strong>Massage Therapy</strong><span>Registered Massage Therapy</span></div></a>
-              <a href="/cat-osteopathy.html" class="nav-dd-item"><div class="nav-dd-icon"><i class="fa-solid fa-person-rays"></i></div><div class="nav-dd-text"><strong>Osteopathy</strong><span>Lead: Amy Lutz, MOMSc</span></div></a>
-            </div>
-          </li>
-          <li><a href="/about.html" class="nav-link">About</a></li>
-          <li><a href="/practitioners.html" class="nav-link">Practitioners</a></li>
-          <li><a href="/contact.html" class="nav-link">Contact</a></li>
-        </ul>
+<!-- SHARED SVG BOTANICAL ARTWORK DEFS -->
+<svg width="0" height="0" style="position:absolute;visibility:hidden;" aria-hidden="true">
+  <defs>
+    <g id="art-botanical-branch" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 290 C 65 220, 130 140, 235 30" stroke="#C9A962" stroke-width="1.6"/>
+      <path d="M55 242 C 30 212, 32 175, 66 162 C 84 192, 78 225, 55 242 Z" stroke="#C9A962" stroke-width="1.3" fill="rgba(201,169,98,0.09)"/>
+      <path d="M98 196 C 132 204, 164 188, 174 156 C 142 146, 110 164, 98 196 Z" stroke="#728C69" stroke-width="1.3" fill="rgba(114,140,105,0.09)"/>
+      <path d="M128 158 C 98 128, 102 92, 134 78 C 152 108, 148 140, 128 158 Z" stroke="#C9A962" stroke-width="1.3" fill="rgba(201,169,98,0.09)"/>
+      <path d="M172 112 C 204 120, 236 104, 246 74 C 214 66, 184 82, 172 112 Z" stroke="#728C69" stroke-width="1.3"/>
+      <path d="M202 72 C 184 48, 190 22, 216 14 C 228 36, 222 58, 202 72 Z" stroke="#C9A962" stroke-width="1.3"/>
+      <circle cx="88" cy="142" r="3" fill="#C9A962"/>
+      <circle cx="168" cy="142" r="2.5" fill="#728C69"/>
+      <circle cx="244" cy="48" r="3" fill="#C9A962"/>
+    </g>
+    <g id="art-veravita-leaf" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M34 92 C 36 58, 56 26, 88 10 C 84 46, 66 74, 34 92 Z" stroke="#728C69" stroke-width="2.2" fill="rgba(114,140,105,0.13)"/>
+      <path d="M34 92 C 52 64, 68 38, 84 14" stroke="#C9A962" stroke-width="1.6"/>
+      <path d="M28 92 C 14 72, 14 48, 26 32 C 36 50, 36 72, 28 92 Z" stroke="#C9A962" stroke-width="2" fill="rgba(201,169,98,0.13)"/>
+    </g>
+  </defs>
+</svg>
+
+<nav class="navbar">
+  <div class="container">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-logo">
+        <img src="images/Logo/logo.png" alt="VeraVita" class="logo-img" width="203" height="90" onerror="this.style.display='none'; var nx=this.nextElementSibling; nx.style.display='flex'; nx.nextElementSibling.style.display='inline';" />
+        <div class="logo-icon" style="display:none;"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3C9.5 3 7 5 7 7.5c0 3.5 3.5 7 5 9.5 1.5-2.5 5-6 5-9.5C17 5 14.5 3 12 3Z" fill="#728C69"/></svg></div>
+        <span class="logo-text" style="display:none;">VeraVita</span>
+      </a>
+      <ul class="navbar-nav">
+        <li><a href="/" class="nav-link">Home</a></li>
+        <li class="nav-dropdown">
+          <a href="#" class="nav-link active">Services <i class="fa-solid fa-chevron-down" style="font-size:0.6rem;opacity:0.7;margin-left:0.1rem"></i></a>
+          <div class="nav-dropdown-menu">
+            <a href="/cat-naturopathic.html" class="nav-dd-item"><div class="nav-dd-icon"><i class="fa-solid fa-leaf"></i></div><div class="nav-dd-text"><strong>Naturopathic Medicine</strong><span>Lead: Dr. Jill Nazar, ND</span></div></a>
+            <a href="/cat-iv-therapy.html" class="nav-dd-item"><div class="nav-dd-icon"><i class="fa-solid fa-droplet"></i></div><div class="nav-dd-text"><strong>Testing &amp; IV Therapy</strong><span>Lead: Dr. Jill Nazar, ND</span></div></a>
+            <a href="/cat-acupuncture.html" class="nav-dd-item"><div class="nav-dd-icon"><i class="fa-solid fa-hand-sparkles"></i></div><div class="nav-dd-text"><strong>Acupuncture &amp; TCM</strong><span>Leads: Dr. Taylor, Dr. Wei &amp; J. Chen</span></div></a>
+            <a href="/cat-massage-therapy.html" class="nav-dd-item"><div class="nav-dd-icon"><i class="fa-solid fa-hand-holding-heart"></i></div><div class="nav-dd-text"><strong>Massage Therapy (RMT)</strong><span>Leads: Jianing Chen &amp; Miranda Wolfe</span></div></a>
+            <a href="/cat-osteopathy.html" class="nav-dd-item"><div class="nav-dd-icon"><i class="fa-solid fa-person-rays"></i></div><div class="nav-dd-text"><strong>Osteopathy</strong><span>Leads: Amy Lutz &amp; Larissa Harper</span></div></a>
+          </div>
+        </li>
+        <li><a href="/about.html" class="nav-link">About</a></li>
+        <li><a href="/practitioners.html" class="nav-link">Practitioners</a></li>
+        <li><a href="/pricing.html" class="nav-link">Pricing</a></li>
+        <li><a href="/contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="https://veravitanaturopathicclinic.janeapp.com/" target="_blank" rel="noopener" class="btn-ihb btn-ihb--primary">
+        <span class="btn-ihb-blob"></span><span class="btn-ihb-default">Book an appointment</span>
+        <span class="btn-ihb-reveal"><i class="fa-solid fa-arrow-right"></i> Book an appointment</span>
+      </a>
+      <button class="navbar-toggle" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<main id="main-content">
+
+  <!-- ARTWORK-FRAMED HERO -->
+  <section class="svc-hero">
+    <img src="images/Service%20page%20-%20Hero%20desktop.webp" alt="Integrative Naturopathic Services in Calgary" class="svc-hero-img svc-hero-img--desktop" fetchpriority="high" />
+    <img src="images/Service%20page%20-%20Hero%20Mobile.webp" alt="Integrative Naturopathic Services in Calgary" class="svc-hero-img svc-hero-img--mobile" fetchpriority="high" />
+    <div class="svc-hero-overlay"></div>
+
+    <svg class="hero-botanical hero-botanical--left" viewBox="0 0 280 300" aria-hidden="true"><use href="#art-botanical-branch"/></svg>
+    <svg class="hero-botanical hero-botanical--right" viewBox="0 0 280 300" aria-hidden="true"><use href="#art-botanical-branch"/></svg>
+
+    <div class="svc-hero-content">
+      <div class="hero-gold-eyebrow">
+        <i class="fa-solid fa-spa"></i> Integrative Wellness &middot; South Calgary
+      </div>
+      <h1 class="svc-hero-heading">Naturopathic Services<br /><em>in Calgary, AB</em></h1>
+      <p class="svc-hero-sub">
+        VeraVita brings five collaborative disciplines together under one roof — <a href="/cat-naturopathic.html" class="text-link">Naturopathic Medicine</a>, <a href="/cat-iv-therapy.html" class="text-link">Lab Testing &amp; IV Therapy</a>, <a href="/cat-acupuncture.html" class="text-link">Acupuncture &amp; TCM</a>, <a href="/cat-massage-therapy.html" class="text-link">Registered Massage Therapy</a>, and <a href="/cat-osteopathy.html" class="text-link">Manual Osteopathy</a>. Every care plan is built around root-cause assessment and measurable results.
+      </p>
+      <div class="svc-hero-btns" style="justify-content: center;">
         <a href="https://veravitanaturopathicclinic.janeapp.com/" target="_blank" rel="noopener" class="btn-ihb btn-ihb--primary">
-          <span class="btn-ihb-blob"></span><span class="btn-ihb-default">Book an appointment</span>
-          <span class="btn-ihb-reveal"><i class="fa-solid fa-arrow-right"></i> Book an appointment</span>
+          <span class="btn-ihb-blob"></span><span class="btn-ihb-default">Book an Appointment</span>
+          <span class="btn-ihb-reveal"><i class="fa-solid fa-calendar"></i> Book an Appointment</span>
         </a>
-        <button class="navbar-toggle" aria-label="Open menu"><span></span><span></span><span></span></button>
+        <a href="#services-grid" class="btn-ihb btn-ihb--outline-light">
+          <span class="btn-ihb-blob"></span><span class="btn-ihb-default">Explore All Disciplines</span>
+          <span class="btn-ihb-reveal"><i class="fa-solid fa-arrow-down"></i> Explore All Disciplines</span>
+        </a>
       </div>
     </div>
-  </nav>
+  </section>
 
-  <main id="main-content">
-    <section class="svc-hero">
-      <img src="images/Service%20page%20-%20Hero%20desktop.webp" alt="Services" class="svc-hero-img svc-hero-img--desktop" fetchpriority="high" />
-      <img src="images/Service%20page%20-%20Hero%20Mobile.webp" alt="Services" class="svc-hero-img svc-hero-img--mobile" fetchpriority="high" />
-      <div class="svc-hero-overlay"></div>
-      
-      <div class="svc-hero-content">
-        <p class="svc-hero-eyebrow" style="color: #fff;">Naturopathic Medicine · Calgary</p>
-        <h1 class="svc-hero-heading" style="color: #fff;">Naturopathic Services<br /><em>in Calgary</em></h1> 
-        <p class="svc-hero-sub" style="color: rgba(255,255,255,0.9); font-size: 1.1rem; line-height: 1.6; margin-bottom: 2rem;">VeraVita offers a full range of naturopathic services in Calgary, including <a href="/cat-naturopathic.html" class="text-link" style="color:#fff;">Naturopathic Medicine</a>, <a href="/cat-iv-therapy.html" class="text-link" style="color:#fff;">IV Therapy</a>, <a href="/cat-acupuncture.html" class="text-link" style="color:#fff;">Acupuncture and TCM</a>, <a href="/cat-massage-therapy.html" class="text-link" style="color:#fff;">Massage Therapy</a>, and <a href="/cat-osteopathy.html" class="text-link" style="color:#fff;">Osteopathy</a>. Each program is led by an Expert Calgary practitioner and built around functional lab testing and personalized care. Book an appointment to start your wellness journey today. </p>
-        <div class="svc-hero-btns" style="justify-content: center;">
-          <a href="https://veravitanaturopathicclinic.janeapp.com/" target="_blank" rel="noopener" class="btn-ihb btn-ihb--primary">
-            <span class="btn-ihb-blob"></span><span class="btn-ihb-default">Book Now</span>
-            <span class="btn-ihb-reveal"><i class="fa-solid fa-calendar"></i> Book Now</span>
-          </a>
-          <a href="#services-grid" class="btn-ihb btn-ihb--outline-light">
-            <span class="btn-ihb-blob"></span><span class="btn-ihb-default">All services</span>
-            <span class="btn-ihb-reveal"><i class="fa-solid fa-arrow-down"></i> All services</span>
-          </a>
-        </div>
+  <!-- FLOATING CLINICAL TRUST RIBBON -->
+  <div class="svc-trust-wrap">
+    <div class="svc-trust-bar">
+      <div class="svc-trust-item">
+        <span class="svc-trust-icon"><i class="fa-solid fa-people-arrows"></i></span>
+        <span>5 Coordinated Disciplines Under One Roof</span>
       </div>
-    </section>
-
-    <div id="services-grid">
-      <section class="svc-section" style="padding: 6rem 0">
-        <div class="container">
-          <div class="svc-section-header" style="text-align: center; max-width: 800px; margin: 0 auto 3rem auto;">
-            <h2 style="color: #1e3528;">Our Care<br /><em>Disciplines</em></h2>
-            <p style="color: #4a4a4a;">Specialist-led disciplines under one roof — each led by an Expert Calgary practitioner, each built around a complete, personalised care experience.</p> 
-          </div>
-
-          <div class="svc-grid svc-grid--hub">
-
-            <div class="svc-cell svc-cell--hub">
-              <div class="svc-cell-img"><img src="images/nathuropathy%20-%20services%20page.png" alt="Naturopathic Medicine" loading="lazy" decoding="async" onerror="this.src='images/placeholder-service.webp'" /></div>
-              <div class="svc-cell-body">
-                <span class="svc-cell-prac"><i class="fa-solid fa-leaf"></i> Dr. Jill Nazar, ND</span>
-                <h3 class="svc-cell-name">Naturopathic <em>Medicine</em></h3>
-                <p class="svc-cell-desc" style="color: #4a4a4a;">Whole-body care addressing root causes through evidence-based natural medicine.</p>
-                <a href="/cat-naturopathic.html" class="svc-cell-link">Explore <i class="fa-solid fa-arrow-right"></i></a>
-              </div>
-            </div>
-
-            <div class="svc-cell svc-cell--hub">
-              <div class="svc-cell-img"><img src="images/IV%20therapy%20-%20services%20page.png" alt="IV Therapy" loading="lazy" decoding="async" onerror="this.src='images/placeholder-service.webp'" /></div>
-              <div class="svc-cell-body">
-                <span class="svc-cell-prac"><i class="fa-solid fa-droplet"></i> Dr. Jill Nazar, ND</span>
-                <h3 class="svc-cell-name">Lab Testing &amp; <em>IV Therapy</em></h3>
-                <p class="svc-cell-desc" style="color: #4a4a4a;">Functional lab testing and customised IV drips delivered directly for maximum absorption.</p>
-                <a href="/cat-iv-therapy.html" class="svc-cell-link">Explore <i class="fa-solid fa-arrow-right"></i></a>
-              </div>
-            </div>
-
-            <div class="svc-cell svc-cell--hub">
-              <div class="svc-cell-img"><img src="images/Accupuncture%20service%20tab.webp" alt="Acupuncture" loading="lazy" decoding="async" onerror="this.src='images/placeholder-service.webp'" /></div>
-              <div class="svc-cell-body">
-                <span class="svc-cell-prac"><i class="fa-solid fa-hand-sparkles"></i> Leads: Dr. Viktoriia Taylor, DTCM, Dr. Joseph Wei & Jianing Chen</span>
-                <h3 class="svc-cell-name">Acupuncture <em>&amp; TCM</em></h3>
-                <p class="svc-cell-desc" style="color: #4a4a4a;">Traditional and facial acupuncture — a complete Traditional Chinese Medicine practice.</p>
-                <a href="/cat-acupuncture.html" class="svc-cell-link">Explore <i class="fa-solid fa-arrow-right"></i></a>
-              </div>
-            </div>
-
-            <div class="svc-cell svc-cell--hub">
-              <div class="svc-cell-img"><img src="images/massage%20therapy%20-%20services%20page.jpg" alt="Massage Therapy" loading="lazy" decoding="async" onerror="this.src='images/placeholder-service.webp'" /></div>
-              <div class="svc-cell-body">
-                <span class="svc-cell-prac"><i class="fa-solid fa-hand-holding-heart"></i> Leads: Jianing Chen</span>
-                <h3 class="svc-cell-name">Massage <em>Therapy</em></h3>
-                <p class="svc-cell-desc" style="color: #4a4a4a;">Therapeutic, hot stone, and prenatal massage program led by our Registered Massage Therapists.</p> 
-                <a href="/cat-massage-therapy.html" class="svc-cell-link">Explore <i class="fa-solid fa-arrow-right"></i></a>
-              </div>
-            </div>
-
-            <div class="svc-cell svc-cell--hub">
-              <div class="svc-cell-img"><img src="images/osteopathy%20-%20services%20page.png" alt="Osteopathy" loading="lazy" decoding="async" onerror="this.src='images/placeholder-service.webp'" /></div>
-              <div class="svc-cell-body">
-                <span class="svc-cell-prac"><i class="fa-solid fa-person-rays"></i> Amy Lutz, MOMSc</span>
-                <h3 class="svc-cell-name">Osteopathic <em>Manual Therapy</em></h3>
-                <p class="svc-cell-desc" style="color: #4a4a4a;">Holistic structural integration and mobility restoration with a dedicated therapist.</p>
-                <a href="/cat-osteopathy.html" class="svc-cell-link">Explore <i class="fa-solid fa-arrow-right"></i></a>
-              </div>
-            </div>
-
-          </div>
-        </div>
-      </section>
+      <div class="svc-trust-item">
+        <span class="svc-trust-icon"><i class="fa-solid fa-microscope"></i></span>
+        <span>Functional Lab Testing &amp; Root-Cause Plans</span>
+      </div>
+      <div class="svc-trust-item">
+        <span class="svc-trust-icon"><i class="fa-solid fa-file-shield"></i></span>
+        <span>Extended Health &amp; 2,200-Hr RMT Receipts</span>
+      </div>
     </div>
-  </main>
+  </div>
 
-  <footer class="sf-footer">
-    <div class="sf-fixed">
-      <div class="sf-deco" aria-hidden="true"><div class="sf-deco-1"></div><div class="sf-deco-2"></div><div class="sf-deco-3"></div></div>
-      <div class="sf-body">
-        <div class="sf-top">
-          <div class="sf-brand">
-            <a href="/" class="sf-logo">
-              <img src="images/Logo/logo.png" alt="VeraVita" class="sf-logo-img" width="203" height="90" loading="lazy" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-              <div class="sf-logo-fallback" style="display:none;"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3C9.5 3 7 5 7 7.5c0 3.5 3.5 7 5 9.5 1.5-2.5 5-6 5-9.5C17 5 14.5 3 12 3Z" fill="#728C69"/></svg><span>VeraVita</span></div>
+  <!-- CARE DISCIPLINES BOUTIQUE GRID (3x2) -->
+  <section class="svc-hub-section" id="services-grid">
+    <svg class="svc-bg-artwork" viewBox="0 0 280 300" aria-hidden="true"><use href="#art-botanical-branch"/></svg>
+
+    <div class="container">
+      <div class="svc-hub-head">
+        <div class="botanical-divider" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 100 100"><use href="#art-veravita-leaf"/></svg>
+        </div>
+        <h2>Our Care <em>Disciplines</em></h2>
+        <p>Specialist-led programs working collaboratively in South Calgary — choose a discipline below to explore treatments, practitioners, and transparent CAD pricing.</p>
+      </div>
+
+      <div class="svc-boutique-grid">
+
+        <!-- 1. Naturopathic Medicine -->
+        <article class="svc-hub-card">
+          <div class="svc-hub-media">
+            <span class="svc-hub-badge"><i class="fa-solid fa-leaf"></i> Primary Care</span>
+            <img src="images/nathuropathy%20-%20services%20page.png" alt="Naturopathic Medicine at VeraVita Calgary" width="600" height="400" loading="lazy" decoding="async" onerror="this.src='images/placeholder-service.webp'" />
+          </div>
+          <div class="svc-hub-body">
+            <svg class="card-leaf-watermark" viewBox="0 0 100 100" aria-hidden="true"><use href="#art-veravita-leaf"/></svg>
+            <span class="svc-hub-leads"><i class="fa-solid fa-user-doctor"></i> Lead: Dr. Jill Nazar, ND</span>
+            <h3 class="svc-hub-title">Naturopathic <em>Medicine</em></h3>
+            <p class="svc-hub-desc">Whole-body care addressing root causes of chronic fatigue, hormonal imbalance, digestive concerns, fertility, and pediatric health.</p>
+            <div class="svc-hub-chips">
+              <span class="svc-hub-chip">Hormones &amp; Fatigue</span>
+              <span class="svc-hub-chip">Fertility</span>
+              <span class="svc-hub-chip">Pediatric Care</span>
+            </div>
+            <div class="svc-hub-footer">
+              <a href="/cat-naturopathic.html" class="svc-hub-link">Explore Service <i class="fa-solid fa-arrow-right"></i></a>
+              <a href="https://veravitanaturopathicclinic.janeapp.com/locations/veravita-naturopathic-clinic/book#/staff_member/1" target="_blank" rel="noopener" class="svc-hub-book">Book</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. Lab Testing & IV Therapy -->
+        <article class="svc-hub-card">
+          <div class="svc-hub-media">
+            <span class="svc-hub-badge"><i class="fa-solid fa-droplet"></i> Diagnostics &amp; IV</span>
+            <img src="images/IV%20therapy%20-%20services%20page.png" alt="Lab Testing and IV Therapy in Calgary" width="600" height="400" loading="lazy" decoding="async" onerror="this.src='images/placeholder-service.webp'" />
+          </div>
+          <div class="svc-hub-body">
+            <svg class="card-leaf-watermark" viewBox="0 0 100 100" aria-hidden="true"><use href="#art-veravita-leaf"/></svg>
+            <span class="svc-hub-leads"><i class="fa-solid fa-user-doctor"></i> Lead: Dr. Jill Nazar, ND</span>
+            <h3 class="svc-hub-title">Lab Testing &amp; <em>IV Therapy</em></h3>
+            <p class="svc-hub-desc">Comprehensive functional lab panels paired with customized IV nutrient drips, NAD+ infusions, glutathione, and targeted vitamin injections.</p>
+            <div class="svc-hub-chips">
+              <span class="svc-hub-chip">NAD+ &amp; Myers'</span>
+              <span class="svc-hub-chip">Vitamin Shots</span>
+              <span class="svc-hub-chip">Lab Panels</span>
+            </div>
+            <div class="svc-hub-footer">
+              <a href="/cat-iv-therapy.html" class="svc-hub-link">Explore Service <i class="fa-solid fa-arrow-right"></i></a>
+              <a href="https://veravitanaturopathicclinic.janeapp.com/locations/veravita-naturopathic-clinic/book#/staff_member/1" target="_blank" rel="noopener" class="svc-hub-book">Book</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. Acupuncture & TCM -->
+        <article class="svc-hub-card">
+          <div class="svc-hub-media">
+            <span class="svc-hub-badge"><i class="fa-solid fa-hand-sparkles"></i> Traditional Medicine</span>
+            <img src="images/Accupuncture%20service%20tab.webp" alt="Acupuncture and Traditional Chinese Medicine in Calgary" width="600" height="400" loading="lazy" decoding="async" onerror="this.src='images/placeholder-service.webp'" />
+          </div>
+          <div class="svc-hub-body">
+            <svg class="card-leaf-watermark" viewBox="0 0 100 100" aria-hidden="true"><use href="#art-veravita-leaf"/></svg>
+            <span class="svc-hub-leads"><i class="fa-solid fa-user-doctor"></i> Leads: Dr. Viktoriia Taylor, Dr. Joseph Wei &amp; Jianing Chen</span>
+            <h3 class="svc-hub-title">Acupuncture <em>&amp; TCM</em></h3>
+            <p class="svc-hub-desc">Traditional, cosmetic facial, and needleless pediatric acupuncture, herbal consultations, cupping, moxibustion, and Tui Na therapy.</p>
+            <div class="svc-hub-chips">
+              <span class="svc-hub-chip">Pain &amp; Recovery</span>
+              <span class="svc-hub-chip">Facial Acupuncture</span>
+              <span class="svc-hub-chip">Herbal TCM</span>
+            </div>
+            <div class="svc-hub-footer">
+              <a href="/cat-acupuncture.html" class="svc-hub-link">Explore Service <i class="fa-solid fa-arrow-right"></i></a>
+              <a href="https://veravitanaturopathicclinic.janeapp.com/" target="_blank" rel="noopener" class="svc-hub-book">Book</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. Massage Therapy (RMT) -->
+        <article class="svc-hub-card">
+          <div class="svc-hub-media">
+            <span class="svc-hub-badge"><i class="fa-solid fa-hand-holding-heart"></i> 2,200-Hr RMT</span>
+            <img src="images/massage%20therapy%20-%20services%20page.jpg" alt="Registered Massage Therapy in Calgary" width="600" height="400" loading="lazy" decoding="async" onerror="this.src='images/placeholder-service.webp'" />
+          </div>
+          <div class="svc-hub-body">
+            <svg class="card-leaf-watermark" viewBox="0 0 100 100" aria-hidden="true"><use href="#art-veravita-leaf"/></svg>
+            <span class="svc-hub-leads"><i class="fa-solid fa-user-doctor"></i> Leads: Miranda Wolfe, RMT &amp; Jianing Chen, RMT</span>
+            <h3 class="svc-hub-title">Massage <em>Therapy</em></h3>
+            <p class="svc-hub-desc">Clinical therapeutic and relaxation massage incorporating myofascial release, TMJ work, manual lymphatic drainage, cupping, hot stone, and prenatal/postnatal care.</p>
+            <div class="svc-hub-chips">
+              <span class="svc-hub-chip">Myofascial &amp; TMJ</span>
+              <span class="svc-hub-chip">Lymphatic</span>
+              <span class="svc-hub-chip">Prenatal &amp; Postnatal</span>
+            </div>
+            <div class="svc-hub-footer">
+              <a href="/cat-massage-therapy.html" class="svc-hub-link">Explore Service <i class="fa-solid fa-arrow-right"></i></a>
+              <a href="https://veravitanaturopathicclinic.janeapp.com/#/staff_member/37" target="_blank" rel="noopener" class="svc-hub-book">Book</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5. Osteopathic Manual Therapy -->
+        <article class="svc-hub-card">
+          <div class="svc-hub-media">
+            <span class="svc-hub-badge"><i class="fa-solid fa-person-rays"></i> Structural Balance</span>
+            <img src="images/osteopathy%20-%20services%20page.png" alt="Manual Osteopathy in Calgary" width="600" height="400" loading="lazy" decoding="async" onerror="this.src='images/placeholder-service.webp'" />
+          </div>
+          <div class="svc-hub-body">
+            <svg class="card-leaf-watermark" viewBox="0 0 100 100" aria-hidden="true"><use href="#art-veravita-leaf"/></svg>
+            <span class="svc-hub-leads"><i class="fa-solid fa-user-doctor"></i> Leads: Amy Lutz, MOMSc &amp; Larissa Harper, MOT</span>
+            <h3 class="svc-hub-title">Osteopathic <em>Manual Therapy</em></h3>
+            <p class="svc-hub-desc">Gentle, hands-on manual osteopathy addressing underlying mechanical restrictions, joint mobility, and whole-body structural alignment.</p>
+            <div class="svc-hub-chips">
+              <span class="svc-hub-chip">Structural Alignment</span>
+              <span class="svc-hub-chip">Mobility</span>
+              <span class="svc-hub-chip">Gentle Hands-On</span>
+            </div>
+            <div class="svc-hub-footer">
+              <a href="/cat-osteopathy.html" class="svc-hub-link">Explore Service <i class="fa-solid fa-arrow-right"></i></a>
+              <a href="https://veravitanaturopathicclinic.janeapp.com/" target="_blank" rel="noopener" class="svc-hub-book">Book</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6. Complimentary Meet & Greet / Guidance Card -->
+        <article class="svc-hub-card svc-hub-card--cta">
+          <svg class="svc-cta-card-art" viewBox="0 0 280 300" aria-hidden="true"><use href="#art-botanical-branch"/></svg>
+          <div style="position:relative;z-index:1;">
+            <div class="svc-cta-icon"><i class="fa-solid fa-comments"></i></div>
+            <h3>Not Sure Where <em>to Start?</em></h3>
+            <p>Book a complimentary 15-minute Meet &amp; Greet to discuss your symptoms, ask questions, and map out the right combination of therapies for your goals.</p>
+            <ul class="svc-cta-perks">
+              <li><i class="fa-solid fa-check"></i> Zero-pressure intro visit (in-clinic or video)</li>
+              <li><i class="fa-solid fa-check"></i> Transparent CAD rates &amp; insurance receipts</li>
+              <li><i class="fa-solid fa-check"></i> Unit 104 – 14505 Bannister Rd SE, Calgary</li>
+            </ul>
+          </div>
+          <div class="svc-cta-actions">
+            <a href="https://veravitanaturopathicclinic.janeapp.com/" target="_blank" rel="noopener" class="btn-ihb btn-ihb--primary">
+              <span class="btn-ihb-blob"></span>
+              <span class="btn-ihb-default">Book Free Meet &amp; Greet</span>
+              <span class="btn-ihb-reveal"><i class="fa-solid fa-arrow-right"></i> Book Free Meet &amp; Greet</span>
             </a>
-            <p class="sf-desc">Naturopathic Medicine in Calgary. Personalised, evidence-based care.</p>
-            <div class="sf-social">
-              <a href="https://www.facebook.com/veravitaclinic/" target="_blank" rel="noopener" class="sf-social-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-              <a href="https://www.instagram.com/veravitaclinic/" target="_blank" rel="noopener" class="sf-social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-              <a href="https://www.tiktok.com/@veravitaclinic" target="_blank" rel="noopener" class="sf-social-btn" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
-            </div>
+            <a href="/pricing.html" class="svc-cta-pricing-link">View Full Clinic Pricing &rarr;</a>
           </div>
-          <div class="sf-col">
-            <h3 class="sf-col-title">Pages</h3>
-            <ul class="sf-links"><li><a href="/">Home</a></li><li><a href="/services.html">Services</a></li><li><a href="/about.html">About</a></li><li><a href="/contact.html">Contact</a></li><li><a href="/practitioners.html">Our Practitioners</a></li><li><a href="/faqs.html">FAQs</a></li><li><a href="/careers.html">Careers</a></li><li><a href="/pricing.html">Pricing</a></li></ul>
-          </div>
-          <div class="sf-col">
-            <h3 class="sf-col-title">Services</h3>
-            <ul class="sf-links"><li><a href="/cat-naturopathic.html">Naturopathic Medicine</a></li><li><a href="/cat-iv-therapy.html">Testing &amp; IV Therapy</a></li><li><a href="/cat-acupuncture.html">Acupuncture &amp; TCM</a></li><li><a href="/cat-massage-therapy.html">Massage Therapy</a></li><li><a href="/cat-osteopathy.html">Osteopathy</a></li></ul>
-          </div>
-          <div class="sf-col">
-            <h3 class="sf-col-title">Contact</h3>
-            <ul class="sf-links"><li><i class="fa-solid fa-phone"></i> (587) 585-2524</li><li><i class="fa-solid fa-envelope"></i> vnc@veravitaclinic.com</li><li><i class="fa-solid fa-location-dot"></i> <a href="https://www.google.com/maps/place/300,+14505+Bannister+Rd+SE+%23104,+Calgary,+AB+T2X+3J3/@50.9239402,-114.0734248,17z/data=!3m1!4b1!4m5!3m4!1s0x5371769bac7c5303:0xcc7e7b5f0db6e853!8m2!3d50.9239368!4d-114.0708499?entry=ttu&g_ep=EgoyMDI2MDQwNS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:none;">Unit 104 – 14505 Bannister Road SE, Calgary</a></li></ul>
-            <h3 class="sf-col-title" style="margin-top:1.5rem">Legal</h3>
-            <ul class="sf-links"><li><a href="/privacy-policy.html">Privacy Policy</a></li><li><a href="/terms-of-service.html">Terms of Service</a></li><li><a href="/cookie-policy.html">Cookie Policy</a></li></ul>
-          </div>
-        </div>
-        <div class="sf-bottom">
-          <p>&copy; 2026 VeraVita Naturopathic Clinic. All rights reserved.</p>
-          <p>Calgary, AB &middot; Naturopathic Medicine</p>
-          <p class="sf-powered">Powered by <a href="https://innovaition.ca/" target="_blank" rel="noopener noreferrer">Innovaition</a></p>
-        </div>
+        </article>
+
       </div>
     </div>
-  </footer>
+  </section>
 
-  <!-- PERFORMANCE UPGRADE 3: DEFERRED SCRIPTS -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
-  <script src="js/main.js" defer></script>
+</main>
+
+<footer class="sf-footer">
+  <div class="sf-fixed">
+    <div class="sf-deco" aria-hidden="true"><div class="sf-deco-1"></div><div class="sf-deco-2"></div><div class="sf-deco-3"></div></div>
+    <div class="sf-body">
+      <div class="sf-top">
+        <div class="sf-brand">
+          <a href="/" class="sf-logo">
+            <img src="images/Logo/logo.png" alt="VeraVita" class="sf-logo-img" width="203" height="90" loading="lazy" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="sf-logo-fallback" style="display:none;"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3C9.5 3 7 5 7 7.5c0 3.5 3.5 7 5 9.5 1.5-2.5 5-6 5-9.5C17 5 14.5 3 12 3Z" fill="#728C69"/></svg><span>VeraVita</span></div>
+          </a>
+          <p class="sf-desc">Naturopathic Medicine in Calgary. Personalised, evidence-based care.</p>
+          <div class="sf-social">
+            <a href="https://www.facebook.com/veravitaclinic/" target="_blank" rel="noopener" class="sf-social-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/veravitaclinic/" target="_blank" rel="noopener" class="sf-social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/@veravitaclinic" target="_blank" rel="noopener" class="sf-social-btn" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          </div>
+        </div>
+        <div class="sf-col">
+          <h3 class="sf-col-title">Pages</h3>
+          <ul class="sf-links"><li><a href="/">Home</a></li><li><a href="/services.html">Services</a></li><li><a href="/about.html">About</a></li><li><a href="/contact.html">Contact</a></li><li><a href="/practitioners.html">Our Practitioners</a></li><li><a href="/faqs.html">FAQs</a></li><li><a href="/careers.html">Careers</a></li><li><a href="/pricing.html">Pricing</a></li></ul>
+        </div>
+        <div class="sf-col">
+          <h3 class="sf-col-title">Services</h3>
+          <ul class="sf-links"><li><a href="/cat-naturopathic.html">Naturopathic Medicine</a></li><li><a href="/cat-iv-therapy.html">Testing &amp; IV Therapy</a></li><li><a href="/cat-acupuncture.html">Acupuncture &amp; TCM</a></li><li><a href="/cat-massage-therapy.html">Massage Therapy</a></li><li><a href="/cat-osteopathy.html">Osteopathy</a></li></ul>
+        </div>
+        <div class="sf-col">
+          <h3 class="sf-col-title">Contact</h3>
+          <ul class="sf-links"><li><i class="fa-solid fa-phone sf-contact-icon"></i> <a href="tel:+15875852524">(587) 585-2524</a></li><li><i class="fa-solid fa-envelope sf-contact-icon"></i> <a href="mailto:vnc@veravitaclinic.com">vnc@veravitaclinic.com</a></li><li><i class="fa-solid fa-location-dot sf-contact-icon"></i> <a href="https://www.google.com/maps/place/300,+14505+Bannister+Rd+SE+%23104,+Calgary,+AB+T2X+3J3/@50.9239402,-114.0734248,17z/" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:none;">Unit 104 – 14505 Bannister Road SE, Calgary</a></li></ul>
+          <h3 class="sf-col-title" style="margin-top:1.5rem">Legal</h3>
+          <ul class="sf-links"><li><a href="/privacy-policy.html">Privacy Policy</a></li><li><a href="/terms-of-service.html">Terms of Service</a></li><li><a href="/cookie-policy.html">Cookie Policy</a></li></ul>
+        </div>
+      </div>
+      <div class="sf-bottom">
+        <p>&copy; 2026 VeraVita Naturopathic Clinic. All rights reserved.</p>
+        <p>Calgary, AB &middot; Naturopathic Medicine</p>
+        <p class="sf-powered">Powered by <a href="https://innovaition.ca/" target="_blank" rel="noopener noreferrer">Innovaition</a></p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+<script src="js/main.js" defer></script>
 </body>
 </html>

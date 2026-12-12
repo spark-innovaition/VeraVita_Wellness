@@ -11,21 +11,58 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" type="image/png" href="images/Logo/favicon.png" />
-  
-  <!-- SEO UPGRADES: METADATA -->
+
+  <!-- SEO & SOCIAL METADATA -->
   <title>Naturopathic Practitioners in Calgary | Naturopathic Clinic Team in Calgary</title>
-  <meta name="description" content="Meet VeraVita's Top-Rated Calgary practitioners — naturopathic doctors, acupuncturists, RMTs, and osteopathic therapists delivering Expert, personalized care." />
-  
+  <meta name="description" content="Meet VeraVita's Top-Rated Calgary practitioners — naturopathic doctors, acupuncturists, 2,200-hour RMTs, and manual osteopathic therapists delivering personalized root-cause care." />
+  <link rel="canonical" href="https://www.veravitaclinic.com/practitioners.html" />
+  <meta property="og:title" content="Meet Our Calgary Practitioners | VeraVita Naturopathic Clinic" />
+  <meta property="og:description" content="Explore our integrative team of Naturopathic Doctors, Acupuncturists, Registered Massage Therapists, and Manual Osteopathic Therapists in South Calgary." />
+  <meta property="og:image" content="https://www.veravitaclinic.com/images/Practitioner%20Hero%20-%20Desktop.webp" />
+  <meta property="og:type" content="website" />
+
+  <!-- FONTS & CORE CSS -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-  <link rel="stylesheet" href="css/styles.css" />
-  
-  <!-- PERFORMANCE UPGRADE 1: SMART PRELOAD & PRECONNECT ENGINE -->
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- PERFORMANCE: NON-RENDER-BLOCKING FONT AWESOME -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" /></noscript>
+
+  <!-- PERFORMANCE: SMART DEVICE-SPLIT HERO PRELOAD -->
   <link rel="preload" as="image" href="images/Practitioner%20Hero%20-%20Desktop.webp" media="(min-width: 769px)" fetchpriority="high" />
   <link rel="preload" as="image" href="images/Practitioner%20Hero%20-%20Mobile.webp" media="(max-width: 768px)" fetchpriority="high" />
+
+  <!-- STRUCTURED DATA: CLINIC & PRACTITIONER DIRECTORY -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalClinic",
+    "name": "VeraVita Naturopathic Clinic",
+    "url": "https://www.veravitaclinic.com/practitioners.html",
+    "telephone": "+1-587-585-2524",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "14505 Bannister Road SE, Unit 104",
+      "addressLocality": "Calgary",
+      "addressRegion": "AB",
+      "postalCode": "T2X 3J3",
+      "addressCountry": "CA"
+    },
+    "employee": [
+      { "@type": "Person", "name": "Dr. Jill Nazar, ND", "jobTitle": "Founder & Naturopathic Doctor", "url": "https://www.veravitaclinic.com/dr-jill-nazar.html" },
+      { "@type": "Person", "name": "Dr. Viktoriia Taylor, DTCM", "jobTitle": "Registered Doctor of Acupuncture", "url": "https://www.veravitaclinic.com/dr-viktoriia-taylor.html" },
+      { "@type": "Person", "name": "Dr. Joseph Wei", "jobTitle": "Registered Acupuncturist", "url": "https://www.veravitaclinic.com/joseph-wei.html" },
+      { "@type": "Person", "name": "Jianing Chen", "jobTitle": "Registered Acupuncturist, TCMP & RMT", "url": "https://www.veravitaclinic.com/jianing-chen.html" },
+      { "@type": "Person", "name": "Miranda Wolfe, RMT", "jobTitle": "Registered Massage Therapist", "url": "https://www.veravitaclinic.com/miranda-wolfe.html" },
+      { "@type": "Person", "name": "Amy Lutz, MOMSc", "jobTitle": "Manual Osteopathic Therapist", "url": "https://www.veravitaclinic.com/amy-lutz.html" },
+      { "@type": "Person", "name": "Larissa Harper, MOT, BSc (Kin)", "jobTitle": "Manual Osteopathic Therapist", "url": "https://www.veravitaclinic.com/larissa-harper.html" }
+    ]
+  }
+  </script>
 
   <style>
     /* FIXED NAVBAR */
@@ -36,20 +73,24 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       z-index: 1000;
       background-color: rgba(255, 255, 255, 0.95);
       backdrop-filter: blur(8px);
-      box-shadow: 0 4px 20px rgba(0,0,0,0.05); 
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
       width: 100%;
     }
+    body { padding-top: 80px; background-color: #fbfcfb; }
 
-    body {
-      padding-top: 80px; 
+    /* BELOW-THE-FOLD RENDERING OPTIMIZATION */
+    .prac-cta-section,
+    .jot-section {
+      content-visibility: auto;
+      contain-intrinsic-size: auto 600px;
     }
 
-    /* INLINE TEXT LINKS (Clean bold green, underline on hover only) */
+    /* INLINE TEXT LINKS */
     .text-link {
       color: #2b5c43;
       text-decoration: none;
       font-weight: 600;
-      transition: color 0.3s ease, text-decoration 0.3s ease;
+      transition: color 0.3s ease;
     }
     .text-link:hover {
       color: #1e3528;
@@ -58,83 +99,424 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       text-underline-offset: 3px;
     }
 
-    /* FIX: HIGH-CONTRAST LINKS FOR DARK HERO OVERLAY (No messy underlines) */
-    .prac-hero-sub .text-link {
-      color: #a4cfae; /* Distinct bright sage green */
-      text-decoration: none;
-      font-weight: 600;
-    }
-    .prac-hero-sub .text-link:hover {
-      color: #ffffff;
-      text-decoration: underline;
-      text-decoration-color: #ffffff;
-      text-underline-offset: 3px;
-    }
-
-    /* CINEMATIC HERO (Centered with Dark Overlay & White Text) */
+    /* ====================================================
+       ARTWORK-FRAMED CINEMATIC HERO
+       ==================================================== */
     .prac-hero {
       position: relative;
-      min-height: 60vh;
+      min-height: 62vh;
       display: flex;
       align-items: center;
       justify-content: center;
       text-align: center;
-      padding: 4rem 20px;
-      background: linear-gradient(rgba(30, 53, 40, 0.65), rgba(30, 53, 40, 0.65)), url('images/Practitioner%20Hero%20-%20Desktop.webp') center/cover no-repeat;
-      background-attachment: fixed;
+      padding: 5.5rem 20px 6.5rem;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 50% 35%, rgba(30, 53, 40, 0.55) 0%, rgba(17, 32, 23, 0.82) 100%),
+        url('images/Practitioner%20Hero%20-%20Desktop.webp') center / cover no-repeat;
     }
-    
     @media (max-width: 768px) {
       .prac-hero {
-        background: linear-gradient(rgba(30, 53, 40, 0.65), rgba(30, 53, 40, 0.65)), url('images/Practitioner%20Hero%20-%20Mobile.webp') center/cover no-repeat;
-        background-attachment: scroll;
+        padding: 4.5rem 20px 5.5rem;
+        background:
+          radial-gradient(circle at 50% 35%, rgba(30, 53, 40, 0.62) 0%, rgba(17, 32, 23, 0.86) 100%),
+          url('images/Practitioner%20Hero%20-%20Mobile.webp') center / cover no-repeat;
       }
+    }
+
+    /* Botanical Gold & Sage Line-Art Hero Ornaments */
+    .hero-botanical {
+      position: absolute;
+      pointer-events: none;
+      z-index: 1;
+      opacity: 0.32;
+    }
+    .hero-botanical--left {
+      bottom: -10px;
+      left: -20px;
+      width: clamp(180px, 24vw, 340px);
+    }
+    .hero-botanical--right {
+      top: -10px;
+      right: -20px;
+      width: clamp(180px, 24vw, 340px);
+      transform: rotate(180deg);
     }
 
     .prac-hero .container-medium {
       position: relative;
       z-index: 2;
     }
-
-    .prac-hero .section-label {
-      color: #b0c4b1; 
+    .hero-gold-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      padding: 0.42rem 1.15rem;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(201, 169, 98, 0.45);
+      backdrop-filter: blur(6px);
+      color: #e9dfc4;
+      font-size: 0.78rem;
       font-weight: 600;
-      letter-spacing: 0.15em;
+      letter-spacing: 0.14em;
       text-transform: uppercase;
-      font-size: 0.85rem;
-      margin-bottom: 1rem;
-      display: block;
+      margin-bottom: 1.35rem;
     }
+    .hero-gold-eyebrow i { color: #c9a962; font-size: 0.75rem; }
 
     .prac-hero-title {
-      color: #ffffff; 
+      color: #ffffff;
       font-family: 'Libre Caslon Text', serif;
-      font-size: clamp(2.5rem, 6vw, 4.5rem);
+      font-size: clamp(2.6rem, 5.8vw, 4.4rem);
       line-height: 1.1;
-      margin-bottom: 1.5rem;
-      text-shadow: 0 4px 15px rgba(0,0,0,0.3);
+      margin-bottom: 1.35rem;
+      text-shadow: 0 4px 20px rgba(0, 0, 0, 0.32);
     }
-
+    .prac-hero-title em {
+      color: #dceada;
+      font-style: italic;
+    }
     .prac-hero-sub {
-      color: rgba(255, 255, 255, 0.9); 
-      font-size: 1.1rem;
-      line-height: 1.6;
-      max-width: 850px;
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 1.08rem;
+      line-height: 1.7;
+      max-width: 830px;
       margin: 0 auto;
     }
+    .prac-hero-sub .text-link {
+      color: #c7e5cc;
+      text-decoration: none;
+    }
+    .prac-hero-sub .text-link:hover {
+      color: #ffffff;
+      text-decoration: underline;
+    }
 
-    /* ALTERNATING SECTION BACKGROUNDS */
-    .prac-grid-section { background-color: #ffffff; padding: 5rem 0; }
-    .jot-section { background-color: #ffffff !important; } 
+    /* FLOATING TRUST RIBBON */
+    .prac-trust-ribbon-wrap {
+      position: relative;
+      z-index: 5;
+      margin-top: -2.25rem;
+      padding: 0 1.25rem;
+    }
+    .prac-trust-ribbon {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      border: 1px solid rgba(114, 140, 105, 0.22);
+      border-radius: 1.25rem;
+      padding: 1.15rem 2rem;
+      box-shadow: 0 16px 40px rgba(30, 53, 40, 0.08);
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.25rem;
+    }
+    .trust-ribbon-item {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.75rem;
+      font-size: 0.88rem;
+      color: #1e3528;
+      font-weight: 500;
+    }
+    .trust-ribbon-item:not(:last-child) {
+      border-right: 1px solid rgba(114, 140, 105, 0.18);
+      padding-right: 1rem;
+    }
+    .trust-ribbon-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: #eef4ee;
+      color: #2b5c43;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 0.88rem;
+    }
+    @media (max-width: 860px) {
+      .prac-trust-ribbon {
+        grid-template-columns: 1fr;
+        gap: 0.85rem;
+        padding: 1.25rem;
+      }
+      .trust-ribbon-item {
+        justify-content: flex-start;
+        border-right: none !important;
+        padding-right: 0 !important;
+      }
+    }
 
-    /* OVERRIDES FOR LEGIBILITY ON LIGHT BACKGROUNDS */
-    .prac-name { color: #1e3528; }
-    .prac-role { color: #4a6b53; }
-    .prac-desc { color: #4a4a4a; }
-    .jot-title { color: #1e3528 !important; }
-    .jot-desc { color: #4a4a4a !important; }
-    
-    /* CTA SECTION PARALLAX */
+    /* ====================================================
+       DIRECTORY SECTION WITH BOTANICAL WATERMARK & FILTERS
+       ==================================================== */
+    .prac-directory-section {
+      position: relative;
+      padding: 4.5rem 0 6rem;
+      overflow: hidden;
+      background:
+        radial-gradient(ellipse at top left, rgba(220, 234, 218, 0.35) 0%, transparent 55%),
+        radial-gradient(ellipse at bottom right, rgba(201, 169, 98, 0.08) 0%, transparent 50%),
+        #fbfcfb;
+    }
+    .dir-bg-artwork {
+      position: absolute;
+      top: 3rem;
+      right: -60px;
+      width: 420px;
+      opacity: 0.07;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .prac-directory-head {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 2.25rem;
+      position: relative;
+      z-index: 1;
+    }
+    .botanical-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.85rem;
+      margin-bottom: 0.85rem;
+      color: #c9a962;
+    }
+    .botanical-divider::before,
+    .botanical-divider::after {
+      content: '';
+      width: 56px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(201, 169, 98, 0.7), transparent);
+    }
+    .prac-directory-head h2 {
+      font-size: clamp(1.9rem, 3.5vw, 2.75rem);
+      color: #1e3528;
+      margin-bottom: 0.65rem;
+    }
+    .prac-directory-head p {
+      color: #4a574e;
+      font-size: 1rem;
+    }
+
+    /* DISCIPLINE FILTER PILLS */
+    .prac-filter-bar {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 3rem;
+      position: relative;
+      z-index: 1;
+    }
+    .prac-filter-btn {
+      padding: 0.6rem 1.25rem;
+      border-radius: 999px;
+      border: 1px solid rgba(114, 140, 105, 0.3);
+      background: #ffffff;
+      color: #2d4536;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.88rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      box-shadow: 0 2px 8px rgba(30, 53, 40, 0.03);
+    }
+    .prac-filter-btn:hover {
+      border-color: #728C69;
+      background: #f2f7f2;
+    }
+    .prac-filter-btn.active {
+      background: #1e3528;
+      border-color: #1e3528;
+      color: #ffffff;
+      box-shadow: 0 6px 18px rgba(30, 53, 40, 0.18);
+    }
+
+    /* BOUTIQUE PRACTITIONER CARDS GRID */
+    .prac-showcase-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+      position: relative;
+      z-index: 1;
+    }
+    @media (max-width: 980px) {
+      .prac-showcase-grid { grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+    }
+    @media (max-width: 620px) {
+      .prac-showcase-grid { grid-template-columns: 1fr; }
+    }
+
+    .prac-boutique-card {
+      position: relative;
+      background: #ffffff;
+      border: 1px solid rgba(114, 140, 105, 0.2);
+      border-radius: 1.35rem;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 10px 30px rgba(30, 53, 40, 0.05);
+      transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+    }
+    .prac-boutique-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 44px rgba(30, 53, 40, 0.11);
+      border-color: rgba(201, 169, 98, 0.55);
+    }
+    .prac-boutique-card.is-hidden {
+      display: none;
+    }
+
+    /* Subtle gold leaf watermark inside card body */
+    .card-leaf-watermark {
+      position: absolute;
+      bottom: 58px;
+      right: -12px;
+      width: 110px;
+      height: 110px;
+      opacity: 0.055;
+      pointer-events: none;
+      transition: opacity 0.35s ease, transform 0.35s ease;
+    }
+    .prac-boutique-card:hover .card-leaf-watermark {
+      opacity: 0.12;
+      transform: scale(1.06) rotate(-4deg);
+    }
+
+    .prac-img-stage {
+      position: relative;
+      aspect-ratio: 3 / 3.7;
+      background: linear-gradient(180deg, #eaf2ea 0%, #dce8dc 100%);
+      overflow: hidden;
+    }
+    .prac-img-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      transition: transform 0.55s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    }
+    .prac-boutique-card:hover .prac-img-stage img {
+      transform: scale(1.04);
+    }
+    .prac-discipline-pill {
+      position: absolute;
+      top: 1rem;
+      left: 1rem;
+      z-index: 2;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 1px solid rgba(114, 140, 105, 0.25);
+      color: #1e3528;
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+    }
+    .prac-discipline-pill i { color: #728C69; font-size: 0.72rem; }
+
+    .prac-card-content {
+      padding: 1.65rem 1.65rem 1.5rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      position: relative;
+      z-index: 1;
+    }
+    .prac-card-name {
+      font-family: 'Libre Caslon Text', serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #1e3528;
+      margin: 0 0 0.25rem;
+      line-height: 1.25;
+    }
+    .prac-card-role {
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #5b785f;
+      margin-bottom: 0.85rem;
+    }
+    .prac-focus-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-bottom: 0.95rem;
+    }
+    .prac-focus-tag {
+      font-size: 0.73rem;
+      font-weight: 500;
+      color: #2b4a37;
+      background: #f2f7f2;
+      border: 1px solid rgba(114, 140, 105, 0.2);
+      padding: 0.22rem 0.62rem;
+      border-radius: 999px;
+    }
+    .prac-card-bio {
+      font-size: 0.91rem;
+      color: #4a564d;
+      line-height: 1.65;
+      margin: 0 0 1.35rem;
+      flex: 1;
+    }
+
+    .prac-card-actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding-top: 1.1rem;
+      border-top: 1px solid rgba(114, 140, 105, 0.16);
+      margin-top: auto;
+    }
+    .prac-btn-profile {
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: #1e3528;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      transition: color 0.2s ease, gap 0.2s ease;
+    }
+    .prac-btn-profile:hover {
+      color: #728C69;
+      gap: 0.6rem;
+    }
+    .prac-btn-book {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.5rem 1.05rem;
+      border-radius: 999px;
+      background: #728C69;
+      color: #ffffff;
+      font-size: 0.82rem;
+      font-weight: 600;
+      transition: background 0.25s ease, transform 0.2s ease;
+    }
+    .prac-btn-book:hover {
+      background: #1e3528;
+      transform: translateY(-1px);
+    }
+
+    /* ====================================================
+       CTA SECTION PARALLAX & BOTANICAL FRAME
+       ==================================================== */
     .prac-cta-section {
       background: transparent !important;
       position: relative;
@@ -142,28 +524,32 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       padding: 6rem 0;
     }
     .prac-cta-section .section-bg-parallax {
-      position: absolute; top: -60px; left: 0;
-      width: 100%; height: calc(100% + 120px); z-index: 0;
+      position: absolute;
+      top: -60px;
+      left: 0;
+      width: 100%;
+      height: calc(100% + 120px);
+      z-index: 0;
       pointer-events: none;
-      will-change: transform; 
-      background: linear-gradient(rgba(247,250,248,0.95), rgba(247,250,248,0.95)),
+      will-change: transform;
+      background:
+        linear-gradient(rgba(241, 246, 241, 0.93), rgba(241, 246, 241, 0.93)),
         url('images/underlay%20pic%20desktop/Underlay%20pic%202.webp') center / cover no-repeat;
     }
     .prac-cta-section .prac-cta-inner { position: relative; z-index: 1; }
-
     .prac-cta-section .section-label { color: #4a6b53; }
     .prac-cta-title { color: #1e3528; }
     .prac-cta-sub { color: #4a4a4a; }
 
     @media (max-width: 860px) {
-      .prac-cta-section .section-bg-parallax {
-        background-attachment: scroll !important;
-        background: linear-gradient(rgba(247,250,248,0.95), rgba(247,250,248,0.95)),
-          url('images/mobile%20overlay%20pic/pexels-ameliacui-11983527.webp') center / cover no-repeat;
-      }
+      .prac-cta-section .section-bg-parallax { display: none !important; }
+      .prac-cta-section { background: #eef4ee !important; }
     }
 
-    /* CAREERS STATIC IMAGE REPLACEMENT */
+    /* CAREERS SECTION */
+    .jot-section { background-color: #ffffff !important; }
+    .jot-title { color: #1e3528 !important; }
+    .jot-desc { color: #4a4a4a !important; }
     .jot-image-wrap {
       width: 100%;
       height: 100%;
@@ -171,6 +557,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       position: relative;
       border-radius: 1.5rem;
       overflow: hidden;
+      box-shadow: 0 16px 40px rgba(30, 53, 40, 0.1);
     }
     .jot-image-wrap img {
       width: 100%;
@@ -187,6 +574,30 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WLXFFNWL"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
+
+<!-- SHARED SVG ARTWORK DEFINITIONS (Zero network requests) -->
+<svg width="0" height="0" style="position:absolute;visibility:hidden;" aria-hidden="true">
+  <defs>
+    <!-- Gold & Sage Botanical Branch -->
+    <g id="art-botanical-branch" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 290 C 65 220, 130 140, 235 30" stroke="#C9A962" stroke-width="1.6"/>
+      <path d="M55 242 C 30 212, 32 175, 66 162 C 84 192, 78 225, 55 242 Z" stroke="#C9A962" stroke-width="1.3" fill="rgba(201,169,98,0.08)"/>
+      <path d="M98 196 C 132 204, 164 188, 174 156 C 142 146, 110 164, 98 196 Z" stroke="#A8C99E" stroke-width="1.3" fill="rgba(168,201,158,0.08)"/>
+      <path d="M128 158 C 98 128, 102 92, 134 78 C 152 108, 148 140, 128 158 Z" stroke="#C9A962" stroke-width="1.3" fill="rgba(201,169,98,0.08)"/>
+      <path d="M172 112 C 204 120, 236 104, 246 74 C 214 66, 184 82, 172 112 Z" stroke="#A8C99E" stroke-width="1.3"/>
+      <path d="M202 72 C 184 48, 190 22, 216 14 C 228 36, 222 58, 202 72 Z" stroke="#C9A962" stroke-width="1.3"/>
+      <circle cx="88" cy="142" r="3" fill="#C9A962"/>
+      <circle cx="168" cy="142" r="2.5" fill="#A8C99E"/>
+      <circle cx="244" cy="48" r="3" fill="#C9A962"/>
+    </g>
+    <!--VeraVita Dual-Leaf Emblem Watermark -->
+    <g id="art-veravita-leaf" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M34 92 C 36 58, 56 26, 88 10 C 84 46, 66 74, 34 92 Z" stroke="#728C69" stroke-width="2.2" fill="rgba(114,140,105,0.12)"/>
+      <path d="M34 92 C 52 64, 68 38, 84 14" stroke="#C9A962" stroke-width="1.6"/>
+      <path d="M28 92 C 14 72, 14 48, 26 32 C 36 50, 36 72, 28 92 Z" stroke="#C9A962" stroke-width="2" fill="rgba(201,169,98,0.12)"/>
+    </g>
+  </defs>
+</svg>
 
 <nav class="navbar">
   <div class="container">
@@ -217,11 +628,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             </a>
             <a href="/cat-acupuncture.html" class="nav-dd-item">
               <div class="nav-dd-icon"><i class="fa-solid fa-hand-sparkles"></i></div>
-              <div class="nav-dd-text"><strong>Acupuncture &amp; TCM</strong><span>Leads: Dr. Taylor &amp; Dr. Joseph Wei</span></div>
+              <div class="nav-dd-text"><strong>Acupuncture &amp; TCM</strong><span>Leads: Dr. Viktoriia Taylor &amp; Dr. Joseph Wei</span></div>
             </a>
             <a href="/cat-massage-therapy.html" class="nav-dd-item">
               <div class="nav-dd-icon"><i class="fa-solid fa-hand-holding-heart"></i></div>
-              <div class="nav-dd-text"><strong>Massage Therapy</strong><span>Registered Massage Therapy</span></div>
+              <div class="nav-dd-text"><strong>Massage Therapy</strong><span>Leads: Jianing Chen &amp; Miranda Wolfe</span></div>
             </a>
             <a href="/cat-osteopathy.html" class="nav-dd-item">
               <div class="nav-dd-icon"><i class="fa-solid fa-person-rays"></i></div>
@@ -246,101 +657,239 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </nav>
 
 <main id="main-content">
+
+  <!-- ARTWORK-FRAMED HERO -->
   <section class="prac-hero">
+    <svg class="hero-botanical hero-botanical--left" viewBox="0 0 280 300" aria-hidden="true"><use href="#art-botanical-branch"/></svg>
+    <svg class="hero-botanical hero-botanical--right" viewBox="0 0 280 300" aria-hidden="true"><use href="#art-botanical-branch"/></svg>
+
     <div class="container-medium">
-      <span class="section-label">Medical Professionals</span>
-      <h1 class="prac-hero-title">Our Practitioners<br /><em>in Calgary</em></h1> 
-      <p class="prac-hero-sub">VeraVita's Calgary practitioners include Dr. Jill Nazar, ND (<a href="/cat-naturopathic.html" class="text-link">Naturopathic Medicine</a> and <a href="/cat-iv-therapy.html" class="text-link">IV Therapy</a>), Dr. Viktoriia Taylor, DTCM, Dr. Joseph Wei, and Jianing Chen (<a href="/cat-acupuncture.html" class="text-link">Acupuncture</a>), and Amy Lutz, MOMSc, and Larissa Harper, MOT (<a href="/cat-osteopathy.html" class="text-link">Osteopathy</a>). View individual profiles or book an appointment today.</p> 
+      <div class="hero-gold-eyebrow">
+        <i class="fa-solid fa-spa"></i> Integrative Medical &amp; Wellness Team
+      </div>
+      <h1 class="prac-hero-title">Our Practitioners<br /><em>in Calgary, AB</em></h1>
+      <p class="prac-hero-sub">
+        VeraVita's collaborative South Calgary team brings together Dr. Jill Nazar, ND (<a href="/cat-naturopathic.html" class="text-link">Naturopathic Medicine</a> &amp; <a href="/cat-iv-therapy.html" class="text-link">IV Therapy</a>), Dr. Viktoriia Taylor, DTCM, Dr. Joseph Wei, and Jianing Chen (<a href="/cat-acupuncture.html" class="text-link">Acupuncture &amp; TCM</a>), Jianing Chen and Miranda Wolfe, RMT (<a href="/cat-massage-therapy.html" class="text-link">Massage Therapy</a>), and Amy Lutz, MOMSc, and Larissa Harper, MOT (<a href="/cat-osteopathy.html" class="text-link">Osteopathy</a>).
+      </p>
     </div>
   </section>
 
-  <section class="prac-grid-section">
+  <!-- FLOATING CLINICAL TRUST RIBBON -->
+  <div class="prac-trust-ribbon-wrap">
+    <div class="prac-trust-ribbon">
+      <div class="trust-ribbon-item">
+        <span class="trust-ribbon-icon"><i class="fa-solid fa-award"></i></span>
+        <span>Licensed &amp; Accredited Calgary Clinicians</span>
+      </div>
+      <div class="trust-ribbon-item">
+        <span class="trust-ribbon-icon"><i class="fa-solid fa-people-arrows"></i></span>
+        <span>5 Integrative Disciplines Under One Roof</span>
+      </div>
+      <div class="trust-ribbon-item">
+        <span class="trust-ribbon-icon"><i class="fa-solid fa-file-shield"></i></span>
+        <span>Eligible for Extended Health Insurance Plans</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRACTITIONER DIRECTORY & INTERACTIVE DISCIPLINE FILTER -->
+  <section class="prac-directory-section">
+    <svg class="dir-bg-artwork" viewBox="0 0 280 300" aria-hidden="true"><use href="#art-botanical-branch"/></svg>
+
     <div class="container-medium">
-      <div class="prac-grid">
-
-        <div class="prac-card">
-          <div class="prac-photo-wrap">
-            <img src="images/Practitioner%20Main%20page/Dr.%20Jill%20Nazar,%20ND.webp" alt="Dr. Jill Nazar, ND" class="prac-photo" loading="lazy" decoding="async" onerror="this.src='images/placeholder-practitioner.webp'" />
-          </div>
-          <div class="prac-info">
-            <h3 class="prac-name">Dr. Jill Nazar, ND</h3>
-            <span class="prac-role">Founder &amp; Naturopathic Doctor</span>
-            <p class="prac-desc">Former Pediatric Medical Doctor with over a decade of experience, now leading VeraVita's naturopathic programs with a whole-body, evidence-informed approach.</p>
-            <a href="/dr-jill-nazar.html" class="prac-link">View Profile <i class="fa-solid fa-arrow-right"></i></a>
-          </div>
+      <div class="prac-directory-head">
+        <div class="botanical-divider" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 100 100"><use href="#art-veravita-leaf"/></svg>
         </div>
+        <h2>Meet the Experts Behind <em>Your Care</em></h2>
+        <p>Filter by specialty to find the right practitioner for your health goals, explore full clinical bios, or book directly online.</p>
+      </div>
 
-        <div class="prac-card">
-          <div class="prac-photo-wrap">
-            <img src="images/Practitioner%20Main%20page/Dr.%20Viktoriia%20Taylor,%20DTCM.webp" alt="Dr. Viktoriia Taylor, DTCM" class="prac-photo" loading="lazy" decoding="async" onerror="this.src='images/placeholder-practitioner.webp'" />
-          </div>
-          <div class="prac-info">
-            <h3 class="prac-name">Dr. Viktoriia Taylor, DTCM</h3>
-            <span class="prac-role">Registered Dr. of Acupuncture</span>
-            <p class="prac-desc">Former Western Medical Doctor in Ukraine with 10+ years of knowledge, now practising the full spectrum of Traditional Chinese Medicine and acupuncture at VeraVita.</p>
-            <a href="/dr-viktoriia-taylor.html" class="prac-link">View Profile <i class="fa-solid fa-arrow-right"></i></a>
-          </div>
-        </div>
+      <!-- Filter Controls -->
+      <div class="prac-filter-bar" role="tablist" aria-label="Filter practitioners by specialty">
+        <button class="prac-filter-btn active" data-filter="all" type="button">All Practitioners (7)</button>
+        <button class="prac-filter-btn" data-filter="naturopathic" type="button">Naturopathic &amp; IV</button>
+        <button class="prac-filter-btn" data-filter="acupuncture" type="button">Acupuncture &amp; TCM</button>
+        <button class="prac-filter-btn" data-filter="massage" type="button">Massage Therapy (RMT)</button>
+        <button class="prac-filter-btn" data-filter="osteopathy" type="button">Osteopathy</button>
+      </div>
 
-        <div class="prac-card">
-          <div class="prac-photo-wrap">
-            <img src="images/Practitioner%20Main%20page/Joseph%20Wei.webp" alt="Dr. Joseph Wei" class="prac-photo" loading="lazy" decoding="async" onerror="this.src='images/placeholder-practitioner.webp'" />
-          </div>
-          <div class="prac-info">
-            <h3 class="prac-name">Dr. Joseph Wei</h3>
-            <span class="prac-role">Registered Acupuncturist</span>
-            <p class="prac-desc">Over 20 years of clinical experience blending Traditional Chinese Medicine and modern diagnostics for comprehensive pain management and holistic wellness.</p>
-            <a href="/joseph-wei.html" class="prac-link">View Profile <i class="fa-solid fa-arrow-right"></i></a>
-          </div>
-        </div>
+      <!-- 7-Practitioner Boutique Grid -->
+      <div class="prac-showcase-grid" id="prac-showcase-grid">
 
-        <div class="prac-card">
-          <div class="prac-photo-wrap">
-            <img src="images/Practitioner%20Main%20page/Jianing%20Chen.webp" alt="Jianing Chen" class="prac-photo" loading="lazy" decoding="async" onerror="this.src='images/placeholder-practitioner.webp'" />
+        <!-- 1. Dr. Jill Nazar, ND -->
+        <article class="prac-boutique-card" data-disciplines="naturopathic">
+          <div class="prac-img-stage">
+            <span class="prac-discipline-pill"><i class="fa-solid fa-leaf"></i> Naturopathic &amp; IV Lead</span>
+            <img src="images/Practitioner%20Main%20page/Dr.%20Jill%20Nazar,%20ND.webp" alt="Dr. Jill Nazar, ND" width="600" height="740" loading="lazy" decoding="async" onerror="this.src='images/placeholder-practitioner.webp'" />
           </div>
-          <div class="prac-info">
-            <h3 class="prac-name">Jianing Chen</h3>
-            <span class="prac-role">R.Ac, TCMP, RMT</span>
-            <p class="prac-desc">With nearly 20 years of holistic healing experience, Jianing specializes in women's health, breast lymphatic drainage, pediatric wellness, and complex pain management through an integration of Acupuncture, TCM, and Massage Therapy.</p>
-            <a href="/jianing-chen.html" class="prac-link">View Profile <i class="fa-solid fa-arrow-right"></i></a>
+          <div class="prac-card-content">
+            <svg class="card-leaf-watermark" viewBox="0 0 100 100" aria-hidden="true"><use href="#art-veravita-leaf"/></svg>
+            <h3 class="prac-card-name">Dr. Jill Nazar, ND</h3>
+            <span class="prac-card-role">Founder &amp; Naturopathic Doctor</span>
+            <div class="prac-focus-tags">
+              <span class="prac-focus-tag">Functional Lab Testing</span>
+              <span class="prac-focus-tag">IV Nutrient Therapy</span>
+              <span class="prac-focus-tag">Hormones &amp; Pediatric Care</span>
+            </div>
+            <p class="prac-card-bio">Former Pediatric Medical Doctor with over a decade of clinical experience, leading VeraVita's naturopathic and IV programs with a whole-body, root-cause approach.</p>
+            <div class="prac-card-actions">
+              <a href="/dr-jill-nazar.html" class="prac-btn-profile">View Profile <i class="fa-solid fa-arrow-right"></i></a>
+              <a href="https://veravitanaturopathicclinic.janeapp.com/locations/veravita-naturopathic-clinic/book#/staff_member/1" target="_blank" rel="noopener" class="prac-btn-book"><i class="fa-regular fa-calendar-check"></i> Book</a>
+            </div>
           </div>
-        </div>
+        </article>
 
-        <div class="prac-card">
-          <div class="prac-photo-wrap">
-            <img src="images/Practitioner%20Main%20page/Amy%20lutz%20Main%20page.webp" alt="Amy Lutz, MOMSc" class="prac-photo" loading="lazy" decoding="async" onerror="this.src='images/placeholder-practitioner.webp'" />
+        <!-- 2. Dr. Viktoriia Taylor, DTCM -->
+        <article class="prac-boutique-card" data-disciplines="acupuncture">
+          <div class="prac-img-stage">
+            <span class="prac-discipline-pill"><i class="fa-solid fa-hand-sparkles"></i> Acupuncture &amp; TCM</span>
+            <img src="images/Practitioner%20Main%20page/Dr.%20Viktoriia%20Taylor,%20DTCM.webp" alt="Dr. Viktoriia Taylor, DTCM" width="600" height="740" loading="lazy" decoding="async" onerror="this.src='images/placeholder-practitioner.webp'" />
           </div>
-          <div class="prac-info">
-            <h3 class="prac-name">Amy Lutz, MOMSc</h3>
-            <span class="prac-role">Manual Osteopathic Therapist</span>
-            <p class="prac-desc">With 12 years of nursing experience and 4,200 hours of osteopathic training, Amy offers gentle, hands-on care to restore balance, improve mobility, and support the body's natural healing.</p>
-            <a href="/amy-lutz.html" class="prac-link">View Profile <i class="fa-solid fa-arrow-right"></i></a>
+          <div class="prac-card-content">
+            <svg class="card-leaf-watermark" viewBox="0 0 100 100" aria-hidden="true"><use href="#art-veravita-leaf"/></svg>
+            <h3 class="prac-card-name">Dr. Viktoriia Taylor, DTCM</h3>
+            <span class="prac-card-role">Registered Dr. of Acupuncture</span>
+            <div class="prac-focus-tags">
+              <span class="prac-focus-tag">Traditional &amp; Facial Acupuncture</span>
+              <span class="prac-focus-tag">Herbal Medicine</span>
+              <span class="prac-focus-tag">Pediatric Needleless</span>
+            </div>
+            <p class="prac-card-bio">Former Western Medical Doctor in Ukraine with 10+ years of clinical knowledge, practising the full spectrum of Traditional Chinese Medicine and acupuncture.</p>
+            <div class="prac-card-actions">
+              <a href="/dr-viktoriia-taylor.html" class="prac-btn-profile">View Profile <i class="fa-solid fa-arrow-right"></i></a>
+              <a href="https://veravitanaturopathicclinic.janeapp.com/locations/veravita-naturopathic-clinic/book#/staff_member/8" target="_blank" rel="noopener" class="prac-btn-book"><i class="fa-regular fa-calendar-check"></i> Book</a>
+            </div>
           </div>
-        </div>
+        </article>
 
-        <div class="prac-card">
-          <div class="prac-photo-wrap">
-            <img src="images/Practitioner%20Main%20page/Larissa%20Harper.webp" alt="Larissa Harper, MOT, BSc (Kin)" class="prac-photo" loading="lazy" decoding="async" onerror="this.src='images/placeholder-practitioner.webp'" />
+        <!-- 3. Dr. Joseph Wei -->
+        <article class="prac-boutique-card" data-disciplines="acupuncture">
+          <div class="prac-img-stage">
+            <span class="prac-discipline-pill"><i class="fa-solid fa-hand-sparkles"></i> Acupuncture &amp; TCM</span>
+            <img src="images/Practitioner%20Main%20page/Joseph%20Wei.webp" alt="Dr. Joseph Wei" width="600" height="740" loading="lazy" decoding="async" onerror="this.src='images/placeholder-practitioner.webp'" />
           </div>
-          <div class="prac-info">
-            <h3 class="prac-name">Larissa Harper, MOT, BSc (Kin)</h3>
-            <span class="prac-role">Manual Osteopathic Therapist</span>
-            <p class="prac-desc">With a background in Kinesiology and a compassionate, client-centered approach, Larissa looks beyond surface symptoms to address the root factors contributing to pain and dysfunction.</p>
-            <a href="/larissa-harper.html" class="prac-link">View Profile <i class="fa-solid fa-arrow-right"></i></a>
+          <div class="prac-card-content">
+            <svg class="card-leaf-watermark" viewBox="0 0 100 100" aria-hidden="true"><use href="#art-veravita-leaf"/></svg>
+            <h3 class="prac-card-name">Dr. Joseph Wei</h3>
+            <span class="prac-card-role">Registered Acupuncturist</span>
+            <div class="prac-focus-tags">
+              <span class="prac-focus-tag">Pain Management</span>
+              <span class="prac-focus-tag">Tui Na &amp; Moxibustion</span>
+              <span class="prac-focus-tag">20+ Yrs Experience</span>
+            </div>
+            <p class="prac-card-bio">Over 20 years of clinical experience blending classical Traditional Chinese Medicine with modern diagnostics for complex pain relief and holistic recovery.</p>
+            <div class="prac-card-actions">
+              <a href="/joseph-wei.html" class="prac-btn-profile">View Profile <i class="fa-solid fa-arrow-right"></i></a>
+              <a href="https://veravitanaturopathicclinic.janeapp.com/" target="_blank" rel="noopener" class="prac-btn-book"><i class="fa-regular fa-calendar-check"></i> Book</a>
+            </div>
           </div>
-        </div>
+        </article>
+
+        <!-- 4. Jianing Chen -->
+        <article class="prac-boutique-card" data-disciplines="acupuncture massage">
+          <div class="prac-img-stage">
+            <span class="prac-discipline-pill"><i class="fa-solid fa-yin-yang"></i> Acupuncture, TCM &amp; RMT</span>
+            <img src="images/Practitioner%20Main%20page/Jianing%20Chen.webp" alt="Jianing Chen, R.Ac, TCMP, RMT" width="600" height="740" loading="lazy" decoding="async" onerror="this.src='images/placeholder-practitioner.webp'" />
+          </div>
+          <div class="prac-card-content">
+            <svg class="card-leaf-watermark" viewBox="0 0 100 100" aria-hidden="true"><use href="#art-veravita-leaf"/></svg>
+            <h3 class="prac-card-name">Jianing Chen</h3>
+            <span class="prac-card-role">R.Ac, TCMP, RMT</span>
+            <div class="prac-focus-tags">
+              <span class="prac-focus-tag">Women's Health</span>
+              <span class="prac-focus-tag">Lymphatic Drainage</span>
+              <span class="prac-focus-tag">Acupuncture &amp; Massage</span>
+            </div>
+            <p class="prac-card-bio">With nearly 20 years of holistic healing experience, Jianing integrates Acupuncture, TCM, and Massage Therapy for women's wellness, lymphatic care, and pain relief.</p>
+            <div class="prac-card-actions">
+              <a href="/jianing-chen.html" class="prac-btn-profile">View Profile <i class="fa-solid fa-arrow-right"></i></a>
+              <a href="https://veravitanaturopathicclinic.janeapp.com/" target="_blank" rel="noopener" class="prac-btn-book"><i class="fa-regular fa-calendar-check"></i> Book</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5. Miranda Wolfe, RMT -->
+        <article class="prac-boutique-card" data-disciplines="massage">
+          <div class="prac-img-stage">
+            <span class="prac-discipline-pill"><i class="fa-solid fa-hand-holding-heart"></i> Massage Therapy (RMT)</span>
+            <img src="images/Practitioner%20Main%20page/MIRANDA%20WOLFE.webp" alt="Miranda Wolfe, RMT" width="600" height="740" loading="lazy" decoding="async" onerror="this.src='images/placeholder-practitioner.webp'" />
+          </div>
+          <div class="prac-card-content">
+            <svg class="card-leaf-watermark" viewBox="0 0 100 100" aria-hidden="true"><use href="#art-veravita-leaf"/></svg>
+            <h3 class="prac-card-name">Miranda Wolfe, RMT</h3>
+            <span class="prac-card-role">Registered Massage Therapist</span>
+            <div class="prac-focus-tags">
+              <span class="prac-focus-tag">Myofascial &amp; TMJ</span>
+              <span class="prac-focus-tag">Lymphatic Drainage</span>
+              <span class="prac-focus-tag">2,200-Hr RMT</span>
+            </div>
+            <p class="prac-card-bio">A 2,200-hour Vicars School graduate, former competitive athlete, and educator offering myofascial release, TMJ massage, manual lymphatic drainage, cupping, hot stone, and postnatal care.</p>
+            <div class="prac-card-actions">
+              <a href="/miranda-wolfe.html" class="prac-btn-profile">View Profile <i class="fa-solid fa-arrow-right"></i></a>
+              <a href="https://veravitanaturopathicclinic.janeapp.com/#/staff_member/37" target="_blank" rel="noopener" class="prac-btn-book"><i class="fa-regular fa-calendar-check"></i> Book</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6. Amy Lutz, MOMSc -->
+        <article class="prac-boutique-card" data-disciplines="osteopathy">
+          <div class="prac-img-stage">
+            <span class="prac-discipline-pill"><i class="fa-solid fa-person-rays"></i> Osteopathy</span>
+            <img src="images/Practitioner%20Main%20page/Amy%20lutz%20Main%20page.webp" alt="Amy Lutz, MOMSc" width="600" height="740" loading="lazy" decoding="async" onerror="this.src='images/placeholder-practitioner.webp'" />
+          </div>
+          <div class="prac-card-content">
+            <svg class="card-leaf-watermark" viewBox="0 0 100 100" aria-hidden="true"><use href="#art-veravita-leaf"/></svg>
+            <h3 class="prac-card-name">Amy Lutz, MOMSc</h3>
+            <span class="prac-card-role">Manual Osteopathic Therapist</span>
+            <div class="prac-focus-tags">
+              <span class="prac-focus-tag">Classical Osteopathy</span>
+              <span class="prac-focus-tag">Pediatric Osteopathy</span>
+              <span class="prac-focus-tag">4,200-Hr Training</span>
+            </div>
+            <p class="prac-card-bio">Combining 12 years of nursing experience with 4,200 hours of osteopathic training, Amy delivers gentle, hands-on structural alignment and whole-body balance.</p>
+            <div class="prac-card-actions">
+              <a href="/amy-lutz.html" class="prac-btn-profile">View Profile <i class="fa-solid fa-arrow-right"></i></a>
+              <a href="https://veravitanaturopathicclinic.janeapp.com/locations/veravita-naturopathic-clinic/book#/staff_member/15" target="_blank" rel="noopener" class="prac-btn-book"><i class="fa-regular fa-calendar-check"></i> Book</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 7. Larissa Harper, MOT, BSc (Kin) -->
+        <article class="prac-boutique-card" data-disciplines="osteopathy">
+          <div class="prac-img-stage">
+            <span class="prac-discipline-pill"><i class="fa-solid fa-person-rays"></i> Osteopathy</span>
+            <img src="images/Practitioner%20Main%20page/Larissa%20Harper.webp" alt="Larissa Harper, MOT, BSc (Kin)" width="600" height="740" loading="lazy" decoding="async" onerror="this.src='images/placeholder-practitioner.webp'" />
+          </div>
+          <div class="prac-card-content">
+            <svg class="card-leaf-watermark" viewBox="0 0 100 100" aria-hidden="true"><use href="#art-veravita-leaf"/></svg>
+            <h3 class="prac-card-name">Larissa Harper, MOT, BSc (Kin)</h3>
+            <span class="prac-card-role">Manual Osteopathic Therapist</span>
+            <div class="prac-focus-tags">
+              <span class="prac-focus-tag">Kinesiology-Informed</span>
+              <span class="prac-focus-tag">Root-Cause Mobility</span>
+              <span class="prac-focus-tag">Structural Balance</span>
+            </div>
+            <p class="prac-card-bio">With a degree in Kinesiology and a compassionate, client-centered approach, Larissa looks beyond surface symptoms to resolve underlying mechanical pain and dysfunction.</p>
+            <div class="prac-card-actions">
+              <a href="/larissa-harper.html" class="prac-btn-profile">View Profile <i class="fa-solid fa-arrow-right"></i></a>
+              <a href="https://veravitanaturopathicclinic.janeapp.com/locations/veravita-naturopathic-clinic/book#/staff_member/36" target="_blank" rel="noopener" class="prac-btn-book"><i class="fa-regular fa-calendar-check"></i> Book</a>
+            </div>
+          </div>
+        </article>
 
       </div>
     </div>
   </section>
 
+  <!-- CTA BANNER -->
   <section class="prac-cta-section">
     <div class="section-bg-parallax"></div>
     <div class="prac-cta-inner container-medium">
       <div class="prac-cta-content">
         <span class="section-label">Get Started</span>
-        <h2 class="prac-cta-title">Ready to Experience<br /><em>Exceptional Care?</em></h2>
-        <p class="prac-cta-sub">Our practitioners are here to guide your wellness journey — from your first consultation to lasting results.</p>
+        <h2 class="prac-cta-title">Not Sure Which Practitioner<br /><em>Is Right for You?</em></h2>
+        <p class="prac-cta-sub">Start with a complimentary 15-minute Meet &amp; Greet or explore our five integrative wellness disciplines to find the best starting point for your goals.</p>
         <div class="prac-cta-btns">
           <a href="https://veravitanaturopathicclinic.janeapp.com/" target="_blank" rel="noopener" class="btn-ihb btn-ihb--primary">
             <span class="btn-ihb-blob"></span>
@@ -351,21 +900,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </div>
       <div class="prac-cta-img-wrap">
-        <img src="images/exceptional%20care.jpg" alt="Exceptional care at VeraVita" class="prac-cta-img" loading="lazy" decoding="async" />
+        <img src="images/exceptional%20care.jpg" alt="Exceptional care at VeraVita" class="prac-cta-img" width="600" height="480" loading="lazy" decoding="async" />
       </div>
     </div>
   </section>
 
-  <!-- JOIN OUR TEAM SECTION (Updated for active hiring) -->
+  <!-- JOIN OUR TEAM SECTION -->
   <section class="jot-section">
     <div class="jot-inner">
-
-      <!-- Left: Image -->
       <div class="jot-image-wrap">
-        <img src="images/careers.webp" alt="Join the VeraVita Clinic Team" loading="lazy" decoding="async" />
+        <img src="images/careers.webp" alt="Join the VeraVita Clinic Team" width="540" height="675" loading="lazy" decoding="async" />
       </div>
-
-      <!-- Right: Content -->
       <div class="jot-content">
         <span class="section-label" style="color: #4a6b53;"><i class="fa-solid fa-seedling"></i> &nbsp;Careers</span>
         <h2 class="jot-title">Interested in<br /><em>joining us?</em></h2>
@@ -382,9 +927,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <span class="btn-ihb-reveal"><i class="fa-solid fa-arrow-right"></i> Apply Now</span>
         </a>
       </div>
-
     </div>
   </section>
+
 </main>
 
 <footer class="sf-footer">
@@ -458,8 +1003,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
 
       <div class="sf-bottom">
-        <p>© 2026 VeraVita Naturopathic Clinic. All rights reserved.</p>
-        <p>Calgary, AB · Naturopathic Medicine</p>
+        <p>&copy; 2026 VeraVita Naturopathic Clinic. All rights reserved.</p>
+        <p>Calgary, AB &middot; Naturopathic Medicine</p>
         <p class="sf-powered">Powered by <a href="https://innovaition.ca/" target="_blank" rel="noopener noreferrer">Innovaition</a></p>
       </div>
     </div>
@@ -471,26 +1016,52 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <script src="js/main.js" defer></script>
 
 <script>
-// Smart Mobile Parallax Optimization
 document.addEventListener('DOMContentLoaded', function () {
+  /* Interactive Specialty Filter */
+  var filterBtns = document.querySelectorAll('.prac-filter-btn');
+  var cards = document.querySelectorAll('.prac-boutique-card');
+
+  filterBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var target = btn.getAttribute('data-filter');
+      filterBtns.forEach(function (b) { b.classList.remove('active'); });
+      btn.classList.add('active');
+
+      cards.forEach(function (card) {
+        var disciplines = (card.getAttribute('data-disciplines') || '').split(/\s+/);
+        var match = target === 'all' || disciplines.indexOf(target) !== -1;
+        card.classList.toggle('is-hidden', !match);
+      });
+
+      if (typeof gsap !== 'undefined') {
+        var visible = document.querySelectorAll('.prac-boutique-card:not(.is-hidden)');
+        gsap.fromTo(visible,
+          { opacity: 0, y: 16 },
+          { opacity: 1, y: 0, duration: 0.35, stagger: 0.05, ease: 'power2.out', clearProps: 'transform' }
+        );
+      }
+    });
+  });
+
+  /* Desktop-only GPU Parallax */
   if (typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined') return;
   gsap.registerPlugin(ScrollTrigger);
-  
-  let mm = gsap.matchMedia();
-  mm.add("(min-width: 861px)", () => {
+
+  var mm = gsap.matchMedia();
+  mm.add('(min-width: 861px)', function () {
     var section = document.querySelector('.prac-cta-section');
     var bg = section ? section.querySelector('.section-bg-parallax') : null;
     if (!section || !bg) return;
     gsap.fromTo(bg,
-      { y: -60 },
+      { y: -50 },
       {
-        y: 60,
+        y: 50,
         ease: 'none',
         scrollTrigger: {
           trigger: section,
           start: 'top bottom',
           end: 'bottom top',
-          scrub: 1, 
+          scrub: 1,
           invalidateOnRefresh: true
         }
       }

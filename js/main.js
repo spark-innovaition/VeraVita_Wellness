@@ -4,6 +4,105 @@
    =========================== */
 
 /* ============================================
+   CENTRALIZED PRACTITIONER REGISTRY
+   Add or edit practitioners here once to keep
+   Home, About, and Practitioners grids synced.
+   ============================================ */
+const VERAVITA_PRACTITIONERS = [
+  {
+    name: 'Dr. Jill Nazar, ND',
+    shortName: 'Dr. Jill Nazar',
+    shortTitle: 'Naturopathic Doctor',
+    aboutRole: 'Naturopathic Doctor',
+    role: 'Founder & Naturopathic Doctor',
+    url: '/dr-jill-nazar.html',
+    bookingUrl: 'https://veravitanaturopathicclinic.janeapp.com/locations/veravita-naturopathic-clinic/book#/staff_member/1',
+    image: 'images/Practitioner%20Main%20page/Dr.%20Jill%20Nazar,%20ND.webp',
+    alt: 'Dr. Jill Nazar, ND',
+    aboutDesc: 'Specialises in naturopathic medicine, chronic disease management, and preventive health.',
+    pracDesc: "Former Pediatric Medical Doctor with over a decade of experience, now leading VeraVita's naturopathic programs with a whole-body, evidence-informed approach."
+  },
+  {
+    name: 'Dr. Viktoriia Taylor, DTCM',
+    shortName: 'Dr. Viktoriia Taylor',
+    shortTitle: 'DTCM',
+    aboutRole: 'Registered Dr. of Acupuncture',
+    role: 'Registered Dr. of Acupuncture',
+    url: '/dr-viktoriia-taylor.html',
+    bookingUrl: 'https://veravitanaturopathicclinic.janeapp.com/locations/veravita-naturopathic-clinic/book#/staff_member/8',
+    image: 'images/Practitioner%20Main%20page/Dr.%20Viktoriia%20Taylor,%20DTCM.webp',
+    alt: 'Dr. Viktoriia Taylor, DTCM',
+    aboutDesc: 'Former Western Medical Doctor with 10+ years of experience in Traditional Chinese Medicine.',
+    pracDesc: 'Former Western Medical Doctor in Ukraine with 10+ years of knowledge, now practising the full spectrum of Traditional Chinese Medicine and acupuncture at VeraVita.'
+  },
+  {
+    name: 'Dr. Joseph Wei',
+    shortName: 'Dr. Joseph Wei',
+    shortTitle: 'Acupuncturist',
+    aboutRole: 'Registered Acupuncturist',
+    role: 'Registered Acupuncturist',
+    url: '/joseph-wei.html',
+    bookingUrl: 'https://veravitanaturopathicclinic.janeapp.com/',
+    image: 'images/Practitioner%20Main%20page/Joseph%20Wei.webp',
+    alt: 'Dr. Joseph Wei',
+    aboutDesc: 'Over 20 years of clinical experience blending TCM and modern diagnostics for pain and holistic health.',
+    pracDesc: 'Over 20 years of clinical experience blending Traditional Chinese Medicine and modern diagnostics for comprehensive pain management and holistic wellness.'
+  },
+  {
+    name: 'Jianing Chen',
+    shortName: 'Jianing Chen',
+    shortTitle: 'R.Ac, TCMP, RMT',
+    aboutRole: 'R.Ac, TCMP, RMT',
+    role: 'R.Ac, TCMP, RMT',
+    url: '/jianing-chen.html',
+    bookingUrl: 'https://veravitanaturopathicclinic.janeapp.com/',
+    image: 'images/Practitioner%20Main%20page/Jianing%20Chen.webp',
+    alt: 'Jianing Chen',
+    aboutDesc: 'Experienced practitioner blending therapeutic massage and Traditional Chinese Medicine for integrative healing and pain relief.',
+    pracDesc: "With nearly 20 years of holistic healing experience, Jianing specializes in women's health, breast lymphatic drainage, pediatric wellness, and complex pain management through an integration of Acupuncture, TCM, and Massage Therapy."
+  },
+  {
+    name: 'Miranda Wolfe, RMT',
+    shortName: 'Miranda Wolfe',
+    shortTitle: 'RMT',
+    aboutRole: 'Registered Massage Therapist',
+    role: 'Registered Massage Therapist',
+    url: '/miranda-wolfe.html',
+    bookingUrl: 'https://veravitanaturopathicclinic.janeapp.com/#/staff_member/37',
+    image: 'images/Practitioner%20Main%20page/MIRANDA%20WOLFE.webp',
+    alt: 'Miranda Wolfe, RMT',
+    aboutDesc: '2,200-hour RMT specializing in myofascial release, TMJ massage, manual lymphatic drainage, and therapeutic recovery.',
+    pracDesc: 'A 2,200-hour Vicars School graduate, former competitive athlete, and educator specializing in myofascial release, TMJ massage, manual lymphatic drainage, cupping, hot stone, and prenatal/postnatal care.'
+  },
+  {
+    name: 'Amy Lutz, MOMSc',
+    shortName: 'Amy Lutz',
+    shortTitle: 'MOMSc',
+    aboutRole: 'Manual Osteopathic Therapist',
+    role: 'Manual Osteopathic Therapist',
+    url: '/amy-lutz.html',
+    bookingUrl: 'https://veravitanaturopathicclinic.janeapp.com/locations/veravita-naturopathic-clinic/book#/staff_member/15',
+    image: 'images/Practitioner%20Main%20page/Amy%20lutz%20Main%20page.webp',
+    alt: 'Amy Lutz, MOMSc',
+    aboutDesc: 'Gentle, hands-on osteopathic care rooted in classical principles to restore balance and support natural healing.',
+    pracDesc: "With 12 years of nursing experience and 4,200 hours of osteopathic training, Amy offers gentle, hands-on care to restore balance, improve mobility, and support the body's natural healing."
+  },
+  {
+    name: 'Larissa Harper, MOT, BSc (Kin)',
+    shortName: 'Larissa Harper',
+    shortTitle: 'MOT, BSc (Kin)',
+    aboutRole: 'Manual Osteopathic Therapist',
+    role: 'Manual Osteopathic Therapist',
+    url: '/larissa-harper.html',
+    bookingUrl: 'https://veravitanaturopathicclinic.janeapp.com/locations/veravita-naturopathic-clinic/book#/staff_member/36',
+    image: 'images/Practitioner%20Main%20page/Larissa%20Harper.webp',
+    alt: 'Larissa Harper, MOT, BSc (Kin)',
+    aboutDesc: 'Kinesiology-informed, client-centred manual osteopathy focused on uncovering root causes of pain and dysfunction.',
+    pracDesc: 'With a background in Kinesiology and a compassionate, client-centered approach, Larissa looks beyond surface symptoms to address the root factors contributing to pain and dysfunction.'
+  }
+];
+
+/* ============================================
    DYNAMIC NAVBAR INJECTION (Site-wide)
    Centralized navigation for easy updating
    ============================================ */
@@ -22,9 +121,9 @@
       <div class="navbar-inner">
 
         <a href="/" class="navbar-logo">
-          <img src="images/Logo/logo.png" alt="VeraVita" class="logo-img logo-img--desktop"
+          <img src="images/Logo/logo.png" alt="VeraVita" class="logo-img logo-img--desktop" width="203" height="90"
                onerror="this.style.display='none'; var nx=this.nextElementSibling; nx.style.display='flex'; nx.nextElementSibling.style.display='inline';" />
-          <img src="images/Logo/logo.png" alt="VeraVita" class="logo-img logo-img--mobile" />
+          <img src="images/Logo/logo.png" alt="VeraVita" class="logo-img logo-img--mobile" width="135" height="60" />
           <div class="logo-icon" style="display:none;">
             <img src="images/Logo/logo.png" alt="VeraVita" style="width:100%;height:100%;object-fit:contain;" />
           </div>
@@ -50,7 +149,7 @@
               </a>
               <a href="/cat-massage-therapy.html" class="nav-dd-item">
                 <div class="nav-dd-icon"><i class="fa-solid fa-hand-holding-heart"></i></div>
-                <div class="nav-dd-text"><strong>Massage Therapy</strong><span>Leads: Jean-Wilson, Lisseth &amp; Johnvel</span></div>
+                <div class="nav-dd-text"><strong>Massage Therapy</strong><span>Leads: Jianing Chen &amp; Miranda Wolfe</span></div>
               </a>
               <a href="/cat-osteopathy.html" class="nav-dd-item">
                 <div class="nav-dd-icon"><i class="fa-solid fa-person-rays"></i></div>
@@ -76,6 +175,159 @@
       </div>
     </div>
   `;
+})();
+
+/* ============================================
+   AUTO-SYNC PRACTITIONER GRIDS
+   Keeps Home, About, and Practitioners grids
+   automatically updated from VERAVITA_PRACTITIONERS
+   ============================================ */
+(function syncPractitionerGrids() {
+  /* 1. Homepage (.full-width-track) */
+  const homeTrack = document.querySelector('.team-section .full-width-track');
+  if (homeTrack) {
+    homeTrack.innerHTML = VERAVITA_PRACTITIONERS.map(p => `
+      <a href="${p.url}" class="team-card-large" style="display:block;text-decoration:none;">
+        <img src="${p.image}" alt="${p.alt}" loading="lazy" decoding="async" onerror="this.src='images/placeholder-practitioner.webp'" />
+        <div class="tc-info">
+          <span class="tc-name">${p.shortName}</span>
+          <span class="tc-title">${p.shortTitle}</span>
+        </div>
+      </a>
+    `).join('');
+  }
+
+  /* 2. About Page (.tmd-top + .tmd-bottom) */
+  const tmdTop = document.querySelector('.tmd-section .tmd-top');
+  const tmdBottom = document.querySelector('.tmd-section .tmd-bottom');
+  if (tmdTop && tmdBottom) {
+    const renderAboutCard = p => `
+      <a href="${p.url}" class="tmd-card">
+        <img src="${p.image}" alt="${p.alt}" class="tmd-card-img" loading="lazy" decoding="async" onerror="this.src='images/placeholder-practitioner.webp'" />
+        <div class="tmd-card-overlay">
+          <h4>${p.name}</h4>
+          <span>${p.aboutRole}</span>
+          <p>${p.aboutDesc}</p>
+          <div class="tmd-card-cta">View Profile <i class="fa-solid fa-arrow-right"></i></div>
+        </div>
+      </a>
+    `;
+
+    const introEl = tmdTop.querySelector('.tmd-intro');
+    if (introEl) {
+      tmdTop.innerHTML = '';
+      tmdTop.appendChild(introEl);
+      tmdTop.insertAdjacentHTML('beforeend', VERAVITA_PRACTITIONERS.slice(0, 2).map(renderAboutCard).join(''));
+    }
+
+    const bottomPractitioners = VERAVITA_PRACTITIONERS.slice(2);
+    tmdBottom.style.gridTemplateColumns = `repeat(${Math.min(bottomPractitioners.length, 5)}, 1fr)`;
+    tmdBottom.innerHTML = bottomPractitioners.map(renderAboutCard).join('');
+  }
+
+  /* 3. Main Practitioners Directory ONLY (leaves category page .prac-grid intact) */
+  const isMainPractitionersPage = document.querySelector('.prac-hero') !== null;
+  const pracGrid = isMainPractitionersPage ? document.querySelector('.prac-grid-section .prac-grid') : null;
+  if (pracGrid) {
+    pracGrid.innerHTML = VERAVITA_PRACTITIONERS.map(p => `
+      <div class="prac-card">
+        <div class="prac-photo-wrap">
+          <img src="${p.image}" alt="${p.alt}" class="prac-photo" loading="lazy" decoding="async" onerror="this.src='images/placeholder-practitioner.webp'" />
+        </div>
+        <div class="prac-info">
+          <h3 class="prac-name">${p.name}</h3>
+          <span class="prac-role">${p.role}</span>
+          <p class="prac-desc">${p.pracDesc}</p>
+          <a href="${p.url}" class="prac-link">View Profile <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    `).join('');
+  }
+})();
+
+/* ============================================
+   MOBILE STICKY BOOKING BAR (Site-wide <= 768px)
+   Restores 1-tap booking on mobile where header
+   CTA is hidden; auto-detects practitioner links.
+   ============================================ */
+(function injectMobileStickyCTA() {
+  if (document.querySelector('.mobile-sticky-cta')) return;
+
+  const styleEl = document.createElement('style');
+  styleEl.textContent = `
+    .mobile-sticky-cta { display: none; }
+    @media (max-width: 768px) {
+      .mobile-sticky-cta {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 995;
+        padding: 0.75rem 1rem calc(0.75rem + env(safe-area-inset-bottom, 0px));
+        background: rgba(255, 255, 255, 0.96);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border-top: 1px solid var(--gray-5, #c2d4c2);
+        box-shadow: 0 -6px 24px rgba(30, 53, 40, 0.08);
+      }
+      .mobile-sticky-call {
+        width: 46px;
+        height: 46px;
+        border-radius: 50%;
+        border: 1.5px solid var(--gray-5, #c2d4c2);
+        background: #ffffff;
+        color: #1e3528;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        font-size: 1rem;
+      }
+      .mobile-sticky-book {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        height: 46px;
+        border-radius: 999px;
+        background: #728C69;
+        color: #ffffff;
+        font-family: var(--font-b, 'DM Sans', sans-serif);
+        font-weight: 600;
+        font-size: 0.9375rem;
+        text-decoration: none;
+      }
+    }
+  `;
+  document.head.appendChild(styleEl);
+
+  let bookHref = 'https://veravitanaturopathicclinic.janeapp.com/';
+  let bookLabel = 'Book an Appointment';
+
+  const pdHeroJaneBtn = document.querySelector('.pd-hero a[href*="janeapp.com"]');
+  if (pdHeroJaneBtn) {
+    bookHref = pdHeroJaneBtn.href;
+    const defaultSpan = pdHeroJaneBtn.querySelector('.btn-ihb-default');
+    const txt = (defaultSpan ? defaultSpan.textContent : pdHeroJaneBtn.textContent).trim();
+    if (txt) bookLabel = txt;
+  }
+
+  const bar = document.createElement('div');
+  bar.className = 'mobile-sticky-cta';
+  bar.setAttribute('aria-label', 'Quick booking actions');
+  bar.innerHTML = `
+    <a href="tel:+15875852524" class="mobile-sticky-call" aria-label="Call VeraVita Clinic">
+      <i class="fa-solid fa-phone"></i>
+    </a>
+    <a href="${bookHref}" target="_blank" rel="noopener" class="mobile-sticky-book">
+      <i class="fa-solid fa-calendar-check"></i> ${bookLabel}
+    </a>
+  `;
+  document.body.appendChild(bar);
 })();
 
 /* ---- Hero video source injection (device-aware) ---- */
@@ -228,10 +480,6 @@ if (typeof gsap !== 'undefined') {
   if (heroItems.length && typeof gsap !== 'undefined') {
     gsap.set(heroItems, { opacity: 0, y: 80 });
 
-    /* ScrollTrigger timeline — NO pin, hero is already fixed.
-       Spacer height controls total scroll distance.
-       Zoom is snappy (done by 35%), text appears at 38%, rest is read buffer. */
-    /* Animation scroll = 1.5 viewport heights for the zoom */
     var animEnd = Math.round(window.innerHeight * 1.5);
 
     const tl = gsap.timeline({
@@ -276,7 +524,6 @@ if (typeof ScrollTrigger !== 'undefined' && navbar) {
   });
 }
 
-
 /* ===========================
    HERO SPLIT — entrance animations
    =========================== */
@@ -316,11 +563,11 @@ if (typeof gsap !== 'undefined') {
     const items = grid.querySelectorAll('.stagger-item');
     gsap.from(items, {
       scrollTrigger: { trigger: grid, start: 'top 85%', toggleActions: 'play none none none' },
-      y: 20, /* CHANGE: Reduced from 50 to 20 for a shorter, subtler glide */
+      y: 20,
       opacity: 0, 
-      duration: 1.2, /* CHANGE: Increased from 0.7 to 1.2 for a smoother fade */
-      ease: 'power2.out', /* CHANGE: Changed from power3 to power2 for a softer deceleration */
-      stagger: 0.15 /* CHANGE: Slightly increased stagger for better flow */
+      duration: 1.2,
+      ease: 'power2.out',
+      stagger: 0.15
     });
   });
 
@@ -373,7 +620,7 @@ if (typeof gsap !== 'undefined') {
 const marqueeTrack = document.querySelector('.marquee-track');
 if (marqueeTrack) {
   const clone = marqueeTrack.innerHTML;
-  marqueeTrack.innerHTML += clone; // duplicate for seamless loop
+  marqueeTrack.innerHTML += clone;
 }
 
 /* ===========================
@@ -429,7 +676,6 @@ document.querySelectorAll('.faq-item').forEach(item => {
   const answer = item.querySelector('.faq-answer');
   if (!btn || !answer) return;
 
-  /* set initial state */
   if (!item.classList.contains('open')) {
     if (typeof gsap !== 'undefined') {
       gsap.set(answer, { height: 0, opacity: 0, paddingBottom: 0 });
@@ -439,7 +685,6 @@ document.querySelectorAll('.faq-item').forEach(item => {
   btn.addEventListener('click', () => {
     const isOpen = item.classList.contains('open');
 
-    /* close all */
     document.querySelectorAll('.faq-item.open').forEach(openItem => {
       openItem.classList.remove('open');
       const a = openItem.querySelector('.faq-answer');
@@ -461,9 +706,7 @@ document.querySelectorAll('.faq-item').forEach(item => {
 /* ===========================
    INTERIOR PAGE HERO ANIMATIONS
    =========================== */
-
 if (typeof gsap !== 'undefined') {
-  /* Video-backed heroes: prac-hero, careers-hero, page-hero, legal-hero */
   (function() {
     const hero = document.querySelector('.prac-hero, .careers-hero, .page-hero, .legal-hero');
     if (!hero) return;
@@ -478,19 +721,17 @@ if (typeof gsap !== 'undefined') {
     if (cta)     tl.from(cta,     { opacity: 0, y: 14, duration: 0.45 }, '-=0.25');
   })();
 
-  /* Service detail pages: text slides in from left, image from right */
   (function() {
     const sdContent = document.querySelector('.sd-hero-content');
     const sdImg     = document.querySelector('.sd-hero-img-wrap');
     if (!sdContent) return;
-    sdContent.classList.remove('reveal'); // handled manually below
-    if (sdImg) sdImg.classList.remove('reveal');   // prevent batch overwrite killing x-tween
+    sdContent.classList.remove('reveal');
+    if (sdImg) sdImg.classList.remove('reveal');
     const tl = gsap.timeline({ delay: 0.1, defaults: { ease: 'power3.out' } });
     tl.from(sdContent, { opacity: 0, x: -40, duration: 0.75 });
     if (sdImg) tl.from(sdImg, { opacity: 0, x: 40, duration: 0.75 }, '-=0.5');
   })();
 
-  /* Practitioner profile pages: text from left, photo from right */
   (function() {
     const pdContent = document.querySelector('.pd-hero-content');
     const pdPhoto   = document.querySelector('.pd-photo-wrap');
@@ -534,14 +775,9 @@ if (navToggle && navMenu) {
     }
   });
 
-  /* Don't close when interacting inside the menu itself */
   navMenu.addEventListener('click', e => e.stopPropagation());
-
-  /* Tap/click anywhere outside the menu closes it */
   document.addEventListener('click', () => closeMobileNav());
 
-  /* Closing the menu on scroll — record the scroll position when the menu opens
-     so accidental sub-pixel scroll on tap doesn't immediately close it */
   let openScrollY = 0;
   const observeOpen = new MutationObserver(() => {
     if (navMenu.classList.contains('open')) openScrollY = window.scrollY;
@@ -554,7 +790,6 @@ if (navToggle && navMenu) {
   }, { passive: true });
 }
 
-/* Nav-dropdown parent link: prevent navigation, toggle on mobile */
 document.querySelectorAll('.nav-dropdown > a').forEach(link => {
   link.addEventListener('click', e => {
     e.preventDefault();
@@ -569,7 +804,6 @@ document.querySelectorAll('.nav-dropdown > a').forEach(link => {
    FORM SUBMISSION
    =========================== */
 document.querySelectorAll('form').forEach(form => {
-  /* Skip forms with a real action (e.g. Web3Forms) */
   if (form.action && form.action !== '#' && !form.action.endsWith(window.location.pathname)) return;
   form.addEventListener('submit', e => {
     e.preventDefault();
@@ -627,7 +861,6 @@ if (typeof gsap !== 'undefined') {
     const el = document.getElementById('intro-tgs');
     if (!el) return;
 
-    /* Split text into spans per word */
     var text = el.textContent.trim();
     var words = text.split(/\s+/);
     el.innerHTML = words.map(function(w) {
@@ -635,8 +868,6 @@ if (typeof gsap !== 'undefined') {
     }).join(' ');
 
     var wordEls = el.querySelectorAll('.tgs-word');
-
-    /* Style: start dim, reveal to full color on scroll */
     gsap.set(wordEls, { opacity: 0.2 });
 
     gsap.to(wordEls, {
@@ -713,7 +944,6 @@ if (typeof gsap !== 'undefined') {
 (function initWordReveal() {
   if (typeof gsap === 'undefined') return;
   document.querySelectorAll('.js-word-reveal').forEach(el => {
-    /* Wrap every word in a span, preserving spaces */
     const words = el.textContent.trim().split(/\s+/);
     el.innerHTML = words.map(w => `<span class="word">${w}</span>`).join(' ');
 
@@ -743,7 +973,7 @@ if (typeof gsap !== 'undefined') {
   const cards = [...document.querySelectorAll('.value-card')];
   if (!cards.length) return;
 
-  const INACTIVE_ZONE = 0.7;   // dead zone: if cursor is this fraction from center, hide effect
+  const INACTIVE_ZONE = 0.7;
   let lastX = 0, lastY = 0, rafId = null;
 
   function update(mx, my) {
@@ -757,20 +987,16 @@ if (typeof gsap !== 'undefined') {
       const dist  = Math.hypot(mx - cx, my - cy);
       const dead  = 0.5 * Math.min(rect.width, rect.height) * INACTIVE_ZONE;
 
-      /* Inside inactive (center) zone — hide */
       if (dist < dead) { fx.style.setProperty('--active', '0'); return; }
 
-      /* Outside card proximity — hide */
       const near = mx > rect.left && mx < rect.right && my > rect.top && my < rect.bottom;
       fx.style.setProperty('--active', near ? '1' : '0');
       if (!near) return;
 
-      /* Angle from card center to cursor */
       const targetAngle = (180 * Math.atan2(my - cy, mx - cx)) / Math.PI + 90;
       const current     = parseFloat(fx.style.getPropertyValue('--start') || '0');
       const diff        = ((targetAngle - current + 180) % 360) - 180;
 
-      /* Smooth rotation */
       gsap.to(fx, {
         '--start': current + diff,
         duration: 2,
@@ -786,7 +1012,6 @@ if (typeof gsap !== 'undefined') {
     rafId = requestAnimationFrame(() => update(lastX, lastY));
   }, { passive: true });
 
-  /* Re-evaluate on scroll */
   window.addEventListener('scroll', () => {
     if (rafId) cancelAnimationFrame(rafId);
     rafId = requestAnimationFrame(() => update(lastX, lastY));
@@ -801,13 +1026,11 @@ if (typeof gsap !== 'undefined') {
   const grid   = document.querySelector('.sd-related-grid');
   if (!header || !grid) return;
 
-  /* Wrap existing header content in text div */
   const textWrap = document.createElement('div');
   textWrap.className = 'sd-related-header-text';
   while (header.firstChild) textWrap.appendChild(header.firstChild);
   header.appendChild(textWrap);
 
-  /* Arrow buttons */
   const arrowWrap = document.createElement('div');
   arrowWrap.className = 'sd-related-arrows';
   arrowWrap.innerHTML =
@@ -815,7 +1038,6 @@ if (typeof gsap !== 'undefined') {
     '<button class="sd-arrow" id="sd-next" aria-label="Next"><i class="fa-solid fa-arrow-right"></i></button>';
   header.appendChild(arrowWrap);
 
-  /* Scrollable grid */
   grid.style.overflowX      = 'auto';
   grid.style.scrollSnapType = 'x mandatory';
   grid.style.scrollbarWidth = 'none';
@@ -825,7 +1047,6 @@ if (typeof gsap !== 'undefined') {
   styleEl.textContent = '.sd-related-grid::-webkit-scrollbar{display:none}';
   document.head.appendChild(styleEl);
 
-  /* Snap each card */
   grid.querySelectorAll('.sd-rel-card').forEach(c => {
     c.style.scrollSnapAlign = 'start';
   });
@@ -874,7 +1095,9 @@ if (typeof gsap !== 'undefined') {
   ].join(', ');
 
   document.querySelectorAll(SELECTORS).forEach(section => {
-    /* Pause the CSS bg-drift animation so GSAP owns background-position */
+    /* Skip sections that already run a dedicated GPU .section-bg-parallax child */
+    if (section.querySelector('.section-bg-parallax')) return;
+
     section.style.animationPlayState = 'paused';
 
     gsap.fromTo(section,
