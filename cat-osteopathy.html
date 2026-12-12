@@ -11,45 +11,92 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" type="image/png" href="images/Logo/favicon.png" />
-  
-  <!-- SEO UPGRADES: METADATA -->
+
+  <!-- SEO & SOCIAL METADATA -->
   <title>Osteopathic Manual Therapy in Calgary | Osteopathic Treatment Near Me</title>
-  <meta name="description" content="Expert osteopathy in Calgary restoring alignment, mobility, and balance. Top-Rated hands-on osteopathic manual therapy with Amy Lutz, MOMSc &amp; Larissa Harper, MOT. Book online." />
-  
+  <meta name="description" content="Expert osteopathy in South Calgary restoring alignment, mobility, and balance. Hands-on osteopathic manual therapy with Amy Lutz, MOMSc &amp; Larissa Harper, MOT. Book online." />
+  <link rel="canonical" href="https://www.veravitaclinic.com/cat-osteopathy.html" />
+  <meta property="og:title" content="Osteopathy Clinic in Calgary | VeraVita Naturopathic Clinic" />
+  <meta property="og:description" content="Gentle, hands-on manual osteopathy with Amy Lutz, MOMSc and Larissa Harper, MOT, BSc (Kin) in South Calgary. Free 15-minute phone consultation available." />
+  <meta property="og:image" content="https://www.veravitaclinic.com/images/Service%20Hero%20secion%20images/Osteopathy%2016-9.webp" />
+  <meta property="og:type" content="website" />
+
+  <!-- FONTS & CORE STYLES -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
   <link rel="stylesheet" href="css/styles.css?v=2" />
 
-  <!-- PERFORMANCE UPGRADE 1: SMART DEVICE-SPLIT PRELOADING & PRECONNECT -->
-  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
+  <!-- PERFORMANCE: NON-RENDER-BLOCKING FONT AWESOME -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" /></noscript>
+
+  <!-- PERFORMANCE: SMART DEVICE-SPLIT HERO PRELOADING -->
   <link rel="preload" as="image" href="images/Service%20Hero%20secion%20images/Osteopathy%2016-9.webp" media="(min-width: 769px)" fetchpriority="high" />
   <link rel="preload" as="image" href="images/Service%20Hero%20secion%20images/Osteopathy%209-16.webp" media="(max-width: 768px)" fetchpriority="high" />
 
+  <!-- STRUCTURED DATA: OSTEOPATHY SERVICES & PROVIDERS -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalBusiness",
+    "name": "VeraVita Naturopathic Clinic — Osteopathy",
+    "url": "https://www.veravitaclinic.com/cat-osteopathy.html",
+    "telephone": "+1-587-585-2524",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "14505 Bannister Road SE, Unit 104",
+      "addressLocality": "Calgary",
+      "addressRegion": "AB",
+      "postalCode": "T2X 3J3",
+      "addressCountry": "CA"
+    },
+    "employee": [
+      {
+        "@type": "Person",
+        "name": "Amy Lutz, MOMSc",
+        "jobTitle": "Manual Osteopathic Therapist",
+        "url": "https://www.veravitaclinic.com/amy-lutz.html"
+      },
+      {
+        "@type": "Person",
+        "name": "Larissa Harper, MOT, BSc (Kin)",
+        "jobTitle": "Manual Osteopathic Therapist",
+        "url": "https://www.veravitaclinic.com/larissa-harper.html"
+      }
+    ],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Manual Osteopathy Services",
+      "itemListElement": [
+        { "@type": "Offer", "itemOffered": { "@type": "MedicalTherapy", "name": "Initial Appointment (Amy Lutz, MOMSc — 45 min)" }, "price": "110.00", "priceCurrency": "CAD" },
+        { "@type": "Offer", "itemOffered": { "@type": "MedicalTherapy", "name": "Initial Appointment (Larissa Harper, MOT — 60 min)" }, "price": "110.00", "priceCurrency": "CAD" },
+        { "@type": "Offer", "itemOffered": { "@type": "MedicalTherapy", "name": "Follow-Up Appointment (Amy Lutz, MOMSc — 30 min)" }, "price": "90.00", "priceCurrency": "CAD" },
+        { "@type": "Offer", "itemOffered": { "@type": "MedicalTherapy", "name": "Follow-Up Appointment (Larissa Harper, MOT — 45 min)" }, "price": "90.00", "priceCurrency": "CAD" },
+        { "@type": "Offer", "itemOffered": { "@type": "MedicalTherapy", "name": "Consultation (Amy Lutz, MOMSc — 15 min)" }, "price": "0.00", "priceCurrency": "CAD" }
+      ]
+    }
+  }
+  </script>
+
   <style>
-    /* FIXED NAVBAR */
-    .navbar {
-      position: fixed;
-      top: 0;
-      left: 0;
-      z-index: 1000;
-      background-color: rgba(255, 255, 255, 0.95);
-      backdrop-filter: blur(8px);
-      box-shadow: 0 4px 20px rgba(0,0,0,0.05); 
-      width: 100%;
+    body { background-color: #fbfcfb; }
+
+    /* BELOW-THE-FOLD RENDERING PERFORMANCE */
+    .svc-section,
+    .prac-grid-section,
+    #pricing {
+      content-visibility: auto;
+      contain-intrinsic-size: auto 650px;
     }
 
-    body {
-      padding-top: 80px; 
-    }
-
-    /* INLINE TEXT LINKS (Clean bold green, underline on hover only) */
+    /* INLINE TEXT LINKS */
     .text-link {
       color: #2b5c43;
       text-decoration: none;
       font-weight: 600;
-      transition: color 0.3s ease, text-decoration 0.3s ease;
+      transition: color 0.3s ease;
     }
     .text-link:hover {
       color: #1e3528;
@@ -58,176 +105,489 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       text-underline-offset: 3px;
     }
 
-    /* REMOVE UNDERLINES FROM HERO/H1 SECTION */
-    .cat-hero-desc .text-link {
-      text-decoration: none;
-    }
-    .cat-hero-desc .text-link:hover {
-      text-decoration: underline;
-      text-decoration-color: #1e3528;
-    }
-
-    /* CLEAN & LIGHT CATEGORY HERO */
-    .cat-hero {
-      position: relative;
-      min-height: 60vh;
+    /* SHARED BOTANICAL DIVIDER */
+    .botanical-divider {
       display: flex;
       align-items: center;
-      padding: 4rem 0;
-      background: linear-gradient(to right, rgba(255, 255, 255, 0.95) 0%, rgba(255, 255, 255, 0.6) 100%), url('images/Service Hero secion images/Osteopathy 16-9.webp') center/cover no-repeat;
+      justify-content: center;
+      gap: 0.85rem;
+      margin-bottom: 0.9rem;
     }
-    
+    .botanical-divider::before,
+    .botanical-divider::after {
+      content: '';
+      width: 56px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(201, 169, 98, 0.78), transparent);
+    }
+
+    /* ====================================================
+       ARTWORK-FRAMED CATEGORY HERO
+       ==================================================== */
+    .cat-hero {
+      position: relative;
+      min-height: 64vh;
+      display: flex;
+      align-items: center;
+      padding: 4.5rem 0 5.5rem;
+      overflow: hidden;
+      background:
+        linear-gradient(to right, rgba(255, 255, 255, 0.96) 0%, rgba(247, 250, 248, 0.88) 54%, rgba(247, 250, 248, 0.45) 100%),
+        url('images/Service%20Hero%20secion%20images/Osteopathy%2016-9.webp') center / cover no-repeat;
+    }
     @media (max-width: 768px) {
       .cat-hero {
-        background: linear-gradient(to bottom, rgba(255, 255, 255, 0.9) 0%, rgba(255, 255, 255, 0.7) 100%), url('images/Service Hero secion images/Osteopathy 9-16.webp') center/cover no-repeat;
+        min-height: auto;
+        padding: 3.5rem 0 4.5rem !important;
+        background:
+          linear-gradient(to bottom, rgba(255, 255, 255, 0.92) 0%, rgba(247, 250, 248, 0.85) 100%),
+          url('images/Service%20Hero%20secion%20images/Osteopathy%209-16.webp') center / cover no-repeat;
       }
     }
 
+    .cat-hero-botanical {
+      position: absolute;
+      bottom: -20px;
+      right: -20px;
+      width: clamp(180px, 22vw, 310px);
+      opacity: 0.22;
+      pointer-events: none;
+      z-index: 1;
+      transform: rotate(180deg);
+    }
     .cat-hero-content {
       position: relative;
       z-index: 2;
-      max-width: 750px;
+      max-width: 760px;
     }
+    .cat-eyebrow-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.4rem 1.1rem;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.9);
+      border: 1px solid rgba(201, 169, 98, 0.48);
+      color: #2b4c39;
+      font-size: 0.76rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 1.15rem;
+      box-shadow: 0 4px 14px rgba(30, 53, 40, 0.05);
+    }
+    .cat-eyebrow-pill i { color: #c9a962; }
 
     .cat-hero-title {
       color: #1e3528;
       font-family: 'Libre Caslon Text', serif;
-      font-size: clamp(2.5rem, 5vw, 4rem);
-      line-height: 1.1;
-      margin-bottom: 1rem;
+      font-size: clamp(2.5rem, 5vw, 4.1rem);
+      line-height: 1.08;
+      margin-bottom: 1.15rem;
     }
-
+    .cat-hero-title em { color: #5b785f; font-style: italic; }
     .cat-hero-desc {
-      color: #4a4a4a;
-      font-size: 1.1rem;
-      line-height: 1.7;
-      margin-bottom: 1.5rem;
+      color: #3f4d43;
+      font-size: 1.06rem;
+      line-height: 1.72;
+      margin-bottom: 1.35rem;
     }
-
     .cat-hero-lead {
-      color: #4a6b53;
-      font-weight: 500;
-      font-size: 0.95rem;
-      margin-bottom: 1.5rem;
-    }
-
-    .pricing-link {
-      display: inline-flex; 
-      align-items: center; 
+      display: inline-flex;
+      align-items: center;
       gap: 0.5rem;
-      padding: 0.625rem 1.375rem; 
-      border: 1.5px solid #4a6b53;
-      border-radius: 4rem; 
-      color: #4a6b53; 
-      font-size: 0.875rem;
-      font-weight: 600; 
-      text-decoration: none; 
-      transition: all 0.3s ease;
-      background: transparent;
-      margin-top: 0.5rem;
+      padding: 0.42rem 0.95rem;
+      border-radius: 999px;
+      background: #eef4ee;
+      border: 1px solid rgba(114, 140, 105, 0.28);
+      color: #1e3528;
+      font-weight: 600;
+      font-size: 0.88rem;
+      margin-bottom: 1.6rem;
     }
+    .cat-hero-lead i { color: #728C69; }
 
+    .cat-hero-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+      flex-wrap: wrap;
+    }
+    .pricing-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.82rem 1.5rem;
+      border: 1.5px solid #4a6b53;
+      border-radius: 999px;
+      color: #1e3528;
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+      background: rgba(255, 255, 255, 0.85);
+      transition: all 0.25s ease;
+    }
     .pricing-link:hover {
-      background: #4a6b53; 
+      background: #1e3528;
+      border-color: #1e3528;
       color: #ffffff;
     }
 
-    /* STRUCTURED INTRO SECTION WITH ELEVATED CARDS */
+    /* FLOATING TRUST RIBBON */
+    .cat-trust-wrap {
+      position: relative;
+      z-index: 4;
+      margin-top: -2.25rem;
+      padding: 0 1.25rem;
+    }
+    .cat-trust-bar {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      border: 1px solid rgba(114, 140, 105, 0.24);
+      border-radius: 1.25rem;
+      padding: 1.1rem 1.75rem;
+      box-shadow: 0 14px 36px rgba(30, 53, 40, 0.08);
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+    }
+    .cat-trust-item {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.7rem;
+      font-size: 0.87rem;
+      font-weight: 500;
+      color: #1e3528;
+    }
+    .cat-trust-item:not(:last-child) {
+      border-right: 1px solid rgba(114, 140, 105, 0.18);
+      padding-right: 0.85rem;
+    }
+    .cat-trust-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: #eef4ee;
+      color: #2b5c43;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 0.84rem;
+    }
+    @media (max-width: 860px) {
+      .cat-trust-bar { grid-template-columns: 1fr; padding: 1.15rem; }
+      .cat-trust-item { justify-content: flex-start; border-right: none !important; padding-right: 0 !important; }
+    }
+
+    /* ====================================================
+       STRUCTURED INTRO SECTION WITH BOTANICAL WATERMARKS
+       ==================================================== */
     .intro-section {
-      padding: 6rem 0;
+      padding: 5.5rem 0;
       background-color: #ffffff;
     }
     .intro-top {
-      max-width: 850px;
-      margin: 0 auto 4rem auto;
+      max-width: 840px;
+      margin: 0 auto 3.5rem;
       text-align: center;
     }
     .intro-top h2 {
       font-family: 'Libre Caslon Text', serif;
-      font-size: clamp(2rem, 4vw, 3rem);
+      font-size: clamp(2rem, 3.8vw, 2.85rem);
       color: #1e3528;
-      margin-bottom: 1.5rem;
-      line-height: 1.2;
-    }
-    .intro-top p {
-      font-size: 1.1rem;
-      color: #4a4a4a;
-      line-height: 1.7;
       margin-bottom: 1.25rem;
+      line-height: 1.18;
     }
+    .intro-top h2 em { color: #5b785f; }
+    .intro-top p {
+      font-size: 1.05rem;
+      color: #425046;
+      line-height: 1.72;
+      margin-bottom: 1.1rem;
+    }
+
     .intro-grid {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 2rem;
+      gap: 1.75rem;
     }
     @media (min-width: 768px) {
-      .intro-grid {
-        grid-template-columns: 1fr 1fr;
-      }
+      .intro-grid { grid-template-columns: 1fr 1fr; }
     }
-    
     .intro-card {
-      background: #f7faf8;
-      border-radius: 1.5rem;
-      padding: 3.5rem 2.5rem;
-      box-shadow: 0 4px 20px rgba(0,0,0,0.02);
-      border: 1px solid rgba(114, 140, 105, 0.1);
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(155deg, #f7faf8 0%, #eff5f0 100%);
+      border-radius: 1.4rem;
+      padding: 3rem 2.5rem;
+      border: 1px solid rgba(114, 140, 105, 0.22);
+      box-shadow: 0 10px 28px rgba(30, 53, 40, 0.04);
       display: flex;
       flex-direction: column;
       align-items: center;
       text-align: center;
-      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
     }
     .intro-card:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+      transform: translateY(-4px);
+      box-shadow: 0 16px 36px rgba(30, 53, 40, 0.08);
+      border-color: rgba(201, 169, 98, 0.55);
+    }
+    .card-leaf-watermark {
+      position: absolute;
+      bottom: -14px;
+      right: -14px;
+      width: 115px;
+      height: 115px;
+      opacity: 0.065;
+      pointer-events: none;
     }
     .intro-card-icon {
       display: flex;
       align-items: center;
       justify-content: center;
-      width: 64px;
-      height: 64px;
-      background-color: rgba(114, 140, 105, 0.1);
-      color: #4a6b53;
+      width: 60px;
+      height: 60px;
+      background-color: #1e3528;
+      color: #e9dfc4;
       border-radius: 50%;
-      font-size: 1.75rem;
-      margin-bottom: 1.5rem;
+      font-size: 1.45rem;
+      margin-bottom: 1.35rem;
     }
     .intro-card h3 {
       font-family: 'Libre Caslon Text', serif;
-      font-size: 1.75rem;
+      font-size: 1.6rem;
       color: #1e3528;
-      margin-bottom: 1.25rem;
-      line-height: 1.3;
+      margin-bottom: 1rem;
+      line-height: 1.28;
     }
+    .intro-card h3 em { color: #5b785f; }
     .intro-card p {
-      font-size: 1.05rem;
-      color: #4a4a4a;
+      font-size: 1rem;
+      color: #425046;
       line-height: 1.7;
       margin-bottom: 0;
+      position: relative;
+      z-index: 1;
     }
 
-    /* ALTERNATING SECTION BACKGROUNDS */
-    .svc-section { background-color: #f7faf8; padding: 5rem 0 6rem; }
-    .prac-grid-section { background-color: #ffffff; padding: 5rem 0; }
-    #pricing { background-color: #f7faf8; padding: 5rem 0 6.5rem; }
-    
-    .price-table th, .price-table td, .svc-section-header h2, .prac-name, .prac-role {
-      color: #1e3528;
+    /* ====================================================
+       SERVICES WE OFFER — 3 BOTANICAL CARDS
+       ==================================================== */
+    .svc-section {
+      background: linear-gradient(180deg, #f4f8f4 0%, #edf4ed 100%);
+      padding: 5.5rem 0 6rem !important;
     }
-    .svc-section-header p, .svc-cell-desc, .prac-desc {
-      color: #4a4a4a;
+    .svc-cards-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.75rem;
     }
-
-    /* CENTRALLY ALIGNED SERVICE CARDS */
-    .svc-cell-body {
+    @media (max-width: 900px) {
+      .svc-cards-3 { grid-template-columns: 1fr; }
+    }
+    .svc-boutique-card {
+      position: relative;
+      overflow: hidden;
+      background: #ffffff;
+      border: 1px solid rgba(114, 140, 105, 0.24);
+      border-radius: 1.35rem;
+      padding: 2.35rem 2rem;
       display: flex;
       flex-direction: column;
       align-items: center;
       text-align: center;
+      text-decoration: none;
+      color: inherit;
+      box-shadow: 0 10px 26px rgba(30, 53, 40, 0.04);
+      transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    }
+    .svc-boutique-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 18px 40px rgba(30, 53, 40, 0.1);
+      border-color: rgba(201, 169, 98, 0.6);
+    }
+    .svc-boutique-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+      background: #eef4ee;
+      border: 1px solid rgba(114, 140, 105, 0.2);
+      color: #2b5c43;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.35rem;
+      margin-bottom: 1.25rem;
+      transition: background 0.25s ease, color 0.25s ease;
+    }
+    .svc-boutique-card:hover .svc-boutique-icon {
+      background: #1e3528;
+      color: #e9dfc4;
+    }
+    .svc-boutique-card h3 {
+      font-family: 'Libre Caslon Text', serif;
+      font-size: 1.38rem;
+      color: #1e3528;
+      margin-bottom: 0.75rem;
+    }
+    .svc-boutique-card p {
+      font-size: 0.95rem;
+      color: #46544a;
+      line-height: 1.65;
+      margin-bottom: 1.5rem;
+      flex: 1;
+    }
+    .svc-boutique-cta {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: #2b5c43;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    /* ====================================================
+       MEET OUR OSTEOPATHIC THERAPISTS (2-COLUMN)
+       ==================================================== */
+    .prac-grid-section {
+      background-color: #ffffff;
+      padding: 5.5rem 0;
+    }
+    .osteo-team-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2.25rem;
+      max-width: 980px;
+      margin: 0 auto;
+    }
+    @media (max-width: 780px) {
+      .osteo-team-grid { grid-template-columns: 1fr; max-width: 480px; }
+    }
+    .osteo-card {
+      position: relative;
+      overflow: hidden;
+      background: #f8fbf8;
+      border: 1px solid rgba(114, 140, 105, 0.24);
+      border-radius: 1.5rem;
+      padding: 2.5rem 2rem 2.25rem;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      box-shadow: 0 12px 30px rgba(30, 53, 40, 0.05);
+      transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+    }
+    .osteo-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 44px rgba(30, 53, 40, 0.1);
+      border-color: rgba(201, 169, 98, 0.6);
+    }
+    .osteo-photo-ring {
+      width: 210px;
+      height: 210px;
+      border-radius: 50%;
+      padding: 5px;
+      background: linear-gradient(135deg, #c9a962 0%, #728C69 100%);
+      margin-bottom: 1.5rem;
+      flex-shrink: 0;
+    }
+    .osteo-photo-ring img {
+      width: 100%;
       height: 100%;
-      justify-content: space-between;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: top center;
+      background: #eaf2ea;
+    }
+    .osteo-name {
+      font-family: 'Libre Caslon Text', serif;
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: #1e3528;
+      margin: 0 0 0.3rem;
+    }
+    .osteo-role {
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: #5b785f;
+      margin-bottom: 1rem;
+    }
+    .osteo-tags {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.4rem;
+      margin-bottom: 1.15rem;
+    }
+    .osteo-tag {
+      font-size: 0.74rem;
+      font-weight: 500;
+      color: #264433;
+      background: #ffffff;
+      border: 1px solid rgba(114, 140, 105, 0.25);
+      padding: 0.24rem 0.68rem;
+      border-radius: 999px;
+    }
+    .osteo-bio {
+      font-size: 0.95rem;
+      color: #46544a;
+      line-height: 1.68;
+      margin: 0 0 1.65rem;
+      flex: 1;
+    }
+    .osteo-actions {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.85rem;
+      flex-wrap: wrap;
+      width: 100%;
+      padding-top: 1.25rem;
+      border-top: 1px solid rgba(114, 140, 105, 0.16);
+    }
+    .osteo-btn-profile {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: #1e3528;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .osteo-btn-profile:hover { color: #728C69; }
+    .osteo-btn-book {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.58rem 1.25rem;
+      border-radius: 999px;
+      background: #728C69;
+      color: #ffffff;
+      font-size: 0.86rem;
+      font-weight: 600;
+      transition: background 0.25s ease;
+    }
+    .osteo-btn-book:hover { background: #1e3528; }
+
+    /* ====================================================
+       PRICING SECTION
+       ==================================================== */
+    #pricing {
+      background: linear-gradient(180deg, #f4f8f4 0%, #eaf2ea 100%);
+      padding: 5.5rem 0 6.5rem;
+    }
+    .pricing-cta-row {
+      margin-top: 2.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
     }
   </style>
 </head>
@@ -236,6 +596,28 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WLXFFNWL"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
+
+<!-- SHARED SVG BOTANICAL ARTWORK DEFS -->
+<svg width="0" height="0" style="position:absolute;visibility:hidden;" aria-hidden="true">
+  <defs>
+    <g id="art-botanical-branch" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 290 C 65 220, 130 140, 235 30" stroke="#C9A962" stroke-width="1.6"/>
+      <path d="M55 242 C 30 212, 32 175, 66 162 C 84 192, 78 225, 55 242 Z" stroke="#C9A962" stroke-width="1.3" fill="rgba(201,169,98,0.09)"/>
+      <path d="M98 196 C 132 204, 164 188, 174 156 C 142 146, 110 164, 98 196 Z" stroke="#728C69" stroke-width="1.3" fill="rgba(114,140,105,0.09)"/>
+      <path d="M128 158 C 98 128, 102 92, 134 78 C 152 108, 148 140, 128 158 Z" stroke="#C9A962" stroke-width="1.3" fill="rgba(201,169,98,0.09)"/>
+      <path d="M172 112 C 204 120, 236 104, 246 74 C 214 66, 184 82, 172 112 Z" stroke="#728C69" stroke-width="1.3"/>
+      <path d="M202 72 C 184 48, 190 22, 216 14 C 228 36, 222 58, 202 72 Z" stroke="#C9A962" stroke-width="1.3"/>
+      <circle cx="88" cy="142" r="3" fill="#C9A962"/>
+      <circle cx="168" cy="142" r="2.5" fill="#728C69"/>
+      <circle cx="244" cy="48" r="3" fill="#C9A962"/>
+    </g>
+    <g id="art-veravita-leaf" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M34 92 C 36 58, 56 26, 88 10 C 84 46, 66 74, 34 92 Z" stroke="#728C69" stroke-width="2.2" fill="rgba(114,140,105,0.13)"/>
+      <path d="M34 92 C 52 64, 68 38, 84 14" stroke="#C9A962" stroke-width="1.6"/>
+      <path d="M28 92 C 14 72, 14 48, 26 32 C 36 50, 36 72, 28 92 Z" stroke="#C9A962" stroke-width="2" fill="rgba(201,169,98,0.13)"/>
+    </g>
+  </defs>
+</svg>
 
 <nav class="navbar">
   <div class="container">
@@ -250,30 +632,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <li class="nav-dropdown">
           <a href="#" class="nav-link active">Services <i class="fa-solid fa-chevron-down" style="font-size:0.6rem;opacity:0.7;margin-left:0.1rem"></i></a>
           <div class="nav-dropdown-menu">
-            <a href="/cat-naturopathic.html" class="nav-dd-item">
-              <div class="nav-dd-icon"><i class="fa-solid fa-leaf"></i></div>
-              <div class="nav-dd-text"><strong>Naturopathic Medicine</strong><span>Lead: Dr. Jill Nazar, ND</span></div>
-            </a>
-            <a href="/cat-iv-therapy.html" class="nav-dd-item">
-              <div class="nav-dd-icon"><i class="fa-solid fa-droplet"></i></div>
-              <div class="nav-dd-text"><strong>Testing &amp; IV Therapy</strong><span>Lead: Dr. Jill Nazar, ND</span></div>
-            </a>
-            <a href="/cat-acupuncture.html" class="nav-dd-item">
-              <div class="nav-dd-icon"><i class="fa-solid fa-hand-sparkles"></i></div>
-              <div class="nav-dd-text"><strong>Acupuncture &amp; TCM</strong><span>Leads: Dr. Taylor &amp; Joseph Wei</span></div>
-            </a>
-            <a href="/cat-massage-therapy.html" class="nav-dd-item">
-              <div class="nav-dd-icon"><i class="fa-solid fa-hand-holding-heart"></i></div>
-              <div class="nav-dd-text"><strong>Massage Therapy</strong><span>Leads: Jean-Wilson, Lisseth &amp; Johnvel</span></div>
-            </a>
-            <a href="/cat-osteopathy.html" class="nav-dd-item">
-              <div class="nav-dd-icon"><i class="fa-solid fa-person-rays"></i></div>
-              <div class="nav-dd-text"><strong>Osteopathy</strong><span>Leads: Amy Lutz &amp; Larissa Harper</span></div>
-            </a>
+            <a href="/cat-naturopathic.html" class="nav-dd-item"><div class="nav-dd-icon"><i class="fa-solid fa-leaf"></i></div><div class="nav-dd-text"><strong>Naturopathic Medicine</strong><span>Lead: Dr. Jill Nazar, ND</span></div></a>
+            <a href="/cat-iv-therapy.html" class="nav-dd-item"><div class="nav-dd-icon"><i class="fa-solid fa-droplet"></i></div><div class="nav-dd-text"><strong>Testing &amp; IV Therapy</strong><span>Lead: Dr. Jill Nazar, ND</span></div></a>
+            <a href="/cat-acupuncture.html" class="nav-dd-item"><div class="nav-dd-icon"><i class="fa-solid fa-hand-sparkles"></i></div><div class="nav-dd-text"><strong>Acupuncture &amp; TCM</strong><span>Leads: Dr. Taylor, Dr. Wei &amp; J. Chen</span></div></a>
+            <a href="/cat-massage-therapy.html" class="nav-dd-item"><div class="nav-dd-icon"><i class="fa-solid fa-hand-holding-heart"></i></div><div class="nav-dd-text"><strong>Massage Therapy (RMT)</strong><span>Leads: Jianing Chen &amp; Miranda Wolfe</span></div></a>
+            <a href="/cat-osteopathy.html" class="nav-dd-item"><div class="nav-dd-icon"><i class="fa-solid fa-person-rays"></i></div><div class="nav-dd-text"><strong>Osteopathy</strong><span>Leads: Amy Lutz &amp; Larissa Harper</span></div></a>
           </div>
         </li>
         <li><a href="/about.html" class="nav-link">About</a></li>
         <li><a href="/practitioners.html" class="nav-link">Practitioners</a></li>
+        <li><a href="/pricing.html" class="nav-link">Pricing</a></li>
         <li><a href="/contact.html" class="nav-link">Contact</a></li>
       </ul>
       <a href="https://veravitanaturopathicclinic.janeapp.com/" target="_blank" rel="noopener" class="btn-ihb btn-ihb--primary">
@@ -287,146 +655,204 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </nav>
 
 <main id="main-content">
+
+  <!-- ARTWORK-FRAMED CATEGORY HERO -->
   <section class="cat-hero">
+    <svg class="cat-hero-botanical" viewBox="0 0 280 300" aria-hidden="true"><use href="#art-botanical-branch"/></svg>
+
     <div class="container">
       <div class="cat-hero-content">
-        <span class="section-label" style="color:#4a6b53; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; font-size:0.85rem; display:block; margin-bottom:1rem;">Service Category</span>
+        <span class="cat-eyebrow-pill"><i class="fa-solid fa-person-rays"></i> Osteopathic Manual Therapy</span>
         <h1 class="cat-hero-title">Osteopathy Clinic<br /><em>Calgary, AB</em></h1>
-        <p class="cat-hero-desc">VeraVita's Osteopathy in Calgary is a hands-on, holistic approach to structural health provided by <a href="/amy-lutz.html" class="text-link">Amy Lutz, MOMSc</a> and <a href="/larissa-harper.html" class="text-link">Larissa Harper, MOT, BSc (Kin)</a>. Osteopathic manual therapy restores alignment, mobility, and balance across the musculoskeletal and fascial systems. A <a href="/service-osteo-consultation.html" class="text-link">free 15-minute consultation</a> is available. Combine care with <a href="/cat-massage-therapy.html" class="text-link">Massage Therapy</a> or <a href="/cat-naturopathic.html" class="text-link">Naturopathic Medicine</a> for full-body wellness. Serving Calgary and area.</p>
-        <div class="cat-hero-lead"><i class="fa-solid fa-person-rays"></i> Practitioners: Amy Lutz, MOMSc &amp; Larissa Harper, MOT — Manual Osteopathic Therapists</div>
-        <a href="#pricing" class="pricing-link"><i class="fa-solid fa-tag" style="font-size:0.8rem"></i> View Pricing <i class="fa-solid fa-arrow-down" style="font-size:0.75rem; margin-left:0.25rem;"></i></a>
+        <p class="cat-hero-desc">
+          VeraVita's Osteopathy in South Calgary is a hands-on, holistic approach to structural health provided by <a href="/amy-lutz.html" class="text-link">Amy Lutz, MOMSc</a> and <a href="/larissa-harper.html" class="text-link">Larissa Harper, MOT, BSc (Kin)</a>. Osteopathic manual therapy restores alignment, mobility, and balance across the musculoskeletal and fascial systems. A <a href="/service-osteo-consultation.html" class="text-link">free 15-minute consultation</a> is available. Combine care with <a href="/cat-massage-therapy.html" class="text-link">Massage Therapy</a> or <a href="/cat-naturopathic.html" class="text-link">Naturopathic Medicine</a> for full-body wellness.
+        </p>
+        <div class="cat-hero-lead">
+          <i class="fa-solid fa-user-doctor"></i> Practitioners: Amy Lutz, MOMSc &amp; Larissa Harper, MOT
+        </div>
+        <div class="cat-hero-actions">
+          <a href="#practitioners" class="btn-ihb btn-ihb--primary">
+            <span class="btn-ihb-blob"></span>
+            <span class="btn-ihb-default">Meet Our Osteopaths</span>
+            <span class="btn-ihb-reveal"><i class="fa-solid fa-arrow-right"></i> Meet Our Osteopaths</span>
+          </a>
+          <a href="#pricing" class="pricing-link">
+            <i class="fa-solid fa-tag" style="font-size:0.8rem"></i> View Pricing <i class="fa-solid fa-arrow-down" style="font-size:0.75rem;"></i>
+          </a>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- ELEVATED & CENTERED INTRO SECTION -->
+  <!-- FLOATING CLINICAL TRUST RIBBON -->
+  <div class="cat-trust-wrap">
+    <div class="cat-trust-bar">
+      <div class="cat-trust-item">
+        <span class="cat-trust-icon"><i class="fa-solid fa-award"></i></span>
+        <span>Accredited Manual Osteopathic Therapists</span>
+      </div>
+      <div class="cat-trust-item">
+        <span class="cat-trust-icon"><i class="fa-solid fa-phone"></i></span>
+        <span>Free 15-Minute Intro Consultation Available</span>
+      </div>
+      <div class="cat-trust-item">
+        <span class="cat-trust-icon"><i class="fa-solid fa-file-shield"></i></span>
+        <span>Eligible for Extended Health Insurance</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ELEVATED INTRO SECTION -->
   <section class="intro-section">
     <div class="container">
-      
-      <!-- Primary Intro Block -->
       <div class="intro-top">
+        <div class="botanical-divider" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 100 100"><use href="#art-veravita-leaf"/></svg>
+        </div>
         <h2>What Is <em>Osteopathy?</em></h2>
-        <p>Osteopathy is a hands-on manual therapy that treats the body as a connected system, focusing on structural alignment, mobility, and the relationship between the musculoskeletal, nervous, and fascial systems.</p>
-        <p>Rather than isolating one problem area, an osteopathic therapist looks at how mechanical restrictions in one part of the body may be driving pain or dysfunction elsewhere, then uses manual techniques — sometimes alongside <a href="/service-massage-therapeutic.html" class="text-link">Therapeutic Massage</a> — to restore balance and support the body's natural capacity to heal.</p>
+        <p>Osteopathy is a gentle, hands-on manual therapy that treats the body as a connected system, focusing on structural alignment, mobility, and the relationship between the musculoskeletal, nervous, and fascial systems.</p>
+        <p>Rather than isolating one problem area, an osteopathic therapist looks at how mechanical restrictions in one part of the body may be driving pain or dysfunction elsewhere, then uses manual techniques — often alongside <a href="/service-massage-therapeutic.html" class="text-link">Therapeutic Massage</a> — to restore balance and support the body's natural capacity to heal.</p>
       </div>
 
-      <!-- 2-Column Details Grid -->
       <div class="intro-grid">
         <div class="intro-card">
+          <svg class="card-leaf-watermark" viewBox="0 0 100 100" aria-hidden="true"><use href="#art-veravita-leaf"/></svg>
           <div class="intro-card-icon"><i class="fa-solid fa-hand-holding-heart"></i></div>
           <h3>Osteopathy in Calgary:<br /><em>Our Approach</em></h3>
-          <p>At VeraVita, osteopathic care can begin with a <a href="/service-osteo-consultation.html" class="text-link">free 15-minute phone consultation</a> to determine whether osteopathy is the right fit for your goals. From there, your Initial Appointment includes a full health history review, a thorough osteopathic assessment, and hands-on treatment to begin addressing mechanical restrictions, misalignment, or chronic tension patterns.</p>
+          <p>At VeraVita, osteopathic care can begin with a <a href="/service-osteo-consultation.html" class="text-link">free 15-minute phone consultation</a> to determine whether osteopathy is the right fit for your goals. From there, your Initial Appointment includes a full health history review, a thorough osteopathic assessment, and hands-on treatment to address mechanical restrictions, misalignment, or chronic tension patterns.</p>
         </div>
-        
+
         <div class="intro-card">
+          <svg class="card-leaf-watermark" viewBox="0 0 100 100" aria-hidden="true"><use href="#art-veravita-leaf"/></svg>
           <div class="intro-card-icon"><i class="fa-solid fa-user-check"></i></div>
           <h3>What Conditions Does<br /><em>Osteopathy Treat?</em></h3>
-          <p>Osteopathic manual therapy is commonly used for musculoskeletal pain, postural imbalances, mobility restrictions, joint stiffness, and nervous system regulation. Many patients also seek pediatric osteopathy to support a child's structural development. It pairs especially well with <a href="/cat-massage-therapy.html" class="text-link">Massage Therapy</a> for patients recovering from injury or chronic tension.</p>
+          <p>Osteopathic manual therapy is commonly used for musculoskeletal pain, postural imbalances, mobility restrictions, joint stiffness, headaches, and nervous system regulation. Many patients also seek pediatric osteopathy to support structural development, and it pairs seamlessly with <a href="/cat-massage-therapy.html" class="text-link">Massage Therapy</a> for lasting recovery.</p>
         </div>
       </div>
-
     </div>
   </section>
 
+  <!-- SERVICES WE OFFER (3 CARDS) -->
   <section class="svc-section">
     <div class="container">
-      <div class="svc-section-header" style="margin: 0 auto 3rem auto; text-align: center; max-width: 800px; display: flex; flex-direction: column; align-items: center;">
+      <div class="svc-section-header" style="margin: 0 auto 3rem; text-align: center; max-width: 780px; border: none; padding-bottom: 0; display: flex; flex-direction: column; align-items: center;">
+        <div class="botanical-divider" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 100 100"><use href="#art-veravita-leaf"/></svg>
+        </div>
         <h2>Osteopathic Services <em>We Offer</em></h2>
-        <p style="color:#4a4a4a;">Choose a service below to learn more — the technique, conditions treated, and what to expect from your appointment.</p>
+        <p>Choose a service below to learn more — the technique, conditions treated, and what to expect from your appointment.</p>
       </div>
-      <div class="svc-grid" style="border-top:1px solid var(--gray-5);border-left:1px solid var(--gray-5); background-color: #fff;">
 
-        <a href="/service-osteo-consultation.html" class="svc-cell" style="text-decoration:none;color:inherit;">
-          <div class="svc-cell-body">
-            <div class="svc-cell-icon"><i class="fa-solid fa-phone"></i></div>
-            <h3 class="svc-cell-name" style="color:#1e3528;">Free Consultation</h3>
-            <p class="svc-cell-desc">A 15-minute phone call to discuss your goals, no charge, no commitment.</p>
-            <div style="margin-top:1.5rem;font-weight:500;font-size:0.9rem;display:flex;align-items:center;gap:0.5rem;color:#1e3528;">Learn More <i class="fa-solid fa-arrow-right" style="font-size:0.8em"></i></div>
-          </div>
+      <div class="svc-cards-3">
+        <a href="/service-osteo-consultation.html" class="svc-boutique-card">
+          <svg class="card-leaf-watermark" viewBox="0 0 100 100" aria-hidden="true"><use href="#art-veravita-leaf"/></svg>
+          <div class="svc-boutique-icon"><i class="fa-solid fa-phone"></i></div>
+          <h3>Free Consultation</h3>
+          <p>A 15-minute phone call to discuss your goals, ask questions, and see if osteopathy is right for you — no charge, no commitment.</p>
+          <span class="svc-boutique-cta">Learn More <i class="fa-solid fa-arrow-right" style="font-size:0.8em"></i></span>
         </a>
 
-        <a href="/service-osteo-initial.html" class="svc-cell" style="text-decoration:none;color:inherit;">
-          <div class="svc-cell-body">
-            <div class="svc-cell-icon"><i class="fa-solid fa-person-rays"></i></div>
-            <h3 class="svc-cell-name" style="color:#1e3528;">Initial Appointment</h3>
-            <p class="svc-cell-desc">A comprehensive 45–60 minute assessment and hands-on treatment.</p>
-            <div style="margin-top:1.5rem;font-weight:500;font-size:0.9rem;display:flex;align-items:center;gap:0.5rem;color:#1e3528;">Learn More <i class="fa-solid fa-arrow-right" style="font-size:0.8em"></i></div>
-          </div>
+        <a href="/service-osteo-initial.html" class="svc-boutique-card">
+          <svg class="card-leaf-watermark" viewBox="0 0 100 100" aria-hidden="true"><use href="#art-veravita-leaf"/></svg>
+          <div class="svc-boutique-icon"><i class="fa-solid fa-person-rays"></i></div>
+          <h3>Initial Appointment</h3>
+          <p>A comprehensive 45–60 minute visit covering full health history, whole-body osteopathic assessment, and hands-on treatment.</p>
+          <span class="svc-boutique-cta">Learn More <i class="fa-solid fa-arrow-right" style="font-size:0.8em"></i></span>
         </a>
 
-        <a href="/service-osteo-followup.html" class="svc-cell" style="text-decoration:none;color:inherit;">
-          <div class="svc-cell-body">
-            <div class="svc-cell-icon"><i class="fa-solid fa-arrows-rotate"></i></div>
-            <h3 class="svc-cell-name" style="color:#1e3528;">Follow-Up Appointment</h3>
-            <p class="svc-cell-desc">A focused 30–45 minute session continuing your treatment plan.</p>
-            <div style="margin-top:1.5rem;font-weight:500;font-size:0.9rem;display:flex;align-items:center;gap:0.5rem;color:#1e3528;">Learn More <i class="fa-solid fa-arrow-right" style="font-size:0.8em"></i></div>
-          </div>
+        <a href="/service-osteo-followup.html" class="svc-boutique-card">
+          <svg class="card-leaf-watermark" viewBox="0 0 100 100" aria-hidden="true"><use href="#art-veravita-leaf"/></svg>
+          <div class="svc-boutique-icon"><i class="fa-solid fa-arrows-rotate"></i></div>
+          <h3>Follow-Up Appointment</h3>
+          <p>A focused 30–45 minute session continuing your individualized osteopathic plan to build lasting mobility and balance.</p>
+          <span class="svc-boutique-cta">Learn More <i class="fa-solid fa-arrow-right" style="font-size:0.8em"></i></span>
         </a>
-
       </div>
     </div>
   </section>
 
+  <!-- MEET OUR OSTEOPATHIC THERAPISTS (2-COLUMN) -->
   <section class="prac-grid-section" id="practitioners">
     <div class="container-medium">
-      <div class="svc-section-header" style="margin:0 auto 2.75rem;text-align:center;max-width:780px;padding-bottom:0;border:none; display: flex; flex-direction: column; align-items: center;">
-        <p class="section-tag" style="display:flex;justify-content:center;align-items:center;gap:0.4rem;margin:0 0 0.75rem; color:#4a6b53; font-weight:600; text-transform:uppercase; letter-spacing:0.1em; font-size:0.85rem;"><i class="fa-solid fa-user-doctor" style="font-size:0.7rem"></i>Our Practitioners</p>
+      <div class="svc-section-header" style="margin: 0 auto 3rem; text-align: center; max-width: 780px; padding-bottom: 0; border: none; display: flex; flex-direction: column; align-items: center;">
+        <div class="botanical-divider" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 100 100"><use href="#art-veravita-leaf"/></svg>
+        </div>
+        <p class="section-tag" style="margin: 0 0 0.5rem;"><i class="fa-solid fa-user-doctor" style="font-size:0.7rem"></i> Our Practitioners</p>
         <h2>Meet Our <em>Osteopathic Therapists</em></h2>
       </div>
 
-      <div class="prac-grid" style="grid-template-columns:repeat(auto-fit, minmax(300px, 1fr));gap:2rem;max-width:1050px;margin:0 auto">
+      <div class="osteo-team-grid">
 
         <!-- Amy Lutz Card -->
-        <div class="prac-card" style="text-align:center; background:#f7faf8; border:1px solid rgba(0,0,0,0.03); display:flex; flex-direction:column; justify-content:space-between;">
-          <div>
-            <div class="prac-photo-wrap" style="aspect-ratio:1/1;max-width:240px;margin:0 auto;border-radius:50%;overflow:hidden;">
-              <img src="images/Practitioner Main page/Amy lutz Main page.webp" alt="Amy Lutz, MOMSc" class="prac-photo" style="width:100%;height:100%;object-fit:cover;" loading="lazy" decoding="async" onerror="this.src='images/placeholder-practitioner.webp'" />
-            </div>
-            <div class="prac-info" style="align-items:center; padding-top: 1.5rem;">
-              <h3 class="prac-name">Amy Lutz, MOMSc</h3>
-              <span class="prac-role">Manual Osteopathic Therapist</span>
-              <p class="prac-desc" style="font-size:1.05rem; margin-top:1rem; line-height:1.6; color:#4a4a4a;">Amy Lutz, MOMSc, is VeraVita's Lead Manual Osteopathic Therapist, specializing in classical osteopathic manual therapy, full-body alignment, nervous system equilibrium, mechanical mobility restrictions, and pediatric osteopathy. Her whole-body, patient-centred approach — often paired with <a href="/cat-massage-therapy.html" class="text-link">Massage Therapy</a> — has made her a Top-Rated choice for osteopathic care in Calgary.</p>
-            </div>
+        <article class="osteo-card">
+          <svg class="card-leaf-watermark" viewBox="0 0 100 100" aria-hidden="true"><use href="#art-veravita-leaf"/></svg>
+          <div class="osteo-photo-ring">
+            <img src="images/Practitioner%20Main%20page/Amy%20lutz%20Main%20page.webp" alt="Amy Lutz, MOMSc" width="210" height="210" loading="lazy" decoding="async" onerror="this.src='images/placeholder-practitioner.webp'" />
           </div>
-          <div style="display:flex;gap:0.75rem;flex-wrap:wrap;justify-content:center;margin-top:1.5rem">
-            <a href="/amy-lutz.html" class="prac-link" style="color:#1e3528; text-decoration:none; font-weight:600;">View Profile <i class="fa-solid fa-arrow-right"></i></a>
-            <a href="https://veravitanaturopathicclinic.janeapp.com/locations/veravita-naturopathic-clinic/book#/staff_member/15" target="_blank" rel="noopener" class="prac-link" style="color:#4a6b53; font-weight:600; text-decoration:none;"><i class="fa-solid fa-calendar-check"></i> Book with Amy</a>
+          <h3 class="osteo-name">Amy Lutz, MOMSc</h3>
+          <span class="osteo-role">Manual Osteopathic Therapist &middot; 4,200 Hours</span>
+          <div class="osteo-tags">
+            <span class="osteo-tag">Classical Osteopathy</span>
+            <span class="osteo-tag">OSTCAN Member</span>
+            <span class="osteo-tag">Pediatric Osteopathy</span>
           </div>
-        </div>
+          <p class="osteo-bio">
+            With 12 years of orthopedic nursing experience and a 4,200-hour WHO Type 1 diploma, <a href="/amy-lutz.html" class="text-link">Amy Lutz</a> specializes in classical osteopathic manual therapy, full-body alignment, nervous system equilibrium, and pediatric osteopathy.
+          </p>
+          <div class="osteo-actions">
+            <a href="/amy-lutz.html" class="osteo-btn-profile">View Profile <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="https://veravitanaturopathicclinic.janeapp.com/locations/veravita-naturopathic-clinic/book#/staff_member/15" target="_blank" rel="noopener" class="osteo-btn-book"><i class="fa-solid fa-calendar-check"></i> Book with Amy</a>
+          </div>
+        </article>
 
         <!-- Larissa Harper Card -->
-        <div class="prac-card" style="text-align:center; background:#f7faf8; border:1px solid rgba(0,0,0,0.03); display:flex; flex-direction:column; justify-content:space-between;">
-          <div>
-            <div class="prac-photo-wrap" style="aspect-ratio:1/1;max-width:240px;margin:0 auto;border-radius:50%;overflow:hidden;">
-              <img src="images/Practitioner Main page/Larissa Harper.webp" alt="Larissa Harper, MOT, BSc (Kin)" class="prac-photo" style="width:100%;height:100%;object-fit:cover;" loading="lazy" decoding="async" onerror="this.src='images/placeholder-practitioner.webp'" />
-            </div>
-            <div class="prac-info" style="align-items:center; padding-top: 1.5rem;">
-              <h3 class="prac-name">Larissa Harper, MOT, BSc (Kin)</h3>
-              <span class="prac-role">Manual Osteopathic Therapist</span>
-              <p class="prac-desc" style="font-size:1.05rem; margin-top:1rem; line-height:1.6; color:#4a4a4a;">Larissa Harper, MOT, BSc (Kin), brings a strong background in Kinesiology and a compassionate, client-centered approach to manual osteopathic care. Dedicated to looking beyond surface symptoms to understand the root causes of pain and dysfunction, she creates a supportive environment that restores mobility, alignment, and whole-body balance.</p>
-            </div>
+        <article class="osteo-card">
+          <svg class="card-leaf-watermark" viewBox="0 0 100 100" aria-hidden="true"><use href="#art-veravita-leaf"/></svg>
+          <div class="osteo-photo-ring">
+            <img src="images/Practitioner%20Main%20page/Larissa%20Harper.webp" alt="Larissa Harper, MOT, BSc (Kin)" width="210" height="210" loading="lazy" decoding="async" onerror="this.src='images/placeholder-practitioner.webp'" />
           </div>
-          <div style="display:flex;gap:0.75rem;flex-wrap:wrap;justify-content:center;margin-top:1.5rem">
-            <a href="/larissa-harper.html" class="prac-link" style="color:#1e3528; text-decoration:none; font-weight:600;">View Profile <i class="fa-solid fa-arrow-right"></i></a>
-            <a href="https://veravitanaturopathicclinic.janeapp.com/locations/veravita-naturopathic-clinic/book#/staff_member/36" target="_blank" rel="noopener" class="prac-link" style="color:#4a6b53; font-weight:600; text-decoration:none;"><i class="fa-solid fa-calendar-check"></i> Book with Larissa</a>
+          <h3 class="osteo-name">Larissa Harper, MOT, BSc (Kin)</h3>
+          <span class="osteo-role">Manual Osteopathic Therapist</span>
+          <div class="osteo-tags">
+            <span class="osteo-tag">Kinesiology-Informed</span>
+            <span class="osteo-tag">Root-Cause Mobility</span>
+            <span class="osteo-tag">Structural Balance</span>
           </div>
-        </div>
+          <p class="osteo-bio">
+            Bringing a degree in Kinesiology and a compassionate, client-centered approach, <a href="/larissa-harper.html" class="text-link">Larissa Harper</a> looks beyond surface symptoms to uncover the root mechanical causes of pain and dysfunction and restore whole-body balance.
+          </p>
+          <div class="osteo-actions">
+            <a href="/larissa-harper.html" class="osteo-btn-profile">View Profile <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="https://veravitanaturopathicclinic.janeapp.com/locations/veravita-naturopathic-clinic/book#/staff_member/36" target="_blank" rel="noopener" class="osteo-btn-book"><i class="fa-solid fa-calendar-check"></i> Book with Larissa</a>
+          </div>
+        </article>
 
       </div>
     </div>
   </section>
 
+  <!-- PRICING SECTION -->
   <section id="pricing">
     <div class="container">
-      <div class="svc-section-header" style="margin: 0 auto 3rem auto; text-align: center; max-width: 800px; display: flex; flex-direction: column; align-items: center;">
-        <p class="section-tag" style="margin-bottom:0.75rem; color:#4a6b53; font-weight:600; text-transform:uppercase; letter-spacing:0.1em; font-size:0.85rem;"><i class="fa-solid fa-tag" style="margin-right:0.35rem;font-size:0.7rem"></i>Pricing</p>
+      <div class="svc-section-header" style="margin: 0 auto 3rem; text-align: center; max-width: 780px; border: none; padding-bottom: 0; display: flex; flex-direction: column; align-items: center;">
+        <div class="botanical-divider" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 100 100"><use href="#art-veravita-leaf"/></svg>
+        </div>
+        <p class="section-tag" style="margin-bottom:0.5rem;"><i class="fa-solid fa-tag" style="font-size:0.7rem"></i> Transparent CAD Rates</p>
         <h2>Osteopathy<br /><em>Pricing in Calgary</em></h2>
-        <p style="color:#4a4a4a; font-size: 1.05rem;">A free consultation is available to discuss whether osteopathy is right for you. Refer to our <a href="https://veravitanaturopathicclinic.janeapp.com/" target="_blank" rel="noopener" class="text-link">booking portal</a> for current availability.</p>
+        <p style="font-size: 1.03rem;">A free 15-minute consultation is available to discuss whether osteopathy is right for you. Refer to our <a href="https://veravitanaturopathicclinic.janeapp.com/" target="_blank" rel="noopener" class="text-link">Jane App portal</a> for live availability.</p>
       </div>
 
-      <div class="price-table-wrap" style="background:#fff;">
+      <div class="price-table-wrap">
         <table class="price-table">
-          <thead><tr><th>Service</th><th>Duration</th><th>Price</th></tr></thead>
+          <thead>
+            <tr>
+              <th>Service</th>
+              <th>Duration</th>
+              <th>Price (CAD)</th>
+            </tr>
+          </thead>
           <tbody>
             <tr><td>Initial Appointment (Amy Lutz, MOMSc)</td><td class="td-dur">45 min</td><td class="td-price">$110.00</td></tr>
             <tr><td>Initial Appointment (Larissa Harper, MOT)</td><td class="td-dur">60 min</td><td class="td-price">$110.00</td></tr>
@@ -437,21 +863,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </table>
       </div>
 
-      <div style="margin-top:2.5rem;display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;">
+      <div class="pricing-cta-row">
         <a href="https://veravitanaturopathicclinic.janeapp.com/locations/veravita-naturopathic-clinic/book#/staff_member/15" target="_blank" rel="noopener" class="btn-ihb btn-ihb--primary">
           <span class="btn-ihb-blob"></span>
           <span class="btn-ihb-default">Book with Amy Lutz</span>
           <span class="btn-ihb-reveal"><i class="fa-solid fa-arrow-right"></i> Book with Amy Lutz</span>
         </a>
-        <a href="https://veravitanaturopathicclinic.janeapp.com/locations/veravita-naturopathic-clinic/book#/staff_member/36" target="_blank" rel="noopener" class="btn-ihb btn-ihb--primary">
-          <span class="btn-ihb-blob"></span>
-          <span class="btn-ihb-default">Book with Larissa Harper</span>
-          <span class="btn-ihb-reveal"><i class="fa-solid fa-arrow-right"></i> Book with Larissa Harper</span>
+        <a href="https://veravitanaturopathicclinic.janeapp.com/locations/veravita-naturopathic-clinic/book#/staff_member/36" target="_blank" rel="noopener" class="btn btn-outline">
+          Book with Larissa Harper
         </a>
       </div>
-
     </div>
   </section>
+
 </main>
 
 <footer class="sf-footer">
@@ -503,7 +927,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <ul class="sf-links">
             <li><i class="fa-solid fa-phone sf-contact-icon"></i> <a href="tel:+15875852524">(587) 585-2524</a></li>
             <li><i class="fa-solid fa-envelope sf-contact-icon"></i> <a href="mailto:vnc@veravitaclinic.com">vnc@veravitaclinic.com</a></li>
-            <li><a href="https://www.google.com/maps/place/300,+14505+Bannister+Rd+SE+%23104,+Calgary,+AB+T2X+3J3/@50.9239402,-114.0734248,17z/data=!3m1!4b1!4m5!3m4!1s0x5371769bac7c5303:0xcc7e7b5f0db6e853!8m2!3d50.9239368!4d-114.0708499?entry=ttu&g_ep=EgoyMDI2MDQwNS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:none;"><i class="fa-solid fa-location-dot sf-contact-icon"></i> Unit 104 – 14505 Bannister Road SE<br />    Calgary, AB T2X 3J3</a></li>
+            <li><a href="https://www.google.com/maps/place/300,+14505+Bannister+Rd+SE+%23104,+Calgary,+AB+T2X+3J3/@50.9239402,-114.0734248,17z/" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:none;"><i class="fa-solid fa-location-dot sf-contact-icon"></i> Unit 104 – 14505 Bannister Road SE<br />    Calgary, AB T2X 3J3</a></li>
           </ul>
           <h3 class="sf-col-title" style="margin-top:1.5rem">Legal</h3>
           <ul class="sf-links">
@@ -514,7 +938,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </div>
       <div class="sf-bottom">
-        <p>© 2026 VeraVita Naturopathic Clinic. All rights reserved.</p>
+        <p>&copy; 2026 VeraVita Naturopathic Clinic. All rights reserved.</p>
+        <p>Calgary, AB &middot; Naturopathic Medicine</p>
         <p class="sf-powered">Powered by <a href="https://innovaition.ca/" target="_blank" rel="noopener noreferrer">Innovaition</a></p>
       </div>
     </div>
