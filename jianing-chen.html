@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
 <!-- Google Tag Manager -->
@@ -11,119 +11,54 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" type="image/png" href="images/Logo/favicon.png" />
+
+  <!-- SEO & SOCIAL METADATA -->
   <title>Jianing Chen, R.Ac, TCMP, RMT | VeraVita Naturopathic Clinic Calgary</title>
-  <meta name="description" content="Meet Jianing Chen — dual-licensed practitioner specializing in acupuncture and evidence-based manual therapy at VeraVita Clinic Calgary." />
-  
+  <meta name="description" content="Meet Jianing Chen, R.Ac, TCMP, RMT — dual-licensed Registered Acupuncturist and Massage Therapist at VeraVita Clinic in South Calgary specializing in therapeutic massage, prenatal/postnatal care, facial massage, and TCM." />
+  <link rel="canonical" href="https://www.veravitaclinic.com/jianing-chen.html" />
+  <meta property="og:title" content="Jianing Chen, R.Ac, TCMP, RMT | Acupuncture &amp; Massage Therapy in Calgary" />
+  <meta property="og:description" content="Dual-licensed Registered Acupuncturist, TCM Practitioner, and Registered Massage Therapist offering customized manual therapy and acupuncture in South Calgary." />
+  <meta property="og:image" content="https://www.veravitaclinic.com/images/Practitioner%20Main%20page/Jianing%20Chen.webp" />
+  <meta property="og:type" content="profile" />
+
+  <!-- FONTS & MODULAR CORE STYLES -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
   <link rel="stylesheet" href="css/styles.css" />
 
-  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
+  <!-- PERFORMANCE: NON-RENDER-BLOCKING FONT AWESOME & PORTRAIT PRELOAD -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" /></noscript>
   <link rel="preload" as="image" href="images/Practitioner%20Main%20page/Jianing%20Chen.webp" fetchpriority="high" />
 
-  <style>
-    .jianing-chen .pd-detail-section,
-    .jianing-chen .pd-booking-section {
-      background: transparent !important;
-      position: relative;
-      overflow: hidden;
-    }
-    .jianing-chen .pd-services-section {
-      background: var(--white) !important;
-    }
-    .jianing-chen .pd-pricing-section {
-      background: var(--white) !important;
-    }
-    .section-bg-parallax {
-      position: absolute; top: -60px; left: 0;
-      width: 100%; height: calc(100% + 120px); z-index: 0;
-      pointer-events: none;
-      will-change: transform; 
-    }
-    .pd-detail-section .section-bg-parallax {
-      background: linear-gradient(rgba(234,242,234,0.90), rgba(234,242,234,0.90)),
-        url('images/underlay%20pic%20desktop/underlay%20pic%2022.webp') center / cover no-repeat;
-    }
-    .pd-booking-section .section-bg-parallax {
-      background: linear-gradient(rgba(234,242,234,0.90), rgba(234,242,234,0.90)),
-        url('images/underlay%20pic%20desktop/underlay%20pic%2023.webp') center / cover no-repeat;
-    }
-    .pd-detail-section .container-medium,
-    .pd-booking-section .container-medium { position: relative; z-index: 1; }
-
-    /* PRICING TABLE */
-    .pd-pricing-section {
-      padding: 5rem 0;
-    }
-    .pd-pricing-header {
-      text-align: center;
-      margin-bottom: 3rem;
-    }
-    .pd-pricing-header h2 {
-      font-family: 'Libre Caslon Text', serif;
-      font-size: 2.2rem;
-      color: var(--dark);
-      margin-top: 0.75rem;
-    }
-    .pd-pricing-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 2rem;
-      max-width: 900px;
-      margin: 0 auto;
-    }
-    .pd-pricing-card {
-      background: var(--gray-6, #eaf2ea);
-      border-radius: 1rem;
-      padding: 2rem;
-    }
-    .pd-pricing-card h3 {
-      font-family: 'Libre Caslon Text', serif;
-      font-size: 1.25rem;
-      color: var(--dark);
-      margin-bottom: 1.25rem;
-      padding-bottom: 0.75rem;
-      border-bottom: 1px solid rgba(114,140,105,0.2);
-    }
-    .pd-pricing-list {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-    }
-    .pd-pricing-list li {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 0.6rem 0;
-      font-family: 'DM Sans', sans-serif;
-      font-size: 0.95rem;
-      color: var(--dark);
-      border-bottom: 1px solid rgba(114,140,105,0.1);
-    }
-    .pd-pricing-list li:last-child {
-      border-bottom: none;
-    }
-    .pd-pricing-duration {
-      color: #728C69;
-      font-size: 0.85rem;
-      margin-left: 0.25rem;
-    }
-    .pd-pricing-amount {
-      font-weight: 600;
-      white-space: nowrap;
-    }
-
-    @media (max-width: 640px) {
-      .pd-pricing-grid {
-        grid-template-columns: 1fr;
-      }
-      .pd-pricing-header h2 {
-        font-size: 1.75rem;
+  <!-- STRUCTURED DATA: PRACTITIONER SCHEMA -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Jianing Chen",
+    "jobTitle": "Registered Acupuncturist, TCMP & Registered Massage Therapist",
+    "url": "https://www.veravitaclinic.com/jianing-chen.html",
+    "image": "https://www.veravitaclinic.com/images/Practitioner%20Main%20page/Jianing%20Chen.webp",
+    "telephone": "+1-587-585-2524",
+    "worksFor": {
+      "@type": "MedicalClinic",
+      "name": "VeraVita Naturopathic Clinic",
+      "url": "https://www.veravitaclinic.com/",
+      "image": "https://www.veravitaclinic.com/images/Logo/logo.webp",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "14505 Bannister Road SE, Unit 104",
+        "addressLocality": "Calgary",
+        "addressRegion": "AB",
+        "postalCode": "T2X 3J3",
+        "addressCountry": "CA"
       }
     }
-  </style>
+  }
+  </script>
 </head>
 <body class="jianing-chen">
 <!-- Google Tag Manager (noscript) -->
@@ -135,7 +70,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="container">
     <div class="navbar-inner">
       <a href="/" class="navbar-logo">
-        <img src="images/Logo/logo.png" alt="VeraVita" class="logo-img" width="203" height="90" onerror="this.style.display='none'; var nx=this.nextElementSibling; nx.style.display='flex'; nx.nextElementSibling.style.display='inline';" />
+        <img src="images/Logo/logo.webp" alt="VeraVita" class="logo-img" width="203" height="90" onerror="this.style.display='none'; var nx=this.nextElementSibling; nx.style.display='flex'; nx.nextElementSibling.style.display='inline';" />
         <div class="logo-icon" style="display:none;"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3C9.5 3 7 5 7 7.5c0 3.5 3.5 7 5 9.5 1.5-2.5 5-6 5-9.5C17 5 14.5 3 12 3Z" fill="#728C69"/></svg></div>
         <span class="logo-text" style="display:none;">VeraVita</span>
       </a>
@@ -144,29 +79,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <li class="nav-dropdown">
           <a href="#" class="nav-link">Services <i class="fa-solid fa-chevron-down" style="font-size:0.6rem;opacity:0.7;margin-left:0.1rem"></i></a>
           <div class="nav-dropdown-menu">
-            <a href="/cat-naturopathic.html" class="nav-dd-item">
-              <div class="nav-dd-icon"><i class="fa-solid fa-leaf"></i></div>
-              <div class="nav-dd-text"><strong>Naturopathic Medicine</strong><span>Lead: Dr. Jill Nazar, ND</span></div>
-            </a>
-            <a href="/cat-iv-therapy.html" class="nav-dd-item">
-              <div class="nav-dd-icon"><i class="fa-solid fa-droplet"></i></div>
-              <div class="nav-dd-text"><strong>Testing & IV Therapy</strong><span>Lead: Dr. Jill Nazar, ND</span></div>
-            </a>
-            <a href="/cat-acupuncture.html" class="nav-dd-item">
-              <div class="nav-dd-icon"><i class="fa-solid fa-hand-sparkles"></i></div>
-              <div class="nav-dd-text"><strong>Acupuncture & TCM</strong><span>Leads: Dr. Taylor & Joseph Wei</span></div>
-            </a>
-            <a href="/cat-massage-therapy.html" class="nav-dd-item">
-              <div class="nav-dd-icon"><i class="fa-solid fa-hand-holding-heart"></i></div>
-              <div class="nav-dd-text"><strong>Massage Therapy</strong><span>Registered Massage Therapy</span></div>
-            </a>
-            <a href="/cat-osteopathy.html" class="nav-dd-item">
-              <div class="nav-dd-icon"><i class="fa-solid fa-person-rays"></i></div>
-              <div class="nav-dd-text"><strong>Osteopathy</strong><span>Lead: Amy Lutz, MOMSc</span></div>
-            </a></div>
+            <a href="/cat-naturopathic.html" class="nav-dd-item"><div class="nav-dd-icon"><i class="fa-solid fa-leaf"></i></div><div class="nav-dd-text"><strong>Naturopathic Medicine</strong><span>Lead: Dr. Jill Nazar, ND</span></div></a>
+            <a href="/cat-iv-therapy.html" class="nav-dd-item"><div class="nav-dd-icon"><i class="fa-solid fa-droplet"></i></div><div class="nav-dd-text"><strong>Testing &amp; IV Therapy</strong><span>Lead: Dr. Jill Nazar, ND</span></div></a>
+            <a href="/cat-acupuncture.html" class="nav-dd-item"><div class="nav-dd-icon"><i class="fa-solid fa-hand-sparkles"></i></div><div class="nav-dd-text"><strong>Acupuncture &amp; TCM</strong><span>Leads: Dr. Taylor, Dr. Wei &amp; J. Chen</span></div></a>
+            <a href="/cat-massage-therapy.html" class="nav-dd-item"><div class="nav-dd-icon"><i class="fa-solid fa-hand-holding-heart"></i></div><div class="nav-dd-text"><strong>Massage Therapy (RMT)</strong><span>Leads: Jianing Chen &amp; Miranda Wolfe</span></div></a>
+            <a href="/cat-osteopathy.html" class="nav-dd-item"><div class="nav-dd-icon"><i class="fa-solid fa-person-rays"></i></div><div class="nav-dd-text"><strong>Osteopathy</strong><span>Leads: Amy Lutz &amp; Larissa Harper</span></div></a>
+          </div>
         </li>
         <li><a href="/about.html" class="nav-link">About</a></li>
         <li><a href="/practitioners.html" class="nav-link active">Practitioners</a></li>
+        <li><a href="/pricing.html" class="nav-link">Pricing</a></li>
         <li><a href="/contact.html" class="nav-link">Contact</a></li>
       </ul>
       <a href="https://veravitanaturopathicclinic.janeapp.com/" target="_blank" rel="noopener" class="btn-ihb btn-ihb--primary">
@@ -180,32 +102,44 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </nav>
 
 <main id="main-content">
+
+  <!-- BREADCRUMB & REGULATORY STATUS BAR -->
   <div class="pd-back">
-    <div class="container-medium">
+    <div class="container-medium pd-back-inner">
       <a href="/practitioners.html" class="pd-back-link">
         <i class="fa-solid fa-arrow-left"></i> Back to All Practitioners
       </a>
+      <span class="pd-reg-pill"><i class="fa-solid fa-shield-halved"></i> Dual-Licensed R.Ac, TCMP &amp; RMT &middot; South Calgary</span>
     </div>
   </div>
 
+  <!-- SPLIT CLINICAL PROFILE HERO -->
   <section class="pd-hero">
+    <svg class="pd-hero-sprig" viewBox="0 0 240 360" aria-hidden="true"><use href="#art-eucalyptus-sprig"/></svg>
+
     <div class="container-medium">
       <div class="pd-hero-inner">
         <div class="pd-hero-content">
-          <span class="pd-label">Expert Practitioner</span>
-          <h1 class="pd-name">Jianing <em>Chen</em></h1>
-          <p class="pd-specialty">Registered Acupuncturist & Massage Therapist</p>
-          <p class="pd-short-bio">Jianing Chen is a dual-licensed practitioner specializing in acupuncture and evidence-based manual therapy. She offers comprehensive, customized treatments that address muscle tension, stress reduction, improved mobility, and recovery support through targeted massage techniques.</p>
+          <span class="pd-label"><i class="fa-solid fa-yin-yang"></i> Dual-Licensed Clinician</span>
+          <h1 class="pd-name">Jianing Chen<em>R.Ac, TCMP &amp; Registered Massage Therapist</em></h1>
+          <p class="pd-specialty">Acupuncture &amp; TCM &middot; Therapeutic, Prenatal &amp; Facial Massage</p>
+          <p class="pd-short-bio">Jianing Chen is a dual-licensed practitioner specializing in <a href="/cat-acupuncture.html" class="text-link">Acupuncture &amp; TCM</a> and evidence-based <a href="/cat-massage-therapy.html" class="text-link">Registered Massage Therapy</a>. She delivers customized, hands-on treatments that relieve muscle tension, support prenatal and postpartum recovery, reduce stress, and restore everyday mobility.</p>
+
+          <div class="pd-quick-chips">
+            <span class="pd-quick-chip"><i class="fa-solid fa-hand-holding-heart"></i> RMT &amp; Acupuncture Under One Roof</span>
+            <span class="pd-quick-chip"><i class="fa-solid fa-baby"></i> Prenatal &amp; Postnatal Certified</span>
+            <span class="pd-quick-chip"><i class="fa-solid fa-file-shield"></i> Extended Health Receipts Issued</span>
+          </div>
 
           <div class="pd-meta-grid">
             <div class="pd-meta-block">
-              <h4>Areas of Focus</h4>
+              <h4>Areas of Clinical Focus</h4>
               <ul class="pd-expertise-list">
-                <li>Therapeutic Massage</li>
+                <li>Therapeutic &amp; Deep Tissue Massage</li>
+                <li>Acupuncture &amp; Tui Na Therapy</li>
+                <li>Prenatal &amp; Postnatal Massage</li>
                 <li>Facial Massage Therapy</li>
-                <li>Prenatal Massage</li>
-                <li>Postnatal Massage</li>
-                <li>Evidence-Based Manual Therapy</li>
+                <li>Cupping, Hot Stone &amp; Assisted Stretching</li>
               </ul>
             </div>
             <div class="pd-meta-block">
@@ -213,144 +147,299 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               <ul class="pd-cred-list">
                 <li>Registered Massage Therapist (RMT)</li>
                 <li>Registered Acupuncturist (R.Ac)</li>
-                <li>TCM Practitioner (TCMP)</li>
+                <li>Traditional Chinese Medicine Practitioner (TCMP)</li>
+                <li>Practicing in Good Standing in Alberta</li>
               </ul>
             </div>
           </div>
 
-          <a href="https://veravitanaturopathicclinic.janeapp.com/#/staff_member/29" target="_blank" rel="noopener" class="btn-ihb btn-ihb--primary">
+          <div class="pd-hero-actions">
+            <a href="https://veravitanaturopathicclinic.janeapp.com/#/staff_member/29" target="_blank" rel="noopener" class="btn-ihb btn-ihb--primary">
+              <span class="btn-ihb-blob"></span>
+              <span class="btn-ihb-default">Book with Jianing Chen</span>
+              <span class="btn-ihb-reveal"><i class="fa-solid fa-arrow-right"></i> Book with Jianing Chen</span>
+            </a>
+            <a href="#fees-and-insurance" class="btn btn-outline">View Session Fees</a>
+          </div>
+        </div>
+
+        <div class="pd-photo-wrap">
+          <img src="images/Practitioner%20Main%20page/Jianing%20Chen.webp" alt="Jianing Chen, R.Ac, TCMP, RMT — VeraVita Clinic Calgary" class="pd-photo" width="520" height="650" fetchpriority="high" decoding="async" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT TO EXPECT IN YOUR FIRST VISIT -->
+  <section class="pd-expect-section">
+    <div class="container-medium">
+      <div class="pd-expect-head">
+        <div>
+          <span class="section-label">Before Your Appointment</span>
+          <h2>What to Expect at Your <em>First Visit</em></h2>
+        </div>
+        <p>Every session is adapted to your comfort level, pressure preference, and recovery goals.</p>
+      </div>
+
+      <div class="pd-expect-grid">
+        <article class="pd-expect-card">
+          <svg class="card-leaf-watermark" viewBox="0 0 100 100" aria-hidden="true"><use href="#art-veravita-leaf"/></svg>
+          <span class="pd-expect-step">Step 01 &middot; Focused Intake</span>
+          <h3>Assess Tension &amp; Goals</h3>
+          <p>Review your areas of discomfort, movement restrictions, pregnancy stage (if applicable), and whether you prefer manual massage, acupuncture, or a combined approach.</p>
+        </article>
+
+        <article class="pd-expect-card">
+          <svg class="card-leaf-watermark" viewBox="0 0 100 100" aria-hidden="true"><use href="#art-veravita-leaf"/></svg>
+          <span class="pd-expect-step">Step 02 &middot; Customized Care</span>
+          <h3>Targeted Hands-On Session</h3>
+          <p>Receive tailored deep tissue, relaxation, cupping, hot stone, assisted stretching, or acupuncture &amp; Tui Na therapy using comfortable, pregnancy-safe positioning when needed.</p>
+        </article>
+
+        <article class="pd-expect-card">
+          <svg class="card-leaf-watermark" viewBox="0 0 100 100" aria-hidden="true"><use href="#art-veravita-leaf"/></svg>
+          <span class="pd-expect-step">Step 03 &middot; Ongoing Relief</span>
+          <h3>Home Care &amp; Receipts</h3>
+          <p>Leave with simple mobility tips to extend your relief between visits, plus official RMT or Acupuncture receipts ready for your Alberta extended health benefits.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLINICAL BIOGRAPHY & APPROACH -->
+  <section class="pd-detail-section">
+    <div class="section-bg-parallax"></div>
+    <div class="container-medium">
+      <article class="pd-detail-card">
+        <svg class="card-leaf-watermark" viewBox="0 0 100 100" aria-hidden="true"><use href="#art-veravita-leaf"/></svg>
+        <span class="section-label">Clinical Background</span>
+        <h2>About <em>Jianing Chen</em></h2>
+        <p>Jianing Chen is a dual-licensed practitioner specializing in Acupuncture, Traditional Chinese Medicine (TCM), and evidence-based manual therapy. Her clinical approach is customized to each patient&rsquo;s individual goals, whether you are seeking relief from acute muscle tension, support for injury recovery, or restorative stress reduction.</p>
+        <p style="margin-bottom:0;">Her massage sessions target specific areas of tightness, pain, or structural restriction. Depending on your needs, a treatment may combine deep tissue, relaxation, hot stone therapy, cupping, sports massage, prenatal techniques, and assisted stretching &mdash; alongside optional acupuncture or Tui Na therapy for deeper systemic balance.</p>
+
+        <div class="pd-clinical-columns">
+          <div class="pd-clinical-box">
+            <h3><i class="fa-solid fa-notes-medical"></i> What Jianing Can Help With</h3>
+            <ul class="pd-help-list">
+              <li><strong>Pain &amp; Muscle Tension:</strong> Relieving tightness, discomfort, and structural restrictions</li>
+              <li><strong>Pregnancy Support:</strong> Pregnancy-safe positioning for low back pain, hip/pelvic discomfort, and leg cramps</li>
+              <li><strong>Postpartum Recovery:</strong> Easing neck, shoulder, and hip strain while supporting recovery after childbirth</li>
+              <li><strong>Facial Therapy:</strong> Specialized 60-minute facial massage to release jaw and facial tension</li>
+              <li><strong>Stress &amp; Women&rsquo;s Wellness:</strong> Holistic TCM and acupuncture support for balance and sleep</li>
+            </ul>
+          </div>
+
+          <div class="pd-clinical-box">
+            <h3><i class="fa-solid fa-hands-holding-circle"></i> Modalities Offered</h3>
+            <ul class="pd-approach-list">
+              <li>Therapeutic, deep tissue, and relaxation massage (30, 45, 60, or 90 min)</li>
+              <li>Prenatal &amp; postnatal massage therapy (60 or 90 min)</li>
+              <li>Restorative 60-minute facial massage therapy</li>
+              <li>Acupuncture &amp; Tui Na therapy sessions (60 min)</li>
+              <li>Cupping, hot stone therapy, sports massage, and assisted stretching</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- DIRECT PRICING & INSURANCE TRANSPARENCY -->
+  <section class="pd-fees-section" id="fees-and-insurance">
+    <div class="container-medium">
+      <div class="pd-fees-wrap">
+        <div class="pd-fees-ledger">
+          <div class="pd-fees-ledger-hd">
+            <h2>Session Fees &amp; <em>Treatment Menu</em></h2>
+            <span class="pd-fees-cad-tag">All Rates in CAD</span>
+          </div>
+          <ul class="pd-fee-list">
+            <li>
+              <div class="pd-fee-name">
+                <strong>Therapeutic Massage (30 / 45 min)</strong>
+                <span>Focused tension, deep tissue, or mobility work</span>
+              </div>
+              <span class="pd-fee-amt">$60 / $90</span>
+            </li>
+            <li>
+              <div class="pd-fee-name">
+                <strong>Therapeutic Massage (60 / 90 min)</strong>
+                <span>Full-body therapeutic, cupping, hot stone &amp; stretching</span>
+              </div>
+              <span class="pd-fee-amt">$115 / $150</span>
+            </li>
+            <li>
+              <div class="pd-fee-name">
+                <strong>Facial Massage Therapy</strong>
+                <span>60 min &middot; Tension release &amp; restorative facial care</span>
+              </div>
+              <span class="pd-fee-amt">$110.00</span>
+            </li>
+            <li>
+              <div class="pd-fee-name">
+                <strong>Prenatal &amp; Postnatal Massage</strong>
+                <span>60 min ($120) or 90 min ($150)</span>
+              </div>
+              <span class="pd-fee-amt">$120 &ndash; $150</span>
+            </li>
+            <li>
+              <div class="pd-fee-name">
+                <strong>Acupuncture or Acupuncture + Tui Na</strong>
+                <span>60 min &middot; Initial or Follow-Up session</span>
+              </div>
+              <span class="pd-fee-amt">$100.00</span>
+            </li>
+          </ul>
+          <div class="pd-fees-footer">
+            <span style="color:var(--muted-text);">Choose your preferred modality and length on Jane App.</span>
+            <a href="/pricing.html#massage" class="text-link">See Full Fee Guide <i class="fa-solid fa-arrow-right" style="font-size:0.8em;"></i></a>
+          </div>
+        </div>
+
+        <aside class="pd-insurance-card">
+          <svg class="svc-cta-card-art" viewBox="0 0 280 300" aria-hidden="true"><use href="#art-botanical-branch"/></svg>
+          <div style="position:relative;z-index:1;">
+            <div class="pd-insurance-icon"><i class="fa-solid fa-file-shield"></i></div>
+            <h3>Extended Health &amp; HSA Coverage</h3>
+            <p>Most Alberta extended health plans cover both Registered Massage Therapy and Registered Acupuncture visits.</p>
+            <ul class="pd-insurance-list">
+              <li><i class="fa-solid fa-check"></i> Official RMT &amp; R.Ac registration receipts issued every visit</li>
+              <li><i class="fa-solid fa-check"></i> No physician referral required to book</li>
+              <li><i class="fa-solid fa-check"></i> Free parking &amp; elevator access on Bannister Rd SE</li>
+            </ul>
+          </div>
+          <a href="https://veravitanaturopathicclinic.janeapp.com/#/staff_member/29" target="_blank" rel="noopener" class="btn-ihb btn-ihb--primary" style="width:100%;justify-content:center;position:relative;z-index:1;">
             <span class="btn-ihb-blob"></span>
             <span class="btn-ihb-default">Book with Jianing Chen</span>
             <span class="btn-ihb-reveal"><i class="fa-solid fa-arrow-right"></i> Book with Jianing Chen</span>
           </a>
-        </div>
-
-        <div class="pd-photo-wrap">
-          <img src="images/Practitioner%20Main%20page/Jianing%20Chen.webp" alt="Jianing Chen, R.Ac, TCMP, RMT" class="pd-photo" fetchpriority="high" decoding="async" />
-        </div>
+        </aside>
       </div>
     </div>
   </section>
 
-  <section class="pd-detail-section">
-    <div class="section-bg-parallax"></div>
-    <div class="container-medium">
-      <div class="pd-detail-inner">
-        <h2>About Jianing Chen</h2>
-        <p>I am a dual-licensed practitioner specializing in acupuncture and evidence-based manual therapy. My clinical approach is highly customized to each patient's individual needs, whether you are seeking relief from acute muscle tension, support for recovery, or comprehensive relaxation.</p>
-        <p>My massage sessions are designed to target specific areas of tension, pain, or restriction. Depending on your goals, a treatment may incorporate a personalized combination of techniques, including deep tissue, relaxation, hot stone therapy, cupping, sports massage, prenatal techniques, and assisted stretching.</p>
-        
-        <h3 class="pd-help-heading">What Jianing Can Help With:</h3>
-        <ul class="pd-help-list">
-          <li><strong>Pain & Tension:</strong> Relieving muscle tightness, discomfort, and structural restrictions</li>
-          <li><strong>Pregnancy Support:</strong> Pregnancy-safe positioning to relieve low back pain, hip/pelvic discomfort, and leg cramps</li>
-          <li><strong>Postpartum Recovery:</strong> Relieving tension in the neck, shoulders, and hips while promoting relaxation after childbirth</li>
-          <li><strong>Facial Therapy:</strong> Specialized facial massage to restore balance and reduce tension</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <section class="pd-pricing-section">
-    <div class="container-medium">
-      <div class="pd-pricing-header">
-        <span class="section-label">Services & Pricing</span>
-        <h2>Jianing Chen's<br /><em>Treatment Menu</em></h2>
-      </div>
-      <div class="pd-pricing-grid">
-        <div class="pd-pricing-card">
-          <h3>Therapeutic & Facial Massage</h3>
-          <ul class="pd-pricing-list">
-            <li><span>Massage <span class="pd-pricing-duration">30 min</span></span> <span class="pd-pricing-amount">$60.00</span></li>
-            <li><span>Massage <span class="pd-pricing-duration">45 min</span></span> <span class="pd-pricing-amount">$90.00</span></li>
-            <li><span>Massage <span class="pd-pricing-duration">60 min</span></span> <span class="pd-pricing-amount">$115.00</span></li>
-            <li><span>Massage <span class="pd-pricing-duration">90 min</span></span> <span class="pd-pricing-amount">$150.00</span></li>
-            <li><span>Facial massage <span class="pd-pricing-duration">60 min</span></span> <span class="pd-pricing-amount">$110.00</span></li>
-          </ul>
-        </div>
-        <div class="pd-pricing-card">
-          <h3>Prenatal & Postnatal Massage</h3>
-          <ul class="pd-pricing-list">
-            <li><span>Prenatal Massage <span class="pd-pricing-duration">60 min</span></span> <span class="pd-pricing-amount">$120.00</span></li>
-            <li><span>Prenatal Massage <span class="pd-pricing-duration">90 min</span></span> <span class="pd-pricing-amount">$150.00</span></li>
-            <li><span>Postnatal Massage <span class="pd-pricing-duration">60 min</span></span> <span class="pd-pricing-amount">$120.00</span></li>
-            <li><span>Postnatal Massage <span class="pd-pricing-duration">90 min</span></span> <span class="pd-pricing-amount">$150.00</span></li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
+  <!-- TAILORED SPECIALTY SERVICES -->
   <section class="pd-services-section">
     <div class="container-medium">
       <div class="pd-services-header">
         <span class="section-label">Related Services</span>
-        <h2>Jianing's<br /><em>Specialty Areas</em></h2>
+        <h2>Jianing&rsquo;s<br /><em>Specialty Areas</em></h2>
       </div>
-      <div class="pd-services-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
-        
+      <div class="pd-services-grid">
         <a href="/service-massage-therapeutic.html" class="pd-svc-card">
           <div class="pd-svc-img-wrap">
-            <img src="images/Sub%20services%20images/Standard%20Therapeutic%20Massage/16-9.webp" alt="Therapeutic Massage" class="pd-svc-img" loading="lazy" decoding="async" />
+            <img src="images/Sub%20services%20images/Standard%20Therapeutic%20Massage/16-9.webp" alt="Therapeutic Massage in Calgary" class="pd-svc-img" width="600" height="400" loading="lazy" decoding="async" />
           </div>
           <div class="pd-svc-body">
             <h3 class="pd-svc-title">Therapeutic Massage</h3>
-            <p class="pd-svc-desc">Clinical deep tissue, relaxation, and assisted stretching techniques to address muscle tension and restore balance.</p>
+            <p class="pd-svc-desc">Clinical deep tissue, relaxation, cupping, hot stone, and assisted stretching to relieve muscle tension and restore balance.</p>
           </div>
         </a>
 
         <a href="/service-facial-massage.html" class="pd-svc-card">
           <div class="pd-svc-img-wrap">
-            <img src="images/Sub%20services%20images/Facial%20Massage%20therapy/Hero%20image%2016-9.jpg" alt="Facial Massage Therapy" class="pd-svc-img" loading="lazy" decoding="async" />
+            <img src="images/Sub%20services%20images/Facial%20Massage%20therapy/Hero%20image%2016-9.jpg" alt="Facial Massage Therapy in South Calgary" class="pd-svc-img" width="600" height="400" loading="lazy" decoding="async" />
           </div>
           <div class="pd-svc-body">
             <h3 class="pd-svc-title">Facial Massage Therapy</h3>
-            <p class="pd-svc-desc">A specialized 60-minute facial massage treatment designed to relieve tension and promote relaxation.</p>
+            <p class="pd-svc-desc">A specialized 60-minute facial massage treatment designed to release jaw and facial tension and promote deep relaxation.</p>
           </div>
         </a>
 
         <a href="/service-prenatal-massage.html" class="pd-svc-card">
           <div class="pd-svc-img-wrap">
-            <img src="images/Sub%20services%20images/Pre%20&%20Post%20Natal%20Massage/16-9.webp" alt="Prenatal & Postnatal Massage" class="pd-svc-img" loading="lazy" decoding="async" />
+            <img src="images/Sub%20services%20images/Pre%20&%20Post%20Natal%20Massage/16-9.webp" alt="Prenatal and Postnatal Massage in Calgary" class="pd-svc-img" width="600" height="400" loading="lazy" decoding="async" />
           </div>
           <div class="pd-svc-body">
-            <h3 class="pd-svc-title">Prenatal & Postnatal Massage</h3>
-            <p class="pd-svc-desc">Safe, supportive massage techniques designed to relieve discomfort throughout pregnancy and during postnatal recovery.</p>
+            <h3 class="pd-svc-title">Prenatal &amp; Postnatal Massage</h3>
+            <p class="pd-svc-desc">Safe, supportive massage positioning to relieve discomfort throughout pregnancy and support postpartum recovery.</p>
           </div>
         </a>
-
       </div>
     </div>
   </section>
 
+  <!-- WORKS COLLABORATIVELY WITH -->
+  <section class="pd-collab-section">
+    <div class="container-medium">
+      <div class="pd-collab-head">
+        <div>
+          <span class="section-label">Multidisciplinary Care Under One Roof</span>
+          <h2>Works Collaboratively <em>With</em></h2>
+        </div>
+        <a href="/practitioners.html" class="text-link">Meet All 7 Clinicians <i class="fa-solid fa-arrow-right" style="font-size:0.8em;"></i></a>
+      </div>
+
+      <div class="pd-collab-grid">
+        <a href="/dr-jill-nazar.html" class="pd-collab-card">
+          <div class="pd-collab-top">
+            <img src="images/Practitioner%20Main%20page/Dr.%20Jill%20Nazar,%20ND.webp" alt="Dr. Jill Nazar, ND" class="pd-collab-avatar" width="60" height="60" loading="lazy" decoding="async" onerror="this.src='images/placeholder-practitioner.webp'" />
+            <div>
+              <strong>Dr. Jill Nazar, ND</strong>
+              <span>Naturopathic Doctor</span>
+            </div>
+          </div>
+          <p>Frequently paired for prenatal nutrition, postpartum hormone recovery, chronic fatigue, and systemic inflammation care.</p>
+          <span class="pd-collab-link">View Profile <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+        <a href="/dr-viktoriia-taylor.html" class="pd-collab-card">
+          <div class="pd-collab-top">
+            <img src="images/Practitioner%20Main%20page/Dr.%20Viktoriia%20Taylor,%20DTCM.webp" alt="Dr. Viktoriia Taylor, DTCM" class="pd-collab-avatar" width="60" height="60" loading="lazy" decoding="async" onerror="this.src='images/placeholder-practitioner.webp'" />
+            <div>
+              <strong>Dr. Viktoriia Taylor, DTCM</strong>
+              <span>Acupuncture &amp; TCM</span>
+            </div>
+          </div>
+          <p>Coordinates on cosmetic facial acupuncture, custom Chinese herbal formulations, and comprehensive TCM wellness plans.</p>
+          <span class="pd-collab-link">View Profile <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+        <a href="/larissa-harper.html" class="pd-collab-card">
+          <div class="pd-collab-top">
+            <img src="images/Practitioner%20Main%20page/Larissa%20Harper.webp" alt="Larissa Harper, MOT, BSc (Kin)" class="pd-collab-avatar" width="60" height="60" loading="lazy" decoding="async" onerror="this.src='images/placeholder-practitioner.webp'" />
+            <div>
+              <strong>Larissa Harper, MOT, BSc (Kin)</strong>
+              <span>Manual Osteopathy</span>
+            </div>
+          </div>
+          <p>Combines kinesiology-informed structural osteopathy with Jianing&rsquo;s soft-tissue massage for lasting joint and posture relief.</p>
+          <span class="pd-collab-link">View Profile <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- JANE APP BOOKING SECTION -->
   <section class="pd-booking-section">
     <div class="section-bg-parallax"></div>
     <div class="container-medium">
       <div class="pd-booking-inner">
         <div>
-          <span class="section-label">Book a Visit</span>
-          <h2 class="pd-booking-heading">Ready to Book<br /><em>Your Appointment?</em></h2>
-          <p class="pd-booking-sub">We use Jane App for seamless online booking — choose your preferred time, service, and practitioner in just a few clicks.</p>
+          <span class="section-label">Schedule Online</span>
+          <h2 class="pd-booking-heading">Ready to Book with<br /><em>Jianing Chen?</em></h2>
+          <p class="pd-booking-sub">Choose your preferred massage length, prenatal/postnatal session, or acupuncture appointment online in seconds via Jane App.</p>
           <ul class="pd-booking-perks">
-            <li><i class="fa-solid fa-circle-check"></i> Real-time availability</li>
-            <li><i class="fa-solid fa-circle-check"></i> Instant confirmation</li>
-            <li><i class="fa-solid fa-circle-check"></i> Easy rescheduling & reminders</li>
+            <li><i class="fa-solid fa-circle-check"></i> Real-time calendar availability on Jane App</li>
+            <li><i class="fa-solid fa-circle-check"></i> Instant confirmation &amp; 24-hour reminders</li>
+            <li><i class="fa-solid fa-circle-check"></i> Official RMT &amp; R.Ac receipts for extended health plans</li>
           </ul>
         </div>
         <div class="pd-jane-card">
-          <div class="pd-jane-icon"><i class="fa-solid fa-calendar-check"></i></div>
+          <div class="pd-jane-icon"><i class="fa-regular fa-calendar-check"></i></div>
           <h3 class="pd-jane-title">Book with Jianing Chen</h3>
-          <p class="pd-jane-desc">Select your service, date, and time directly through our secure booking portal.</p>
+          <p class="pd-jane-desc">Select your service, date, and time directly through our secure South Calgary booking portal.</p>
           <a href="https://veravitanaturopathicclinic.janeapp.com/#/staff_member/29" target="_blank" rel="noopener" class="btn-ihb btn-ihb--primary pd-jane-btn">
             <span class="btn-ihb-blob"></span>
-            <span class="btn-ihb-default">Open Booking Portal</span>
-            <span class="btn-ihb-reveal"><i class="fa-solid fa-arrow-right"></i> Open Booking Portal</span>
+            <span class="btn-ihb-default">Open Jane App Portal</span>
+            <span class="btn-ihb-reveal"><i class="fa-solid fa-arrow-right"></i> Open Jane App Portal</span>
           </a>
-          <p class="pd-jane-note"><i class="fa-solid fa-lock"></i> Secure  ·  Powered by Jane App</p>
+          <p class="pd-jane-note"><i class="fa-solid fa-lock"></i> Secure &nbsp;&middot;&nbsp; Unit 104 &ndash; 14505 Bannister Rd SE</p>
         </div>
       </div>
     </div>
   </section>
+
 </main>
 
 <footer class="sf-footer">
@@ -360,7 +449,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="sf-top">
         <div class="sf-brand">
           <a href="/" class="sf-logo">
-            <img src="images/Logo/logo.png" alt="VeraVita" class="sf-logo-img" width="203" height="90" loading="lazy" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <img src="images/Logo/logo.webp" alt="VeraVita" class="sf-logo-img" width="203" height="90" loading="lazy" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
             <div class="sf-logo-fallback" style="display:none;"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3C9.5 3 7 5 7 7.5c0 3.5 3.5 7 5 9.5 1.5-2.5 5-6 5-9.5C17 5 14.5 3 12 3Z" fill="#728C69"/></svg><span>VeraVita</span></div>
           </a>
           <p class="sf-desc">Naturopathic Medicine in Calgary. Committed to helping you achieve lasting wellness through personalised, evidence-based care.</p>
@@ -383,8 +472,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <h3 class="sf-col-title">Services</h3>
           <ul class="sf-links">
             <li><a href="/cat-naturopathic.html">Naturopathic Medicine</a></li>
-            <li><a href="/cat-iv-therapy.html">Testing & IV Therapy</a></li>
-            <li><a href="/cat-acupuncture.html">Acupuncture & TCM</a></li>
+            <li><a href="/cat-iv-therapy.html">Testing &amp; IV Therapy</a></li>
+            <li><a href="/cat-acupuncture.html">Acupuncture &amp; TCM</a></li>
             <li><a href="/cat-massage-therapy.html">Massage Therapy</a></li>
             <li><a href="/cat-osteopathy.html">Osteopathy</a></li>
           </ul>
@@ -394,7 +483,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <ul class="sf-links">
             <li><i class="fa-solid fa-phone sf-contact-icon"></i> <a href="tel:+15875852524">(587) 585-2524</a></li>
             <li><i class="fa-solid fa-envelope sf-contact-icon"></i> <a href="mailto:vnc@veravitaclinic.com">vnc@veravitaclinic.com</a></li>
-            <li><a href="https://www.google.com/maps/place/300,+14505+Bannister+Rd+SE+%23104,+Calgary,+AB+T2X+3J3/@50.9239402,-114.0734248,17z/data=!3m1!4b1!4m5!3m4!1s0x5371769bac7c5303:0xcc7e7b5f0db6e853!8m2!3d50.9239368!4d-114.0708499?entry=ttu&g_ep=EgoyMDI2MDQwNS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:none;"><i class="fa-solid fa-location-dot sf-contact-icon"></i> Unit 104 – 14505 Bannister Road SE<br />    Calgary, AB T2X 3J3</a></li>
+            <li><a href="https://www.google.com/maps/place/300,+14505+Bannister+Rd+SE+%23104,+Calgary,+AB+T2X+3J3/@50.9239402,-114.0734248,17z/" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:none;"><i class="fa-solid fa-location-dot sf-contact-icon"></i> Unit 104 &ndash; 14505 Bannister Road SE<br />    Calgary, AB T2X 3J3</a></li>
           </ul>
           <h3 class="sf-col-title" style="margin-top:1.5rem">Legal</h3>
           <ul class="sf-links">
@@ -405,8 +494,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </div>
       <div class="sf-bottom">
-        <p>© 2026 VeraVita Naturopathic Clinic. All rights reserved.</p>
-        <p>Calgary, AB · Naturopathic Medicine</p>
+        <p>&copy; 2026 VeraVita Naturopathic Clinic. All rights reserved.</p>
+        <p>Calgary, AB &middot; Naturopathic Medicine</p>
         <p class="sf-powered">Powered by <a href="https://innovaition.ca/" target="_blank" rel="noopener noreferrer">Innovaition</a></p>
       </div>
     </div>
@@ -421,22 +510,22 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 document.addEventListener('DOMContentLoaded', function () {
   if (typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined') return;
   gsap.registerPlugin(ScrollTrigger);
-  
-  let mm = gsap.matchMedia();
-  mm.add("(min-width: 861px)", () => {
+
+  var mm = gsap.matchMedia();
+  mm.add('(min-width: 861px)', function () {
     document.querySelectorAll('.pd-detail-section, .pd-booking-section').forEach(function (section) {
       var bg = section.querySelector('.section-bg-parallax');
       if (!bg) return;
       gsap.fromTo(bg,
-        { y: -60 },
+        { y: -50 },
         {
-          y: 60,
+          y: 50,
           ease: 'none',
           scrollTrigger: {
             trigger: section,
             start: 'top bottom',
             end: 'bottom top',
-            scrub: 1, 
+            scrub: 1,
             invalidateOnRefresh: true
           }
         }

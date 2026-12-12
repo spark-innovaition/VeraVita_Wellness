@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
 <!-- Google Tag Manager -->
@@ -11,120 +11,64 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" type="image/png" href="images/Logo/favicon.png" />
-  <title>Joseph Wei, Dr. Ac. | VeraVita Naturopathic Clinic Calgary</title>
-  <meta name="description" content="Meet Joseph Wei — Registered Acupuncturist at VeraVita Naturopathic Clinic Calgary. Specialising in pain management, women's health, weight management, vision health, and Traditional Chinese Medicine." />
-  
+
+  <!-- SEO & SOCIAL METADATA -->
+  <title>Dr. Joseph Wei, Dr. Ac. | Registered Acupuncturist in Calgary | VeraVita Clinic</title>
+  <meta name="description" content="Meet Dr. Joseph Wei, Registered Acupuncturist with 20+ years of experience at VeraVita Clinic in South Calgary. Specializing in pain management, Tui Na, cupping, moxibustion, women's health, and vision health." />
+  <link rel="canonical" href="https://www.veravitaclinic.com/joseph-wei.html" />
+  <meta property="og:title" content="Dr. Joseph Wei, Dr. Ac. | Registered Acupuncturist in Calgary" />
+  <meta property="og:description" content="Over 20 years of clinical experience integrating Traditional Chinese Medicine, acupuncture, Tui Na, cupping, and moxibustion in South Calgary." />
+  <meta property="og:image" content="https://www.veravitaclinic.com/images/Practitioner%20Main%20page/Joseph%20Wei.webp" />
+  <meta property="og:type" content="profile" />
+
+  <!-- FONTS & MODULAR CORE STYLES -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
   <link rel="stylesheet" href="css/styles.css" />
 
-  <!-- PERFORMANCE UPGRADE 1: PRECONNECT & HERO IMAGE PRELOAD -->
-  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
+  <!-- PERFORMANCE: NON-RENDER-BLOCKING FONT AWESOME & PORTRAIT PRELOAD -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" /></noscript>
   <link rel="preload" as="image" href="images/Practitioner%20Main%20page/Joseph%20Wei.webp" fetchpriority="high" />
 
-  <style>
-    .joseph-wei .pd-detail-section,
-    .joseph-wei .pd-booking-section {
-      background: transparent !important;
-      position: relative;
-      overflow: hidden;
-    }
-    .joseph-wei .pd-services-section {
-      background: var(--white) !important;
-    }
-    .joseph-wei .pd-pricing-section {
-      background: var(--white) !important;
-    }
-    .section-bg-parallax {
-      position: absolute; top: -60px; left: 0;
-      width: 100%; height: calc(100% + 120px); z-index: 0;
-      pointer-events: none;
-      will-change: transform; /* PERFORMANCE UPGRADE: Enforce GPU acceleration */
-    }
-    .pd-detail-section .section-bg-parallax {
-      background: linear-gradient(rgba(234,242,234,0.90), rgba(234,242,234,0.90)),
-        url('images/underlay pic desktop/underlay pic 22.webp') center / cover no-repeat;
-    }
-    .pd-booking-section .section-bg-parallax {
-      background: linear-gradient(rgba(234,242,234,0.90), rgba(234,242,234,0.90)),
-        url('images/underlay pic desktop/underlay pic 23.webp') center / cover no-repeat;
-    }
-    .pd-detail-section .container-medium,
-    .pd-booking-section .container-medium { position: relative; z-index: 1; }
-
-    /* PRICING TABLE */
-    .pd-pricing-section {
-      padding: 5rem 0;
-    }
-    .pd-pricing-header {
-      text-align: center;
-      margin-bottom: 3rem;
-    }
-    .pd-pricing-header h2 {
-      font-family: 'Libre Caslon Text', serif;
-      font-size: 2.2rem;
-      color: var(--dark);
-      margin-top: 0.75rem;
-    }
-    .pd-pricing-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 2rem;
-      max-width: 900px;
-      margin: 0 auto;
-    }
-    .pd-pricing-card {
-      background: var(--gray-6, #eaf2ea);
-      border-radius: 1rem;
-      padding: 2rem;
-    }
-    .pd-pricing-card h3 {
-      font-family: 'Libre Caslon Text', serif;
-      font-size: 1.25rem;
-      color: var(--dark);
-      margin-bottom: 1.25rem;
-      padding-bottom: 0.75rem;
-      border-bottom: 1px solid rgba(114,140,105,0.2);
-    }
-    .pd-pricing-list {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-    }
-    .pd-pricing-list li {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 0.6rem 0;
-      font-family: 'DM Sans', sans-serif;
-      font-size: 0.95rem;
-      color: var(--dark);
-      border-bottom: 1px solid rgba(114,140,105,0.1);
-    }
-    .pd-pricing-list li:last-child {
-      border-bottom: none;
-    }
-    .pd-pricing-duration {
-      color: #728C69;
-      font-size: 0.85rem;
-      margin-left: 0.25rem;
-    }
-    .pd-pricing-amount {
-      font-weight: 600;
-      white-space: nowrap;
-    }
-
-    @media (max-width: 640px) {
-      .pd-pricing-grid {
-        grid-template-columns: 1fr;
-      }
-      .pd-pricing-header h2 {
-        font-size: 1.75rem;
+  <!-- STRUCTURED DATA: PRACTITIONER + CLINIC SCHEMA -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Dr. Joseph Wei, Dr. Ac.",
+    "jobTitle": "Registered Acupuncturist",
+    "knowsLanguage": ["English", "Mandarin", "Cantonese", "French", "Italian"],
+    "knowsAbout": [
+      "Comprehensive Pain Management",
+      "Traditional Chinese Medicine",
+      "Tui Na Massage",
+      "Cupping and Moxibustion",
+      "Women's Health and Fertility",
+      "Weight Management and Detoxification",
+      "Vision and Eye Health"
+    ],
+    "image": "https://www.veravitaclinic.com/images/Practitioner%20Main%20page/Joseph%20Wei.webp",
+    "url": "https://www.veravitaclinic.com/joseph-wei.html",
+    "worksFor": {
+      "@type": "MedicalClinic",
+      "name": "VeraVita Naturopathic Clinic",
+      "url": "https://www.veravitaclinic.com/",
+      "image": "https://www.veravitaclinic.com/images/Logo/logo.webp",
+      "telephone": "+1-587-585-2524",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "14505 Bannister Road SE, Unit 104",
+        "addressLocality": "Calgary",
+        "addressRegion": "AB",
+        "postalCode": "T2X 3J3",
+        "addressCountry": "CA"
       }
     }
-  </style>
+  }
+  </script>
 </head>
 <body class="joseph-wei">
 <!-- Google Tag Manager (noscript) -->
@@ -136,7 +80,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="container">
     <div class="navbar-inner">
       <a href="/" class="navbar-logo">
-        <img src="images/Logo/logo.png" alt="VeraVita" class="logo-img" width="203" height="90" onerror="this.style.display='none'; var nx=this.nextElementSibling; nx.style.display='flex'; nx.nextElementSibling.style.display='inline';" />
+        <img src="images/Logo/logo.webp" alt="VeraVita" class="logo-img" width="203" height="90" onerror="this.style.display='none'; var nx=this.nextElementSibling; nx.style.display='flex'; nx.nextElementSibling.style.display='inline';" />
         <div class="logo-icon" style="display:none;"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3C9.5 3 7 5 7 7.5c0 3.5 3.5 7 5 9.5 1.5-2.5 5-6 5-9.5C17 5 14.5 3 12 3Z" fill="#728C69"/></svg></div>
         <span class="logo-text" style="display:none;">VeraVita</span>
       </a>
@@ -145,30 +89,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <li class="nav-dropdown">
           <a href="#" class="nav-link">Services <i class="fa-solid fa-chevron-down" style="font-size:0.6rem;opacity:0.7;margin-left:0.1rem"></i></a>
           <div class="nav-dropdown-menu">
-            <a href="/cat-naturopathic" class="nav-dd-item">
-              <div class="nav-dd-icon"><i class="fa-solid fa-leaf"></i></div>
-              <div class="nav-dd-text"><strong>Naturopathic Medicine</strong><span>Lead: Dr. Jill Nazar, ND</span></div>
-            </a>
-            <a href="/cat-iv-therapy" class="nav-dd-item">
-              <div class="nav-dd-icon"><i class="fa-solid fa-droplet"></i></div>
-              <div class="nav-dd-text"><strong>Testing & IV Therapy</strong><span>Lead: Dr. Jill Nazar, ND</span></div>
-            </a>
-            <a href="/cat-acupuncture" class="nav-dd-item">
-              <div class="nav-dd-icon"><i class="fa-solid fa-hand-sparkles"></i></div>
-              <div class="nav-dd-text"><strong>Acupuncture & TCM</strong><span>Leads: Dr. Viktoriia Taylor, DTCM & Joseph Wei</span></div>
-            </a>
-            <a href="/cat-massage-therapy" class="nav-dd-item">
-              <div class="nav-dd-icon"><i class="fa-solid fa-hand-holding-heart"></i></div>
-              <div class="nav-dd-text"><strong>Massage Therapy</strong><span>Team: Jean-Wilson, Lisseth & Johnvel</span></div>
-            </a>
-            <a href="/cat-osteopathy" class="nav-dd-item">
-              <div class="nav-dd-icon"><i class="fa-solid fa-person-rays"></i></div>
-              <div class="nav-dd-text"><strong>Osteopathy</strong><span>Lead: Amy Lutz, MOMSc</span></div>
-            </a></div>
+            <a href="/cat-naturopathic.html" class="nav-dd-item"><div class="nav-dd-icon"><i class="fa-solid fa-leaf"></i></div><div class="nav-dd-text"><strong>Naturopathic Medicine</strong><span>Lead: Dr. Jill Nazar, ND</span></div></a>
+            <a href="/cat-iv-therapy.html" class="nav-dd-item"><div class="nav-dd-icon"><i class="fa-solid fa-droplet"></i></div><div class="nav-dd-text"><strong>Testing &amp; IV Therapy</strong><span>Lead: Dr. Jill Nazar, ND</span></div></a>
+            <a href="/cat-acupuncture.html" class="nav-dd-item"><div class="nav-dd-icon"><i class="fa-solid fa-hand-sparkles"></i></div><div class="nav-dd-text"><strong>Acupuncture &amp; TCM</strong><span>Leads: Dr. Taylor, Dr. Wei &amp; J. Chen</span></div></a>
+            <a href="/cat-massage-therapy.html" class="nav-dd-item"><div class="nav-dd-icon"><i class="fa-solid fa-hand-holding-heart"></i></div><div class="nav-dd-text"><strong>Massage Therapy (RMT)</strong><span>Leads: Jianing Chen &amp; Miranda Wolfe</span></div></a>
+            <a href="/cat-osteopathy.html" class="nav-dd-item"><div class="nav-dd-icon"><i class="fa-solid fa-person-rays"></i></div><div class="nav-dd-text"><strong>Osteopathy</strong><span>Leads: Amy Lutz &amp; Larissa Harper</span></div></a>
+          </div>
         </li>
-        <li><a href="/about" class="nav-link">About</a></li>
-        <li><a href="/practitioners" class="nav-link active">Practitioners</a></li>
-        <li><a href="/contact" class="nav-link">Contact</a></li>
+        <li><a href="/about.html" class="nav-link">About</a></li>
+        <li><a href="/practitioners.html" class="nav-link active">Practitioners</a></li>
+        <li><a href="/pricing.html" class="nav-link">Pricing</a></li>
+        <li><a href="/contact.html" class="nav-link">Contact</a></li>
       </ul>
       <a href="https://veravitanaturopathicclinic.janeapp.com/" target="_blank" rel="noopener" class="btn-ihb btn-ihb--primary">
         <span class="btn-ihb-blob"></span>
@@ -181,199 +112,346 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </nav>
 
 <main id="main-content">
+
+  <!-- BREADCRUMB & REGULATORY STATUS BAR -->
   <div class="pd-back">
-    <div class="container-medium">
-      <a href="/practitioners" class="pd-back-link">
+    <div class="container-medium pd-back-inner">
+      <a href="/practitioners.html" class="pd-back-link">
         <i class="fa-solid fa-arrow-left"></i> Back to All Practitioners
       </a>
+      <span class="pd-reg-pill"><i class="fa-solid fa-hand-sparkles"></i> Registered Acupuncturist (Dr. Ac.) &middot; 20+ Years Experience</span>
     </div>
   </div>
 
+  <!-- SPLIT CLINICAL PROFILE HERO -->
   <section class="pd-hero">
+    <svg class="pd-hero-sprig" viewBox="0 0 240 360" aria-hidden="true"><use href="#art-eucalyptus-sprig"/></svg>
+
     <div class="container-medium">
       <div class="pd-hero-inner">
         <div class="pd-hero-content">
-          <span class="pd-label">Expert Practitioner</span>
-          <h1 class="pd-name">Joseph <em>Wei</em>, Dr. Ac.</h1>
-          <p class="pd-specialty">Registered Acupuncturist</p>
-          <p class="pd-short-bio">Joseph is a Registered Acupuncturist with over 20 years of clinical experience helping patients achieve better health through the integration of Traditional Chinese Medicine (TCM) and modern diagnostic approaches. He creates personalized treatments blending acupuncture, TuiNa massage, cupping, and lifestyle recommendations.</p>
+          <span class="pd-label"><i class="fa-solid fa-hand-sparkles"></i> Acupuncture &amp; TCM Specialist</span>
+          <h1 class="pd-name">Dr. Joseph Wei, Dr. Ac.<em>Registered Acupuncturist in Calgary, AB</em></h1>
+          <p class="pd-specialty">Pain Management &middot; Tui Na &amp; Cupping &middot; Traditional Chinese Medicine</p>
+          <p class="pd-short-bio">Dr. Joseph Wei is a Registered Acupuncturist with over 20 years of clinical experience integrating classical <a href="/cat-acupuncture.html" class="text-link">Traditional Chinese Medicine (TCM)</a> with modern diagnostic approaches. He creates personalized treatments combining acupuncture, Tui Na therapy, cupping, moxibustion, and targeted lifestyle guidance.</p>
+
+          <div class="pd-quick-chips">
+            <span class="pd-quick-chip"><i class="fa-solid fa-award"></i> 20+ Years Clinical Experience</span>
+            <span class="pd-quick-chip"><i class="fa-solid fa-globe"></i> 5 Languages Spoken</span>
+            <span class="pd-quick-chip"><i class="fa-solid fa-file-shield"></i> Extended Health Insurance Eligible</span>
+          </div>
 
           <div class="pd-meta-grid">
             <div class="pd-meta-block">
-              <h4>Areas of Focus</h4>
+              <h4>Areas of Clinical Focus</h4>
               <ul class="pd-expertise-list">
                 <li>Comprehensive Pain Management</li>
-                <li>Women's Health, Fertility & Menopause</li>
-                <li>Weight Management & Detoxification</li>
-                <li>Vision & Eye Health</li>
-                <li>Stress, Anxiety & Insomnia</li>
+                <li>Women&rsquo;s Health, Fertility &amp; Menopause</li>
+                <li>Weight Management &amp; Detoxification</li>
+                <li>Adult &amp; Pediatric Vision / Eye Health</li>
+                <li>Stress, Anxiety &amp; Insomnia</li>
               </ul>
             </div>
             <div class="pd-meta-block">
               <h4>Languages Spoken</h4>
               <ul class="pd-cred-list">
                 <li>English</li>
-                <li>Mandarin</li>
-                <li>Cantonese</li>
+                <li>Mandarin &amp; Cantonese</li>
                 <li>French</li>
                 <li>Italian</li>
               </ul>
             </div>
           </div>
 
-          <a href="https://veravitanaturopathicclinic.janeapp.com/#/staff_member/24" target="_blank" rel="noopener" class="btn-ihb btn-ihb--primary">
-            <span class="btn-ihb-blob"></span>
-            <span class="btn-ihb-default">Book with Joseph Wei</span>
-            <span class="btn-ihb-reveal"><i class="fa-solid fa-arrow-right"></i> Book with Joseph Wei</span>
-          </a>
+          <div class="pd-hero-actions">
+            <a href="https://veravitanaturopathicclinic.janeapp.com/#/staff_member/24" target="_blank" rel="noopener" class="btn-ihb btn-ihb--primary">
+              <span class="btn-ihb-blob"></span>
+              <span class="btn-ihb-default">Book with Dr. Joseph Wei</span>
+              <span class="btn-ihb-reveal"><i class="fa-solid fa-arrow-right"></i> Book with Dr. Joseph Wei</span>
+            </a>
+            <a href="#fees-and-insurance" class="btn btn-outline">View Session Fees</a>
+          </div>
         </div>
 
         <div class="pd-photo-wrap">
-          <img src="images/Practitioner%20Main%20page/Joseph%20Wei.webp" alt="Joseph Wei, Dr. Ac." class="pd-photo" fetchpriority="high" decoding="async" />
+          <img src="images/Practitioner%20Main%20page/Joseph%20Wei.webp" alt="Dr. Joseph Wei, Dr. Ac. — Registered Acupuncturist in Calgary" class="pd-photo" width="520" height="650" fetchpriority="high" decoding="async" onerror="this.src='images/placeholder-practitioner.webp'" />
         </div>
       </div>
     </div>
   </section>
 
+  <!-- WHAT TO EXPECT IN YOUR FIRST VISIT -->
+  <section class="pd-expect-section">
+    <div class="container-medium">
+      <div class="pd-expect-head">
+        <div>
+          <span class="section-label">Before Your Appointment</span>
+          <h2>What to Expect at Your <em>First Visit</em></h2>
+        </div>
+        <p>Wear loose, comfortable clothing and eat a light meal 1&ndash;2 hours prior to your acupuncture session.</p>
+      </div>
+
+      <div class="pd-expect-grid">
+        <article class="pd-expect-card">
+          <svg class="card-leaf-watermark" viewBox="0 0 100 100" aria-hidden="true"><use href="#art-veravita-leaf"/></svg>
+          <span class="pd-expect-step">Step 01 &middot; TCM Diagnosis</span>
+          <h3>Root-Cause Assessment</h3>
+          <p>Review your pain patterns, health history, and modern diagnostic context alongside classical TCM evaluation to pinpoint underlying imbalances.</p>
+        </article>
+
+        <article class="pd-expect-card">
+          <svg class="card-leaf-watermark" viewBox="0 0 100 100" aria-hidden="true"><use href="#art-veravita-leaf"/></svg>
+          <span class="pd-expect-step">Step 02 &middot; 60&ndash;75 Min Care</span>
+          <h3>Tailored TCM Treatment</h3>
+          <p>Receive gentle, sterile single-use acupuncture optionally paired with Tui Na massage, moxibustion, electro-acupuncture, or complimentary fire cupping upon request.</p>
+        </article>
+
+        <article class="pd-expect-card">
+          <svg class="card-leaf-watermark" viewBox="0 0 100 100" aria-hidden="true"><use href="#art-veravita-leaf"/></svg>
+          <span class="pd-expect-step">Step 03 &middot; Recovery Plan</span>
+          <h3>Lifestyle Guidance &amp; Receipts</h3>
+          <p>Leave with practical TCM lifestyle recommendations for lasting relief, plus official Registered Acupuncturist receipts for extended health reimbursement.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLINICAL BIOGRAPHY & APPROACH -->
   <section class="pd-detail-section">
     <div class="section-bg-parallax"></div>
     <div class="container-medium">
-      <div class="pd-detail-inner">
-        <h2>About Joseph Wei</h2>
-        <p>I am passionate about providing personalized, holistic care that addresses the root cause of health concerns while supporting long-term wellness, balance, and vitality. With over 20 years of clinical experience, I integrate the deep wisdom of Traditional Chinese Medicine (TCM) with modern diagnostic approaches.</p>
-        <p>I have extensive experience treating a wide range of acute and chronic conditions, with particular expertise in comprehensive pain management. I frequently help patients find relief from headaches, migraines, neck and shoulder pain, back pain, sciatica, sports injuries, and stress-related tension.</p>
-        <p>My clinical interests extend deeply into women's health—supporting fertility, hormonal balance, and menopause—as well as specialized expertise in weight management, detoxification, and pediatric and adult vision health (myopia, eye strain, and blurred vision).</p>
-        
-        <h3 class="pd-help-heading">What Joseph Can Help With:</h3>
-        <ul class="pd-help-list">
-          <li>Acute & chronic pain (headaches, migraines, back pain, sciatica)</li>
-          <li>Women's health, hormonal balance, fertility, and menopause</li>
-          <li>Metabolic balance, detoxification, and weight management</li>
-          <li>Vision & eye health for both adults and children</li>
-          <li>Stress, anxiety, insomnia, and nervous system regulation</li>
-          <li>Sports and workplace injuries</li>
-        </ul>
+      <article class="pd-detail-card">
+        <svg class="card-leaf-watermark" viewBox="0 0 100 100" aria-hidden="true"><use href="#art-veravita-leaf"/></svg>
+        <span class="section-label">Clinical Background</span>
+        <h2>About <em>Dr. Joseph Wei</em></h2>
+        <p>Dr. Joseph Wei is passionate about delivering personalized, holistic care that addresses the root cause of health concerns while supporting long-term balance and vitality. With over 20 years of clinical experience, he integrates the classical depth of Traditional Chinese Medicine (TCM) with modern diagnostic approaches.</p>
+        <p>He has extensive experience treating acute and chronic conditions, with particular expertise in comprehensive pain management &mdash; helping Calgary patients find relief from headaches, migraines, neck and shoulder pain, back pain, sciatica, sports injuries, and stress-related tension.</p>
+        <p style="margin-bottom:0;">His clinical focus also extends into women&rsquo;s health (supporting fertility, hormonal balance, and menopause), metabolic weight management and detoxification, and specialized adult and pediatric vision health (myopia, eye strain, and blurred vision).</p>
 
-        <h3 class="pd-approach-heading">His Approach:</h3>
-        <ul class="pd-approach-list">
-          <li>Integrating Traditional Chinese Medicine with modern diagnostic approaches</li>
-          <li>Customizing treatments using acupuncture, TuiNa massage, and cupping</li>
-          <li>Incorporating moxibustion, gua sha, electro-acupuncture, and ear seeds</li>
-          <li>Providing targeted lifestyle and herbal recommendations for long-term healing</li>
-          <li>Creating a welcoming, supportive environment for patients from diverse backgrounds</li>
-        </ul>
-      </div>
+        <div class="pd-clinical-columns">
+          <div class="pd-clinical-box">
+            <h3><i class="fa-solid fa-notes-medical"></i> What Dr. Wei Can Help With</h3>
+            <ul class="pd-help-list">
+              <li>Acute &amp; chronic pain (headaches, migraines, back pain, sciatica)</li>
+              <li>Women&rsquo;s health, hormonal balance, fertility, and menopause</li>
+              <li>Metabolic balance, detoxification, and weight management</li>
+              <li>Vision &amp; eye health for both adults and children</li>
+              <li>Stress, anxiety, insomnia, and nervous system regulation</li>
+              <li>Sports and workplace injuries</li>
+            </ul>
+          </div>
+
+          <div class="pd-clinical-box">
+            <h3><i class="fa-solid fa-clipboard-check"></i> His Clinical Approach</h3>
+            <ul class="pd-approach-list">
+              <li>Integrating Traditional Chinese Medicine with modern diagnostic approaches</li>
+              <li>Customizing sessions with acupuncture, Tui Na massage, and fire cupping</li>
+              <li>Incorporating moxibustion, gua sha, electro-acupuncture, and ear seeds</li>
+              <li>Providing targeted lifestyle and herbal recommendations for long-term healing</li>
+              <li>Welcoming, multilingual care in English, Mandarin, Cantonese, French &amp; Italian</li>
+            </ul>
+          </div>
+        </div>
+      </article>
     </div>
   </section>
 
-  <section class="pd-pricing-section">
+  <!-- DIRECT PRICING & INSURANCE TRANSPARENCY -->
+  <section class="pd-fees-section" id="fees-and-insurance">
     <div class="container-medium">
-      <div class="pd-pricing-header">
-        <span class="section-label">Services & Pricing</span>
-        <h2>Joseph Wei's<br /><em>Treatment Menu</em></h2>
-      </div>
-      <div class="pd-pricing-grid">
-        <div class="pd-pricing-card">
-          <h3>Acupuncture Consultations</h3>
-          <ul class="pd-pricing-list">
-            <li><span>Initial Consultation & Treatment <span class="pd-pricing-duration">60 min</span></span> <span class="pd-pricing-amount">$100.00</span></li>
-            <li><span>Initial Consultation & Treatment <span class="pd-pricing-duration">75 min</span></span> <span class="pd-pricing-amount">$120.00</span></li>
-            <li><span>Follow Up Treatment <span class="pd-pricing-duration">60 min</span></span> <span class="pd-pricing-amount">$100.00</span></li>
+      <div class="pd-fees-wrap">
+        <div class="pd-fees-ledger">
+          <div class="pd-fees-ledger-hd">
+            <h2>Acupuncture Menu &amp; <em>Session Fees</em></h2>
+            <span class="pd-fees-cad-tag">All Rates in CAD</span>
+          </div>
+          <ul class="pd-fee-list">
+            <li>
+              <div class="pd-fee-name">
+                <strong>Initial Consultation &amp; Treatment</strong>
+                <span>60 min &middot; Comprehensive TCM assessment &amp; acupuncture</span>
+              </div>
+              <span class="pd-fee-amt">$100.00</span>
+            </li>
+            <li>
+              <div class="pd-fee-name">
+                <strong>Extended Initial Consultation &amp; Treatment</strong>
+                <span>75 min &middot; Ideal for complex or multi-area concerns</span>
+              </div>
+              <span class="pd-fee-amt">$120.00</span>
+            </li>
+            <li>
+              <div class="pd-fee-name">
+                <strong>Follow-Up Acupuncture Treatment</strong>
+                <span>60 min &middot; Ongoing care &amp; progress evaluation</span>
+              </div>
+              <span class="pd-fee-amt">$100.00</span>
+            </li>
+            <li>
+              <div class="pd-fee-name">
+                <strong>Acupuncture + Tui Na Therapy</strong>
+                <span>60 min &middot; Needling paired with therapeutic Chinese bodywork</span>
+              </div>
+              <span class="pd-fee-amt">$100.00</span>
+            </li>
+            <li>
+              <div class="pd-fee-name">
+                <strong>Moxa + Acupuncture</strong>
+                <span>60 min &middot; Warming moxibustion paired with targeted needling</span>
+              </div>
+              <span class="pd-fee-amt">$100.00</span>
+            </li>
           </ul>
-          <p style="font-family:'DM Sans',sans-serif; font-size:0.85rem; color:#555; margin-top:0.75rem; line-height:1.5;">Free fire cupping available upon request.</p>
+          <div class="pd-fees-footer">
+            <span style="color:var(--muted-text);">Complimentary fire cupping is available upon request during any session.</span>
+            <a href="/pricing.html#acupuncture" class="text-link">See Full Fee Guide <i class="fa-solid fa-arrow-right" style="font-size:0.8em;"></i></a>
+          </div>
         </div>
-        <div class="pd-pricing-card">
-          <h3>Combination Treatments</h3>
-          <ul class="pd-pricing-list">
-            <li><span>Acupuncture + TuiNa Therapy <span class="pd-pricing-duration">60 min</span></span> <span class="pd-pricing-amount">$100.00</span></li>
-            <li><span>Moxa + Acupuncture <span class="pd-pricing-duration">60 min</span></span> <span class="pd-pricing-amount">$100.00</span></li>
-          </ul>
-          <p style="font-family:'DM Sans',sans-serif; font-size:0.85rem; color:#555; margin-top:0.75rem; line-height:1.5;">Complimentary fire cupping may be added upon request.</p>
-        </div>
+
+        <aside class="pd-insurance-card">
+          <svg class="svc-cta-card-art" viewBox="0 0 280 300" aria-hidden="true"><use href="#art-botanical-branch"/></svg>
+          <div style="position:relative;z-index:1;">
+            <div class="pd-insurance-icon"><i class="fa-solid fa-file-shield"></i></div>
+            <h3>Extended Health &amp; HSA Coverage</h3>
+            <p>Most Alberta extended health plans and Health Spending Accounts cover Registered Acupuncture treatments.</p>
+            <ul class="pd-insurance-list">
+              <li><i class="fa-solid fa-check"></i> Official Registered Acupuncturist receipts issued every visit</li>
+              <li><i class="fa-solid fa-check"></i> No physician referral required to book</li>
+              <li><i class="fa-solid fa-check"></i> Free parking &amp; elevator access on Bannister Rd SE</li>
+            </ul>
+          </div>
+          <a href="https://veravitanaturopathicclinic.janeapp.com/#/staff_member/24" target="_blank" rel="noopener" class="btn-ihb btn-ihb--primary" style="width:100%;justify-content:center;position:relative;z-index:1;">
+            <span class="btn-ihb-blob"></span>
+            <span class="btn-ihb-default">Book with Dr. Joseph Wei</span>
+            <span class="btn-ihb-reveal"><i class="fa-solid fa-arrow-right"></i> Book with Dr. Joseph Wei</span>
+          </a>
+        </aside>
       </div>
     </div>
   </section>
 
+  <!-- TAILORED SPECIALTY SERVICES (ALL WEBP) -->
   <section class="pd-services-section">
     <div class="container-medium">
       <div class="pd-services-header">
         <span class="section-label">Related Services</span>
-        <h2>Joseph's<br /><em>Specialty Areas</em></h2>
+        <h2>Dr. Wei&rsquo;s<br /><em>Specialty Areas</em></h2>
       </div>
       <div class="pd-services-grid">
-        
         <a href="/service-acupuncture-traditional.html" class="pd-svc-card">
           <div class="pd-svc-img-wrap">
-            <img src="images/Sub%20services%20images/Traditional%20Acupuncture/16-9.webp" alt="Traditional Acupuncture" class="pd-svc-img" loading="lazy" decoding="async" />
+            <img src="images/Sub%20services%20images/Traditional%20Acupuncture/16-9.webp" alt="Traditional Acupuncture in Calgary" class="pd-svc-img" width="600" height="400" loading="lazy" decoding="async" />
           </div>
           <div class="pd-svc-body">
             <h3 class="pd-svc-title">Traditional Acupuncture</h3>
-            <p class="pd-svc-desc">Classical Chinese needling to restore energetic balance, relieve acute or chronic pain, and support your body's innate healing capacity.</p>
+            <p class="pd-svc-desc">Classical Chinese needling to relieve acute or chronic pain, regulate the nervous system, and support whole-body balance.</p>
           </div>
         </a>
 
         <a href="/service-acupuncture-tui-na.html" class="pd-svc-card">
           <div class="pd-svc-img-wrap">
-            <img src="images/Sub%20services%20images/Tui%20Na%20Massage/16-9.webp" alt="Tui Na Massage" class="pd-svc-img" loading="lazy" decoding="async" />
+            <img src="images/Sub%20services%20images/Tui%20Na%20Massage/16-9.webp" alt="Tui Na Massage Therapy in South Calgary" class="pd-svc-img" width="600" height="400" loading="lazy" decoding="async" />
           </div>
           <div class="pd-svc-body">
             <h3 class="pd-svc-title">Tui Na Massage</h3>
-            <p class="pd-svc-desc">Traditional Chinese therapeutic massage using rhythmic compression to relieve tension, improve circulation, and restore energetic flow.</p>
+            <p class="pd-svc-desc">Traditional Chinese therapeutic bodywork using rhythmic compression to release deep muscular tension and improve circulation.</p>
           </div>
         </a>
 
         <a href="/service-acupuncture-cupping.html" class="pd-svc-card">
           <div class="pd-svc-img-wrap">
-            <img src="images/Sub%20services%20images/Cupping%20therapy/16-9.webp" alt="Cupping & Moxibustion" class="pd-svc-img" loading="lazy" decoding="async" />
+            <img src="images/Sub%20services%20images/Cupping%20therapy/16-9.webp" alt="Cupping and Moxibustion in Calgary" class="pd-svc-img" width="600" height="400" loading="lazy" decoding="async" />
           </div>
           <div class="pd-svc-body">
-            <h3 class="pd-svc-title">Cupping & Moxibustion</h3>
-            <p class="pd-svc-desc">Ancient therapies including suction cupping for myofascial release and heat therapy (moxa) to support circulation and deep pain relief.</p>
+            <h3 class="pd-svc-title">Cupping &amp; Moxibustion</h3>
+            <p class="pd-svc-desc">Therapeutic cupping for myofascial release and warming moxa therapy to boost local circulation and ease stubborn pain.</p>
           </div>
         </a>
-
-        <a href="/service-weight-loss.html" class="pd-svc-card">
-          <div class="pd-svc-img-wrap">
-            <img src="images/Weightloss%20service/Weight%20loss%2016-9.png" alt="Weight Management" class="pd-svc-img" onerror="this.src='images/Sub services images/Traditional Acupuncture/16-9.webp'" loading="lazy" decoding="async" />
-          </div>
-          <div class="pd-svc-body">
-            <h3 class="pd-svc-title">Weight Management</h3>
-            <p class="pd-svc-desc">Holistic TCM protocols designed to support metabolic balance, detoxification, and sustainable, healthy weight management.</p>
-          </div>
-        </a>
-
       </div>
     </div>
   </section>
 
+  <!-- WORKS COLLABORATIVELY WITH -->
+  <section class="pd-collab-section">
+    <div class="container-medium">
+      <div class="pd-collab-head">
+        <div>
+          <span class="section-label">Multidisciplinary Care Under One Roof</span>
+          <h2>Works Collaboratively <em>With</em></h2>
+        </div>
+        <a href="/practitioners.html" class="text-link">Meet All 7 Clinicians <i class="fa-solid fa-arrow-right" style="font-size:0.8em;"></i></a>
+      </div>
+
+      <div class="pd-collab-grid">
+        <a href="/dr-jill-nazar.html" class="pd-collab-card">
+          <div class="pd-collab-top">
+            <img src="images/Practitioner%20Main%20page/Dr.%20Jill%20Nazar,%20ND.webp" alt="Dr. Jill Nazar, ND" class="pd-collab-avatar" width="60" height="60" loading="lazy" decoding="async" onerror="this.src='images/placeholder-practitioner.webp'" />
+            <div>
+              <strong>Dr. Jill Nazar, ND</strong>
+              <span>Naturopathic Doctor</span>
+            </div>
+          </div>
+          <p>Pairs functional lab diagnostics, hormonal care, and metabolic weight support with Dr. Wei&rsquo;s TCM acupuncture protocols.</p>
+          <span class="pd-collab-link">View Profile <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+        <a href="/jianing-chen.html" class="pd-collab-card">
+          <div class="pd-collab-top">
+            <img src="images/Practitioner%20Main%20page/Jianing%20Chen.webp" alt="Jianing Chen, R.Ac, TCMP, RMT" class="pd-collab-avatar" width="60" height="60" loading="lazy" decoding="async" onerror="this.src='images/placeholder-practitioner.webp'" />
+            <div>
+              <strong>Jianing Chen</strong>
+              <span>Acupuncture, TCM &amp; RMT</span>
+            </div>
+          </div>
+          <p>Coordinates on therapeutic massage, women&rsquo;s wellness, and continuity of TCM care across flexible weekly schedules.</p>
+          <span class="pd-collab-link">View Profile <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+        <a href="/larissa-harper.html" class="pd-collab-card">
+          <div class="pd-collab-top">
+            <img src="images/Practitioner%20Main%20page/Larissa%20Harper.webp" alt="Larissa Harper, MOT, BSc (Kin)" class="pd-collab-avatar" width="60" height="60" loading="lazy" decoding="async" onerror="this.src='images/placeholder-practitioner.webp'" />
+            <div>
+              <strong>Larissa Harper, MOT, BSc (Kin)</strong>
+              <span>Manual Osteopathy</span>
+            </div>
+          </div>
+          <p>Combines gentle structural osteopathy with Dr. Wei&rsquo;s pain management acupuncture for sciatica, back pain, and sports injuries.</p>
+          <span class="pd-collab-link">View Profile <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- JANE APP BOOKING SECTION -->
   <section class="pd-booking-section">
     <div class="section-bg-parallax"></div>
     <div class="container-medium">
       <div class="pd-booking-inner">
         <div>
-          <span class="section-label">Book a Visit</span>
-          <h2 class="pd-booking-heading">Ready to Book<br /><em>Your Appointment?</em></h2>
-          <p class="pd-booking-sub">We use Jane App for seamless online booking — choose your preferred time, service, and practitioner in just a few clicks.</p>
+          <span class="section-label">Schedule Online</span>
+          <h2 class="pd-booking-heading">Ready to Book with<br /><em>Dr. Joseph Wei?</em></h2>
+          <p class="pd-booking-sub">Choose your 60- or 75-minute Initial Consultation, Follow-Up, Acupuncture + Tui Na, or Moxa + Acupuncture session online in seconds via Jane App.</p>
           <ul class="pd-booking-perks">
-            <li><i class="fa-solid fa-circle-check"></i> Real-time availability</li>
-            <li><i class="fa-solid fa-circle-check"></i> Instant confirmation</li>
-            <li><i class="fa-solid fa-circle-check"></i> Easy rescheduling & reminders</li>
+            <li><i class="fa-solid fa-circle-check"></i> Real-time calendar availability on Jane App</li>
+            <li><i class="fa-solid fa-circle-check"></i> Complimentary fire cupping available upon request</li>
+            <li><i class="fa-solid fa-circle-check"></i> Official Registered Acupuncturist receipts for insurance</li>
           </ul>
         </div>
         <div class="pd-jane-card">
-          <div class="pd-jane-icon"><i class="fa-solid fa-calendar-check"></i></div>
-          <h3 class="pd-jane-title">Book with Joseph Wei</h3>
-          <p class="pd-jane-desc">Select your service, date, and time directly through our secure booking portal.</p>
+          <div class="pd-jane-icon"><i class="fa-regular fa-calendar-check"></i></div>
+          <h3 class="pd-jane-title">Book with Dr. Joseph Wei</h3>
+          <p class="pd-jane-desc">Select your service, date, and time directly through our secure South Calgary booking portal.</p>
           <a href="https://veravitanaturopathicclinic.janeapp.com/#/staff_member/24" target="_blank" rel="noopener" class="btn-ihb btn-ihb--primary pd-jane-btn">
             <span class="btn-ihb-blob"></span>
-            <span class="btn-ihb-default">Open Booking Portal</span>
-            <span class="btn-ihb-reveal"><i class="fa-solid fa-arrow-right"></i> Open Booking Portal</span>
+            <span class="btn-ihb-default">Open Jane App Portal</span>
+            <span class="btn-ihb-reveal"><i class="fa-solid fa-arrow-right"></i> Open Jane App Portal</span>
           </a>
-          <p class="pd-jane-note"><i class="fa-solid fa-lock"></i> Secure  ·  Powered by Jane App</p>
+          <p class="pd-jane-note"><i class="fa-solid fa-lock"></i> Secure &nbsp;&middot;&nbsp; Unit 104 &ndash; 14505 Bannister Rd SE</p>
         </div>
       </div>
     </div>
   </section>
+
 </main>
 
 <footer class="sf-footer">
@@ -383,7 +461,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="sf-top">
         <div class="sf-brand">
           <a href="/" class="sf-logo">
-            <img src="images/Logo/logo.png" alt="VeraVita" class="sf-logo-img" width="203" height="90" loading="lazy" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <img src="images/Logo/logo.webp" alt="VeraVita" class="sf-logo-img" width="203" height="90" loading="lazy" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
             <div class="sf-logo-fallback" style="display:none;"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3C9.5 3 7 5 7 7.5c0 3.5 3.5 7 5 9.5 1.5-2.5 5-6 5-9.5C17 5 14.5 3 12 3Z" fill="#728C69"/></svg><span>VeraVita</span></div>
           </a>
           <p class="sf-desc">Naturopathic Medicine in Calgary. Committed to helping you achieve lasting wellness through personalised, evidence-based care.</p>
@@ -396,20 +474,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="sf-col">
           <h3 class="sf-col-title">Pages</h3>
           <ul class="sf-links">
-            <li><a href="/">Home</a></li><li><a href="/services">Services</a></li>
-            <li><a href="/about">About</a></li><li><a href="/contact">Contact</a></li>
-            <li><a href="/practitioners">Our Practitioners</a></li><li><a href="/pricing">Pricing</a></li>
-            <li><a href="/faqs">FAQs</a></li><li><a href="/careers">Careers</a></li>
+            <li><a href="/">Home</a></li><li><a href="/services.html">Services</a></li>
+            <li><a href="/about.html">About</a></li><li><a href="/contact.html">Contact</a></li>
+            <li><a href="/practitioners.html">Our Practitioners</a></li><li><a href="/pricing.html">Pricing</a></li>
+            <li><a href="/faqs.html">FAQs</a></li><li><a href="/careers.html">Careers</a></li>
           </ul>
         </div>
         <div class="sf-col">
           <h3 class="sf-col-title">Services</h3>
           <ul class="sf-links">
-            <li><a href="/cat-naturopathic">Naturopathic Medicine</a></li>
-            <li><a href="/cat-iv-therapy">Testing & IV Therapy</a></li>
-            <li><a href="/cat-acupuncture">Acupuncture & TCM</a></li>
-            <li><a href="/cat-massage-therapy">Massage Therapy</a></li>
-            <li><a href="/cat-osteopathy">Osteopathy</a></li>
+            <li><a href="/cat-naturopathic.html">Naturopathic Medicine</a></li>
+            <li><a href="/cat-iv-therapy.html">Testing &amp; IV Therapy</a></li>
+            <li><a href="/cat-acupuncture.html">Acupuncture &amp; TCM</a></li>
+            <li><a href="/cat-massage-therapy.html">Massage Therapy</a></li>
+            <li><a href="/cat-osteopathy.html">Osteopathy</a></li>
           </ul>
         </div>
         <div class="sf-col">
@@ -417,51 +495,49 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <ul class="sf-links">
             <li><i class="fa-solid fa-phone sf-contact-icon"></i> <a href="tel:+15875852524">(587) 585-2524</a></li>
             <li><i class="fa-solid fa-envelope sf-contact-icon"></i> <a href="mailto:vnc@veravitaclinic.com">vnc@veravitaclinic.com</a></li>
-            <li><a href="https://www.google.com/maps/place/300,+14505+Bannister+Rd+SE+%23104,+Calgary,+AB+T2X+3J3/@50.9239402,-114.0734248,17z/data=!3m1!4b1!4m5!3m4!1s0x5371769bac7c5303:0xcc7e7b5f0db6e853!8m2!3d50.9239368!4d-114.0708499?entry=ttu&g_ep=EgoyMDI2MDQwNS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:none;"><i class="fa-solid fa-location-dot sf-contact-icon"></i> Unit 104 – 14505 Bannister Road SE<br />    Calgary, AB T2X 3J3</a></li>
+            <li><a href="https://www.google.com/maps/place/300,+14505+Bannister+Rd+SE+%23104,+Calgary,+AB+T2X+3J3/@50.9239402,-114.0734248,17z/" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:none;"><i class="fa-solid fa-location-dot sf-contact-icon"></i> Unit 104 &ndash; 14505 Bannister Road SE<br />    Calgary, AB T2X 3J3</a></li>
           </ul>
           <h3 class="sf-col-title" style="margin-top:1.5rem">Legal</h3>
           <ul class="sf-links">
-            <li><a href="/privacy-policy">Privacy Policy</a></li>
-            <li><a href="/terms-of-service">Terms of Service</a></li>
-            <li><a href="/cookie-policy">Cookie Policy</a></li>
+            <li><a href="/privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="/terms-of-service.html">Terms of Service</a></li>
+            <li><a href="/cookie-policy.html">Cookie Policy</a></li>
           </ul>
         </div>
       </div>
       <div class="sf-bottom">
-        <p>© 2026 VeraVita Naturopathic Clinic. All rights reserved.</p>
-        <p>Calgary, AB · Naturopathic Medicine</p>
+        <p>&copy; 2026 VeraVita Naturopathic Clinic. All rights reserved.</p>
+        <p>Calgary, AB &middot; Naturopathic Medicine</p>
         <p class="sf-powered">Powered by <a href="https://innovaition.ca/" target="_blank" rel="noopener noreferrer">Innovaition</a></p>
       </div>
     </div>
   </div>
 </footer>
 
-<!-- PERFORMANCE UPGRADE 3: DEFERRED SCRIPTS -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
 <script src="js/main.js" defer></script>
 
-<!-- PERFORMANCE UPGRADE 4: MOBILE GSAP OPTIMIZATION -->
 <script>
 document.addEventListener('DOMContentLoaded', function () {
   if (typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined') return;
   gsap.registerPlugin(ScrollTrigger);
-  
-  let mm = gsap.matchMedia();
-  mm.add("(min-width: 861px)", () => {
+
+  var mm = gsap.matchMedia();
+  mm.add('(min-width: 861px)', function () {
     document.querySelectorAll('.pd-detail-section, .pd-booking-section').forEach(function (section) {
       var bg = section.querySelector('.section-bg-parallax');
       if (!bg) return;
       gsap.fromTo(bg,
-        { y: -60 },
+        { y: -50 },
         {
-          y: 60,
+          y: 50,
           ease: 'none',
           scrollTrigger: {
             trigger: section,
             start: 'top bottom',
             end: 'bottom top',
-            scrub: 1, // Reduced scrub weight for CPU efficiency
+            scrub: 1,
             invalidateOnRefresh: true
           }
         }

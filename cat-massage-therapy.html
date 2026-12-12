@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
 <!-- Google Tag Manager -->
@@ -21,12 +21,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <meta property="og:image" content="https://www.veravitaclinic.com/images/Service%20Hero%20secion%20images/Massage%2016-9.webp" />
   <meta property="og:type" content="website" />
 
-  <!-- FONTS & CORE STYLES -->
+  <!-- FONTS & MODULAR CORE STYLES -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css?v=2" />
+  <link rel="stylesheet" href="css/styles.css" />
 
   <!-- PERFORMANCE: NON-RENDER-BLOCKING FONT AWESOME -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" media="print" onload="this.media='all'" />
@@ -43,6 +43,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     "@type": "MedicalBusiness",
     "name": "VeraVita Naturopathic Clinic — Massage Therapy",
     "url": "https://www.veravitaclinic.com/cat-massage-therapy.html",
+    "image": "https://www.veravitaclinic.com/images/Logo/logo.webp",
     "telephone": "+1-587-585-2524",
     "address": {
       "@type": "PostalAddress",
@@ -80,551 +81,18 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     }
   }
   </script>
-
-  <style>
-    body { background-color: #fbfcfb; }
-
-    /* BELOW-THE-FOLD RENDERING PERFORMANCE */
-    .svc-section,
-    .prac-grid-section,
-    #pricing {
-      content-visibility: auto;
-      contain-intrinsic-size: auto 650px;
-    }
-
-    /* INLINE TEXT LINKS */
-    .text-link {
-      color: #2b5c43;
-      text-decoration: none;
-      font-weight: 600;
-      transition: color 0.3s ease;
-    }
-    .text-link:hover {
-      color: #1e3528;
-      text-decoration: underline;
-      text-decoration-thickness: 1.5px;
-      text-underline-offset: 3px;
-    }
-
-    /* SHARED BOTANICAL DIVIDER */
-    .botanical-divider {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.85rem;
-      margin-bottom: 0.9rem;
-    }
-    .botanical-divider::before,
-    .botanical-divider::after {
-      content: '';
-      width: 56px;
-      height: 1px;
-      background: linear-gradient(90deg, transparent, rgba(201, 169, 98, 0.78), transparent);
-    }
-
-    /* ====================================================
-       ARTWORK-FRAMED CATEGORY HERO
-       ==================================================== */
-    .cat-hero {
-      position: relative;
-      min-height: 64vh;
-      display: flex;
-      align-items: center;
-      padding: 4.5rem 0 5.5rem;
-      overflow: hidden;
-      background:
-        linear-gradient(to right, rgba(255, 255, 255, 0.96) 0%, rgba(247, 250, 248, 0.88) 54%, rgba(247, 250, 248, 0.45) 100%),
-        url('images/Service%20Hero%20secion%20images/Massage%2016-9.webp') center / cover no-repeat;
-    }
-    @media (max-width: 768px) {
-      .cat-hero {
-        min-height: auto;
-        padding: 3.5rem 0 4.5rem !important;
-        background:
-          linear-gradient(to bottom, rgba(255, 255, 255, 0.92) 0%, rgba(247, 250, 248, 0.85) 100%),
-          url('images/Service%20Hero%20secion%20images/Massage%209-16.webp') center / cover no-repeat;
-      }
-    }
-
-    .cat-hero-botanical {
-      position: absolute;
-      bottom: -20px;
-      right: -20px;
-      width: clamp(180px, 22vw, 310px);
-      opacity: 0.22;
-      pointer-events: none;
-      z-index: 1;
-      transform: rotate(180deg);
-    }
-    .cat-hero-content {
-      position: relative;
-      z-index: 2;
-      max-width: 760px;
-    }
-    .cat-eyebrow-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      padding: 0.4rem 1.1rem;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.9);
-      border: 1px solid rgba(201, 169, 98, 0.48);
-      color: #2b4c39;
-      font-size: 0.76rem;
-      font-weight: 600;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      margin-bottom: 1.15rem;
-      box-shadow: 0 4px 14px rgba(30, 53, 40, 0.05);
-    }
-    .cat-eyebrow-pill i { color: #c9a962; }
-
-    .cat-hero-title {
-      color: #1e3528;
-      font-family: 'Libre Caslon Text', serif;
-      font-size: clamp(2.5rem, 5vw, 4.1rem);
-      line-height: 1.08;
-      margin-bottom: 1.15rem;
-    }
-    .cat-hero-title em { color: #5b785f; font-style: italic; }
-    .cat-hero-desc {
-      color: #3f4d43;
-      font-size: 1.06rem;
-      line-height: 1.72;
-      margin-bottom: 1.35rem;
-    }
-    .cat-hero-lead {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      padding: 0.42rem 0.95rem;
-      border-radius: 999px;
-      background: #eef4ee;
-      border: 1px solid rgba(114, 140, 105, 0.28);
-      color: #1e3528;
-      font-weight: 600;
-      font-size: 0.88rem;
-      margin-bottom: 1.6rem;
-    }
-    .cat-hero-lead i { color: #728C69; }
-
-    .cat-hero-actions {
-      display: flex;
-      align-items: center;
-      gap: 0.9rem;
-      flex-wrap: wrap;
-    }
-    .pricing-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      padding: 0.82rem 1.5rem;
-      border: 1.5px solid #4a6b53;
-      border-radius: 999px;
-      color: #1e3528;
-      font-size: 0.9rem;
-      font-weight: 600;
-      text-decoration: none;
-      background: rgba(255, 255, 255, 0.85);
-      transition: all 0.25s ease;
-    }
-    .pricing-link:hover {
-      background: #1e3528;
-      border-color: #1e3528;
-      color: #ffffff;
-    }
-
-    /* FLOATING TRUST RIBBON */
-    .cat-trust-wrap {
-      position: relative;
-      z-index: 4;
-      margin-top: -2.25rem;
-      padding: 0 1.25rem;
-    }
-    .cat-trust-bar {
-      max-width: 1120px;
-      margin: 0 auto;
-      background: #ffffff;
-      border: 1px solid rgba(114, 140, 105, 0.24);
-      border-radius: 1.25rem;
-      padding: 1.1rem 1.75rem;
-      box-shadow: 0 14px 36px rgba(30, 53, 40, 0.08);
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1rem;
-    }
-    .cat-trust-item {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.7rem;
-      font-size: 0.87rem;
-      font-weight: 500;
-      color: #1e3528;
-    }
-    .cat-trust-item:not(:last-child) {
-      border-right: 1px solid rgba(114, 140, 105, 0.18);
-      padding-right: 0.85rem;
-    }
-    .cat-trust-icon {
-      width: 34px;
-      height: 34px;
-      border-radius: 50%;
-      background: #eef4ee;
-      color: #2b5c43;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-      font-size: 0.84rem;
-    }
-    @media (max-width: 860px) {
-      .cat-trust-bar { grid-template-columns: 1fr; padding: 1.15rem; }
-      .cat-trust-item { justify-content: flex-start; border-right: none !important; padding-right: 0 !important; }
-    }
-
-    /* ====================================================
-       STRUCTURED INTRO SECTION WITH BOTANICAL WATERMARKS
-       ==================================================== */
-    .intro-section {
-      padding: 5.5rem 0;
-      background-color: #ffffff;
-    }
-    .intro-top {
-      max-width: 840px;
-      margin: 0 auto 3.5rem;
-      text-align: center;
-    }
-    .intro-top h2 {
-      font-family: 'Libre Caslon Text', serif;
-      font-size: clamp(2rem, 3.8vw, 2.85rem);
-      color: #1e3528;
-      margin-bottom: 1.25rem;
-      line-height: 1.18;
-    }
-    .intro-top h2 em { color: #5b785f; }
-    .intro-top p {
-      font-size: 1.05rem;
-      color: #425046;
-      line-height: 1.72;
-      margin-bottom: 1.1rem;
-    }
-
-    .intro-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 1.75rem;
-    }
-    @media (min-width: 768px) {
-      .intro-grid { grid-template-columns: 1fr 1fr; }
-    }
-    .intro-card {
-      position: relative;
-      overflow: hidden;
-      background: linear-gradient(155deg, #f7faf8 0%, #eff5f0 100%);
-      border-radius: 1.4rem;
-      padding: 3rem 2.5rem;
-      border: 1px solid rgba(114, 140, 105, 0.22);
-      box-shadow: 0 10px 28px rgba(30, 53, 40, 0.04);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-      transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
-    }
-    .intro-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 16px 36px rgba(30, 53, 40, 0.08);
-      border-color: rgba(201, 169, 98, 0.55);
-    }
-    .card-leaf-watermark {
-      position: absolute;
-      bottom: -14px;
-      right: -14px;
-      width: 115px;
-      height: 115px;
-      opacity: 0.065;
-      pointer-events: none;
-    }
-    .intro-card-icon {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      width: 60px;
-      height: 60px;
-      background-color: #1e3528;
-      color: #e9dfc4;
-      border-radius: 50%;
-      font-size: 1.5rem;
-      margin-bottom: 1.35rem;
-    }
-    .intro-card h3 {
-      font-family: 'Libre Caslon Text', serif;
-      font-size: 1.6rem;
-      color: #1e3528;
-      margin-bottom: 1rem;
-      line-height: 1.28;
-    }
-    .intro-card h3 em { color: #5b785f; }
-    .intro-card p {
-      font-size: 1rem;
-      color: #425046;
-      line-height: 1.7;
-      margin-bottom: 0;
-      position: relative;
-      z-index: 1;
-    }
-
-    /* ====================================================
-       SERVICES WE OFFER — BOTANICAL CARDS
-       ==================================================== */
-    .svc-section {
-      background: linear-gradient(180deg, #f4f8f4 0%, #edf4ed 100%);
-      padding: 5.5rem 0 6rem !important;
-    }
-    .svc-cards-3 {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1.75rem;
-    }
-    @media (max-width: 900px) {
-      .svc-cards-3 { grid-template-columns: 1fr; }
-    }
-    .svc-boutique-card {
-      position: relative;
-      overflow: hidden;
-      background: #ffffff;
-      border: 1px solid rgba(114, 140, 105, 0.24);
-      border-radius: 1.35rem;
-      padding: 2.35rem 2rem;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-      text-decoration: none;
-      color: inherit;
-      box-shadow: 0 10px 26px rgba(30, 53, 40, 0.04);
-      transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
-    }
-    .svc-boutique-card:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 18px 40px rgba(30, 53, 40, 0.1);
-      border-color: rgba(201, 169, 98, 0.6);
-    }
-    .svc-boutique-icon {
-      width: 56px;
-      height: 56px;
-      border-radius: 14px;
-      background: #eef4ee;
-      border: 1px solid rgba(114, 140, 105, 0.2);
-      color: #2b5c43;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.35rem;
-      margin-bottom: 1.25rem;
-      transition: background 0.25s ease, color 0.25s ease;
-    }
-    .svc-boutique-card:hover .svc-boutique-icon {
-      background: #1e3528;
-      color: #e9dfc4;
-    }
-    .svc-boutique-card h3 {
-      font-family: 'Libre Caslon Text', serif;
-      font-size: 1.38rem;
-      color: #1e3528;
-      margin-bottom: 0.75rem;
-    }
-    .svc-boutique-card p {
-      font-size: 0.95rem;
-      color: #46544a;
-      line-height: 1.65;
-      margin-bottom: 1.5rem;
-      flex: 1;
-    }
-    .svc-boutique-cta {
-      font-size: 0.88rem;
-      font-weight: 600;
-      color: #2b5c43;
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-    }
-
-    /* ====================================================
-       MEET OUR REGISTERED MASSAGE THERAPISTS (2-COLUMN)
-       ==================================================== */
-    .prac-grid-section {
-      background-color: #ffffff;
-      padding: 5.5rem 0;
-    }
-    .rmt-team-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 2.25rem;
-      max-width: 960px;
-      margin: 0 auto;
-    }
-    @media (max-width: 780px) {
-      .rmt-team-grid { grid-template-columns: 1fr; max-width: 480px; }
-    }
-    .rmt-card {
-      position: relative;
-      overflow: hidden;
-      background: #f8fbf8;
-      border: 1px solid rgba(114, 140, 105, 0.24);
-      border-radius: 1.5rem;
-      padding: 2.5rem 2rem 2.25rem;
-      text-align: center;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      box-shadow: 0 12px 30px rgba(30, 53, 40, 0.05);
-      transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
-    }
-    .rmt-card:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 20px 44px rgba(30, 53, 40, 0.1);
-      border-color: rgba(201, 169, 98, 0.6);
-    }
-    .rmt-photo-ring {
-      width: 210px;
-      height: 210px;
-      border-radius: 50%;
-      padding: 5px;
-      background: linear-gradient(135deg, #c9a962 0%, #728C69 100%);
-      margin-bottom: 1.5rem;
-      flex-shrink: 0;
-    }
-    .rmt-photo-ring img {
-      width: 100%;
-      height: 100%;
-      border-radius: 50%;
-      object-fit: cover;
-      object-position: top center;
-      background: #eaf2ea;
-    }
-    .rmt-name {
-      font-family: 'Libre Caslon Text', serif;
-      font-size: 1.45rem;
-      font-weight: 700;
-      color: #1e3528;
-      margin: 0 0 0.3rem;
-    }
-    .rmt-role {
-      font-size: 0.8rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.07em;
-      color: #5b785f;
-      margin-bottom: 1rem;
-    }
-    .rmt-tags {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 0.4rem;
-      margin-bottom: 1.15rem;
-    }
-    .rmt-tag {
-      font-size: 0.74rem;
-      font-weight: 500;
-      color: #264433;
-      background: #ffffff;
-      border: 1px solid rgba(114, 140, 105, 0.25);
-      padding: 0.24rem 0.68rem;
-      border-radius: 999px;
-    }
-    .rmt-bio {
-      font-size: 0.95rem;
-      color: #46544a;
-      line-height: 1.68;
-      margin: 0 0 1.65rem;
-      flex: 1;
-    }
-    .rmt-actions {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.85rem;
-      flex-wrap: wrap;
-      width: 100%;
-      padding-top: 1.25rem;
-      border-top: 1px solid rgba(114, 140, 105, 0.16);
-    }
-    .rmt-btn-profile {
-      font-size: 0.88rem;
-      font-weight: 600;
-      color: #1e3528;
-      display: inline-flex;
-      align-items: center;
-      gap: 0.4rem;
-    }
-    .rmt-btn-profile:hover { color: #728C69; }
-    .rmt-btn-book {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-      padding: 0.58rem 1.25rem;
-      border-radius: 999px;
-      background: #728C69;
-      color: #ffffff;
-      font-size: 0.86rem;
-      font-weight: 600;
-      transition: background 0.25s ease;
-    }
-    .rmt-btn-book:hover { background: #1e3528; }
-
-    /* ====================================================
-       PRICING SECTION
-       ==================================================== */
-    #pricing {
-      background: linear-gradient(180deg, #f4f8f4 0%, #eaf2ea 100%);
-      padding: 5.5rem 0 6.5rem;
-    }
-    .pricing-cta-row {
-      margin-top: 2.5rem;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 1rem;
-      flex-wrap: wrap;
-    }
-  </style>
 </head>
-<body>
+<body class="cat-massage-therapy">
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WLXFFNWL"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 
-<!-- SHARED SVG BOTANICAL ARTWORK DEFS -->
-<svg width="0" height="0" style="position:absolute;visibility:hidden;" aria-hidden="true">
-  <defs>
-    <g id="art-botanical-branch" fill="none" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M12 290 C 65 220, 130 140, 235 30" stroke="#C9A962" stroke-width="1.6"/>
-      <path d="M55 242 C 30 212, 32 175, 66 162 C 84 192, 78 225, 55 242 Z" stroke="#C9A962" stroke-width="1.3" fill="rgba(201,169,98,0.09)"/>
-      <path d="M98 196 C 132 204, 164 188, 174 156 C 142 146, 110 164, 98 196 Z" stroke="#728C69" stroke-width="1.3" fill="rgba(114,140,105,0.09)"/>
-      <path d="M128 158 C 98 128, 102 92, 134 78 C 152 108, 148 140, 128 158 Z" stroke="#C9A962" stroke-width="1.3" fill="rgba(201,169,98,0.09)"/>
-      <path d="M172 112 C 204 120, 236 104, 246 74 C 214 66, 184 82, 172 112 Z" stroke="#728C69" stroke-width="1.3"/>
-      <path d="M202 72 C 184 48, 190 22, 216 14 C 228 36, 222 58, 202 72 Z" stroke="#C9A962" stroke-width="1.3"/>
-      <circle cx="88" cy="142" r="3" fill="#C9A962"/>
-      <circle cx="168" cy="142" r="2.5" fill="#728C69"/>
-      <circle cx="244" cy="48" r="3" fill="#C9A962"/>
-    </g>
-    <g id="art-veravita-leaf" fill="none" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M34 92 C 36 58, 56 26, 88 10 C 84 46, 66 74, 34 92 Z" stroke="#728C69" stroke-width="2.2" fill="rgba(114,140,105,0.13)"/>
-      <path d="M34 92 C 52 64, 68 38, 84 14" stroke="#C9A962" stroke-width="1.6"/>
-      <path d="M28 92 C 14 72, 14 48, 26 32 C 36 50, 36 72, 28 92 Z" stroke="#C9A962" stroke-width="2" fill="rgba(201,169,98,0.13)"/>
-    </g>
-  </defs>
-</svg>
-
 <nav class="navbar">
   <div class="container">
     <div class="navbar-inner">
       <a href="/" class="navbar-logo">
-        <img src="images/Logo/logo.png" alt="VeraVita" class="logo-img" width="203" height="90" onerror="this.style.display='none'; var nx=this.nextElementSibling; nx.style.display='flex'; nx.nextElementSibling.style.display='inline';" />
+        <img src="images/Logo/logo.webp" alt="VeraVita" class="logo-img" width="203" height="90" onerror="this.style.display='none'; var nx=this.nextElementSibling; nx.style.display='flex'; nx.nextElementSibling.style.display='inline';" />
         <div class="logo-icon" style="display:none;"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3C9.5 3 7 5 7 7.5c0 3.5 3.5 7 5 9.5 1.5-2.5 5-6 5-9.5C17 5 14.5 3 12 3Z" fill="#728C69"/></svg></div>
         <span class="logo-text" style="display:none;">VeraVita</span>
       </a>
@@ -633,26 +101,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <li class="nav-dropdown">
           <a href="#" class="nav-link active">Services <i class="fa-solid fa-chevron-down" style="font-size:0.6rem;opacity:0.7;margin-left:0.1rem"></i></a>
           <div class="nav-dropdown-menu">
-            <a href="/cat-naturopathic.html" class="nav-dd-item">
-              <div class="nav-dd-icon"><i class="fa-solid fa-leaf"></i></div>
-              <div class="nav-dd-text"><strong>Naturopathic Medicine</strong><span>Lead: Dr. Jill Nazar, ND</span></div>
-            </a>
-            <a href="/cat-iv-therapy.html" class="nav-dd-item">
-              <div class="nav-dd-icon"><i class="fa-solid fa-droplet"></i></div>
-              <div class="nav-dd-text"><strong>Testing &amp; IV Therapy</strong><span>Lead: Dr. Jill Nazar, ND</span></div>
-            </a>
-            <a href="/cat-acupuncture.html" class="nav-dd-item">
-              <div class="nav-dd-icon"><i class="fa-solid fa-hand-sparkles"></i></div>
-              <div class="nav-dd-text"><strong>Acupuncture &amp; TCM</strong><span>Leads: Dr. Taylor, Dr. Wei &amp; J. Chen</span></div>
-            </a>
-            <a href="/cat-massage-therapy.html" class="nav-dd-item">
-              <div class="nav-dd-icon"><i class="fa-solid fa-hand-holding-heart"></i></div>
-              <div class="nav-dd-text"><strong>Massage Therapy (RMT)</strong><span>Leads: Jianing Chen &amp; Miranda Wolfe</span></div>
-            </a>
-            <a href="/cat-osteopathy.html" class="nav-dd-item">
-              <div class="nav-dd-icon"><i class="fa-solid fa-person-rays"></i></div>
-              <div class="nav-dd-text"><strong>Osteopathy</strong><span>Leads: Amy Lutz &amp; Larissa Harper</span></div>
-            </a>
+            <a href="/cat-naturopathic.html" class="nav-dd-item"><div class="nav-dd-icon"><i class="fa-solid fa-leaf"></i></div><div class="nav-dd-text"><strong>Naturopathic Medicine</strong><span>Lead: Dr. Jill Nazar, ND</span></div></a>
+            <a href="/cat-iv-therapy.html" class="nav-dd-item"><div class="nav-dd-icon"><i class="fa-solid fa-droplet"></i></div><div class="nav-dd-text"><strong>Testing &amp; IV Therapy</strong><span>Lead: Dr. Jill Nazar, ND</span></div></a>
+            <a href="/cat-acupuncture.html" class="nav-dd-item"><div class="nav-dd-icon"><i class="fa-solid fa-hand-sparkles"></i></div><div class="nav-dd-text"><strong>Acupuncture &amp; TCM</strong><span>Leads: Dr. Taylor, Dr. Wei &amp; J. Chen</span></div></a>
+            <a href="/cat-massage-therapy.html" class="nav-dd-item"><div class="nav-dd-icon"><i class="fa-solid fa-hand-holding-heart"></i></div><div class="nav-dd-text"><strong>Massage Therapy (RMT)</strong><span>Leads: Jianing Chen &amp; Miranda Wolfe</span></div></a>
+            <a href="/cat-osteopathy.html" class="nav-dd-item"><div class="nav-dd-icon"><i class="fa-solid fa-person-rays"></i></div><div class="nav-dd-text"><strong>Osteopathy</strong><span>Leads: Amy Lutz &amp; Larissa Harper</span></div></a>
           </div>
         </li>
         <li><a href="/about.html" class="nav-link">About</a></li>
@@ -674,14 +127,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <!-- ARTWORK-FRAMED CATEGORY HERO -->
   <section class="cat-hero">
-    <svg class="cat-hero-botanical" viewBox="0 0 280 300" aria-hidden="true"><use href="#art-botanical-branch"/></svg>
+    <svg class="cat-hero-botanical" viewBox="0 0 240 360" aria-hidden="true"><use href="#art-eucalyptus-sprig"/></svg>
 
     <div class="container">
       <div class="cat-hero-content">
         <span class="cat-eyebrow-pill"><i class="fa-solid fa-hand-holding-heart"></i> Registered Massage Therapy</span>
         <h1 class="cat-hero-title">Massage Therapy<br /><em>in Calgary, AB</em></h1>
         <p class="cat-hero-desc">
-          VeraVita's Massage Therapy in South Calgary is delivered by Registered Massage Therapists <a href="/miranda-wolfe.html" class="text-link">Miranda Wolfe, RMT</a> (2,200-hour trained) and <a href="/jianing-chen.html" class="text-link">Jianing Chen, R.Ac, TCMP, RMT</a>. From deep tissue, myofascial release, TMJ massage, and manual lymphatic drainage to facial, prenatal, and postnatal massage, every session is tailored to your body. Pair massage with <a href="/cat-osteopathy.html" class="text-link">Osteopathy</a> or <a href="/cat-acupuncture.html" class="text-link">Acupuncture</a> for complete recovery.
+          VeraVita&rsquo;s Massage Therapy in South Calgary is delivered by Registered Massage Therapists <a href="/miranda-wolfe.html" class="text-link">Miranda Wolfe, RMT</a> (2,200-hour trained) and <a href="/jianing-chen.html" class="text-link">Jianing Chen, R.Ac, TCMP, RMT</a>. From deep tissue, myofascial release, TMJ massage, and manual lymphatic drainage to facial, prenatal, and postnatal massage, every session is tailored to your body. Pair massage with <a href="/cat-osteopathy.html" class="text-link">Osteopathy</a> or <a href="/cat-acupuncture.html" class="text-link">Acupuncture</a> for complete recovery.
         </p>
         <div class="cat-hero-lead">
           <i class="fa-solid fa-user-doctor"></i> Leads: Miranda Wolfe, RMT &amp; Jianing Chen, RMT
@@ -727,7 +180,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
         <h2>What Is <em>Massage Therapy?</em></h2>
         <p>Massage therapy is the clinical, hands-on manipulation of muscles, fascia, tendons, and ligaments to relieve tension, improve circulation, reduce pain, and restore ease of movement.</p>
-        <p>Registered Massage Therapists (RMTs) complete standardized clinical training and are regulated healthcare professionals, meaning treatment such as <a href="/service-massage-therapeutic.html" class="text-link">Therapeutic Massage</a> is assessment-driven and tailored to your functional goals — not just surface relaxation.</p>
+        <p>Registered Massage Therapists (RMTs) complete standardized clinical training and are regulated healthcare professionals, meaning treatment such as <a href="/service-massage-therapeutic.html" class="text-link">Therapeutic Massage</a> is assessment-driven and tailored to your functional goals &mdash; not just surface relaxation.</p>
       </div>
 
       <div class="intro-grid">
@@ -735,7 +188,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <svg class="card-leaf-watermark" viewBox="0 0 100 100" aria-hidden="true"><use href="#art-veravita-leaf"/></svg>
           <div class="intro-card-icon"><i class="fa-solid fa-hand-holding-heart"></i></div>
           <h3>Massage Therapy in Calgary:<br /><em>Our Approach</em></h3>
-          <p>At VeraVita, every massage session begins with a focused clinical assessment of your pain points, movement patterns, and recovery goals — whether you need myofascial release, TMJ relief, manual lymphatic drainage, sports recovery, or <a href="/service-prenatal-massage.html" class="text-link">prenatal and postnatal comfort</a>. Your RMT pairs hands-on care with practical self-care strategies for lasting results.</p>
+          <p>At VeraVita, every massage session begins with a focused clinical assessment of your pain points, movement patterns, and recovery goals &mdash; whether you need myofascial release, TMJ relief, manual lymphatic drainage, sports recovery, or <a href="/service-prenatal-massage.html" class="text-link">prenatal and postnatal comfort</a>. Your RMT pairs hands-on care with practical self-care strategies for lasting results.</p>
         </div>
 
         <div class="intro-card">
@@ -748,10 +201,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </section>
 
-  <!-- SERVICES WE OFFER -->
+  <!-- SERVICES WE OFFER (3 CARDS) -->
   <section class="svc-section">
     <div class="container">
-      <div class="svc-section-header" style="margin: 0 auto 3rem; text-align: center; max-width: 780px; border: none; padding-bottom: 0; display: flex; flex-direction: column; align-items: center;">
+      <div class="cat-section-head">
         <div class="botanical-divider" aria-hidden="true">
           <svg width="24" height="24" viewBox="0 0 100 100"><use href="#art-veravita-leaf"/></svg>
         </div>
@@ -759,12 +212,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <p>Choose a focus area below to explore techniques, conditions treated, and what to expect during your visit.</p>
       </div>
 
-      <div class="svc-cards-3">
+      <div class="svc-cards-grid">
         <a href="/service-massage-therapeutic.html" class="svc-boutique-card">
           <svg class="card-leaf-watermark" viewBox="0 0 100 100" aria-hidden="true"><use href="#art-veravita-leaf"/></svg>
           <div class="svc-boutique-icon"><i class="fa-solid fa-hands"></i></div>
           <h3>Therapeutic &amp; Myofascial Massage</h3>
-          <p>Deep tissue, myofascial release, cupping, hot stone therapy, sports massage, Tuina, and assisted stretching for lasting pain relief and mobility.</p>
+          <p>Deep tissue, myofascial release, cupping, hot stone therapy, sports massage, Tui Na, and assisted stretching for lasting pain relief and mobility.</p>
           <span class="svc-boutique-cta">Learn More <i class="fa-solid fa-arrow-right" style="font-size:0.8em"></i></span>
         </a>
 
@@ -790,59 +243,59 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- MEET OUR REGISTERED MASSAGE THERAPISTS -->
   <section class="prac-grid-section" id="therapists">
     <div class="container-medium">
-      <div class="svc-section-header" style="margin: 0 auto 3rem; text-align: center; max-width: 780px; padding-bottom: 0; border: none; display: flex; flex-direction: column; align-items: center;">
+      <div class="cat-section-head">
         <div class="botanical-divider" aria-hidden="true">
           <svg width="24" height="24" viewBox="0 0 100 100"><use href="#art-veravita-leaf"/></svg>
         </div>
-        <p class="section-tag" style="margin: 0 0 0.5rem;"><i class="fa-solid fa-user-doctor" style="font-size:0.7rem"></i> Meet Your Therapists</p>
+        <span class="section-label"><i class="fa-solid fa-user-doctor" style="font-size:0.75rem"></i> Meet Your Therapists</span>
         <h2>Meet Our Registered<br /><em>Massage Therapists</em></h2>
       </div>
 
-      <div class="rmt-team-grid">
+      <div class="lead-prac-grid">
 
         <!-- Miranda Wolfe, RMT Card -->
-        <article class="rmt-card">
+        <article class="lead-prac-card">
           <svg class="card-leaf-watermark" viewBox="0 0 100 100" aria-hidden="true"><use href="#art-veravita-leaf"/></svg>
-          <div class="rmt-photo-ring">
-            <img src="images/Practitioner%20Main%20page/MIRANDA%20WOLFE.webp" alt="Miranda Wolfe, RMT" width="210" height="210" loading="lazy" decoding="async" onerror="this.src='images/placeholder-practitioner.webp'" />
+          <div class="lead-photo-ring">
+            <img src="images/Practitioner%20Main%20page/MIRANDA%20WOLFE.webp" alt="Miranda Wolfe, RMT" width="196" height="196" loading="lazy" decoding="async" onerror="this.src='images/placeholder-practitioner.webp'" />
           </div>
-          <h3 class="rmt-name">Miranda Wolfe, RMT</h3>
-          <span class="rmt-role">Registered Massage Therapist &middot; 2,200 Hours</span>
-          <div class="rmt-tags">
-            <span class="rmt-tag">Myofascial Release</span>
-            <span class="rmt-tag">TMJ Massage</span>
-            <span class="rmt-tag">Lymphatic Drainage</span>
-            <span class="rmt-tag">Postnatal &amp; Sports</span>
+          <h3 class="lead-name">Miranda Wolfe, RMT</h3>
+          <span class="lead-role">Registered Massage Therapist &middot; 2,200 Hours</span>
+          <div class="lead-tags">
+            <span class="lead-tag">Myofascial Release</span>
+            <span class="lead-tag">TMJ Massage</span>
+            <span class="lead-tag">Lymphatic Drainage</span>
+            <span class="lead-tag">Postnatal &amp; Sports</span>
           </div>
-          <p class="rmt-bio">
+          <p class="lead-bio">
             A 2,200-hour Vicars School graduate, former competitive athlete, and educator. <a href="/miranda-wolfe.html" class="text-link">Miranda Wolfe</a> combines myofascial release, TMJ work, manual lymphatic drainage, cupping, hot stone, and assisted stretching with tailored self-care plans.
           </p>
-          <div class="rmt-actions">
-            <a href="/miranda-wolfe.html" class="rmt-btn-profile">View Profile <i class="fa-solid fa-arrow-right"></i></a>
-            <a href="https://veravitanaturopathicclinic.janeapp.com/#/staff_member/37" target="_blank" rel="noopener" class="rmt-btn-book"><i class="fa-solid fa-calendar-check"></i> Book with Miranda</a>
+          <div class="lead-actions">
+            <a href="/miranda-wolfe.html" class="lead-btn-profile">View Profile <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="https://veravitanaturopathicclinic.janeapp.com/#/staff_member/37" target="_blank" rel="noopener" class="lead-btn-book"><i class="fa-regular fa-calendar-check"></i> Book with Miranda</a>
           </div>
         </article>
 
         <!-- Jianing Chen Card -->
-        <article class="rmt-card">
+        <article class="lead-prac-card">
           <svg class="card-leaf-watermark" viewBox="0 0 100 100" aria-hidden="true"><use href="#art-veravita-leaf"/></svg>
-          <div class="rmt-photo-ring">
-            <img src="images/Practitioner%20Main%20page/Jianing%20Chen.webp" alt="Jianing Chen, R.Ac, TCMP, RMT" width="210" height="210" loading="lazy" decoding="async" onerror="this.src='images/placeholder-practitioner.webp'" />
+          <div class="lead-photo-ring">
+            <img src="images/Practitioner%20Main%20page/Jianing%20Chen.webp" alt="Jianing Chen, R.Ac, TCMP, RMT" width="196" height="196" loading="lazy" decoding="async" onerror="this.src='images/placeholder-practitioner.webp'" />
           </div>
-          <h3 class="rmt-name">Jianing Chen</h3>
-          <span class="rmt-role">R.Ac, TCMP, Registered Massage Therapist</span>
-          <div class="rmt-tags">
-            <span class="rmt-tag">Facial Massage</span>
-            <span class="rmt-tag">Women's Health</span>
-            <span class="rmt-tag">Tui Na &amp; Deep Tissue</span>
-            <span class="rmt-tag">Prenatal Care</span>
+          <h3 class="lead-name">Jianing Chen</h3>
+          <span class="lead-role">R.Ac, TCMP, Registered Massage Therapist</span>
+          <div class="lead-tags">
+            <span class="lead-tag">Facial Massage</span>
+            <span class="lead-tag">Women&rsquo;s Health</span>
+            <span class="lead-tag">Tui Na &amp; Deep Tissue</span>
+            <span class="lead-tag">Prenatal Care</span>
           </div>
-          <p class="rmt-bio">
-            With nearly 20 years of holistic healing experience, <a href="/jianing-chen.html" class="text-link">Jianing Chen</a> seamlessly integrates therapeutic massage with TCM manual therapy — specializing in <a href="/service-facial-massage.html" class="text-link">Facial Massage</a>, breast lymphatic drainage, women's health, and <a href="/service-prenatal-massage.html" class="text-link">prenatal care</a>.
+          <p class="lead-bio">
+            With nearly 20 years of holistic healing experience, <a href="/jianing-chen.html" class="text-link">Jianing Chen</a> seamlessly integrates therapeutic massage with TCM manual therapy &mdash; specializing in <a href="/service-facial-massage.html" class="text-link">Facial Massage</a>, breast lymphatic drainage, women&rsquo;s health, and <a href="/service-prenatal-massage.html" class="text-link">prenatal care</a>.
           </p>
-          <div class="rmt-actions">
-            <a href="/jianing-chen.html" class="rmt-btn-profile">View Profile <i class="fa-solid fa-arrow-right"></i></a>
-            <a href="https://veravitanaturopathicclinic.janeapp.com/#/staff_member/29" target="_blank" rel="noopener" class="rmt-btn-book"><i class="fa-solid fa-calendar-check"></i> Book with Jianing</a>
+          <div class="lead-actions">
+            <a href="/jianing-chen.html" class="lead-btn-profile">View Profile <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="https://veravitanaturopathicclinic.janeapp.com/#/staff_member/29" target="_blank" rel="noopener" class="lead-btn-book"><i class="fa-regular fa-calendar-check"></i> Book with Jianing</a>
           </div>
         </article>
 
@@ -850,16 +303,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </section>
 
-  <!-- UPDATED PRICING SECTION -->
+  <!-- PRICING SECTION -->
   <section id="pricing">
     <div class="container">
-      <div class="svc-section-header" style="margin: 0 auto 3rem; text-align: center; max-width: 780px; border: none; padding-bottom: 0; display: flex; flex-direction: column; align-items: center;">
+      <div class="cat-section-head">
         <div class="botanical-divider" aria-hidden="true">
           <svg width="24" height="24" viewBox="0 0 100 100"><use href="#art-veravita-leaf"/></svg>
         </div>
-        <p class="section-tag" style="margin-bottom:0.5rem;"><i class="fa-solid fa-tag" style="font-size:0.7rem"></i> Transparent CAD Rates</p>
+        <span class="section-label"><i class="fa-solid fa-tag" style="font-size:0.75rem"></i> Transparent CAD Rates</span>
         <h2>Massage Therapy<br /><em>Pricing in Calgary</em></h2>
-        <p style="font-size: 1.03rem;">All prices are in CAD and eligible for reimbursement under most Alberta extended health benefit plans. Check our <a href="https://veravitanaturopathicclinic.janeapp.com/" target="_blank" rel="noopener" class="text-link">Jane App portal</a> for live availability.</p>
+        <p>All prices are in CAD and eligible for reimbursement under most Alberta extended health benefit plans. Check our <a href="https://veravitanaturopathicclinic.janeapp.com/" target="_blank" rel="noopener" class="text-link">Jane App portal</a> for live availability.</p>
       </div>
 
       <div class="price-table-wrap">
@@ -873,37 +326,37 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </thead>
           <tbody>
             <tr>
-              <td>Massage — 30 Minutes <span style="display:block;font-size:0.82rem;font-weight:400;color:#5a6b5f;">Focused tension relief, deep tissue, stretching, or therapeutic care</span></td>
+              <td>Massage &mdash; 30 Minutes <span style="display:block;font-size:0.82rem;font-weight:400;color:var(--muted-text);">Focused tension relief, deep tissue, stretching, or therapeutic care</span></td>
               <td class="td-dur">30 min</td>
               <td class="td-price">$60.00</td>
             </tr>
             <tr>
-              <td>Massage — 45 Minutes <span style="display:block;font-size:0.82rem;font-weight:400;color:#5a6b5f;">Targeted relief for specific areas of pain, tightness, or restriction</span></td>
+              <td>Massage &mdash; 45 Minutes <span style="display:block;font-size:0.82rem;font-weight:400;color:var(--muted-text);">Targeted relief for specific areas of pain, tightness, or restriction</span></td>
               <td class="td-dur">45 min</td>
               <td class="td-price">$90.00</td>
             </tr>
             <tr>
-              <td>Massage — 60 Minutes <span style="display:block;font-size:0.82rem;font-weight:400;color:#5a6b5f;">Customized therapeutic, myofascial, TMJ, lymphatic, cupping, hot stone, or sports massage</span></td>
+              <td>Massage &mdash; 60 Minutes <span style="display:block;font-size:0.82rem;font-weight:400;color:var(--muted-text);">Customized therapeutic, myofascial, TMJ, lymphatic, cupping, hot stone, or sports massage</span></td>
               <td class="td-dur">60 min</td>
               <td class="td-price">$115.00</td>
             </tr>
             <tr>
-              <td>Massage — 90 Minutes <span style="display:block;font-size:0.82rem;font-weight:400;color:#5a6b5f;">Extended full-body therapeutic work, relaxation, and assisted stretching</span></td>
+              <td>Massage &mdash; 90 Minutes <span style="display:block;font-size:0.82rem;font-weight:400;color:var(--muted-text);">Extended full-body therapeutic work, relaxation, and assisted stretching</span></td>
               <td class="td-dur">90 min</td>
               <td class="td-price">$150.00</td>
             </tr>
             <tr>
-              <td>Facial Massage Therapy <span style="display:block;font-size:0.82rem;font-weight:400;color:#5a6b5f;">TMJ relief, lymphatic drainage, and TCM acupressure</span></td>
+              <td>Facial Massage Therapy <span style="display:block;font-size:0.82rem;font-weight:400;color:var(--muted-text);">TMJ relief, lymphatic drainage, and TCM acupressure</span></td>
               <td class="td-dur">60 min</td>
               <td class="td-price">$110.00</td>
             </tr>
             <tr>
-              <td>Prenatal Massage <span style="display:block;font-size:0.82rem;font-weight:400;color:#5a6b5f;">Gentle, supportive care tailored to every stage of pregnancy</span></td>
+              <td>Prenatal Massage <span style="display:block;font-size:0.82rem;font-weight:400;color:var(--muted-text);">Gentle, supportive care tailored to every stage of pregnancy</span></td>
               <td class="td-dur">60 / 90 min</td>
               <td class="td-price">$120.00 / $150.00</td>
             </tr>
             <tr>
-              <td>Postnatal Massage <span style="display:block;font-size:0.82rem;font-weight:400;color:#5a6b5f;">Postpartum recovery &amp; relaxation (healthcare clearance recommended after C-section or complications)</span></td>
+              <td>Postnatal Massage <span style="display:block;font-size:0.82rem;font-weight:400;color:var(--muted-text);">Postpartum recovery &amp; relaxation (healthcare clearance recommended after C-section or complications)</span></td>
               <td class="td-dur">60 / 90 min</td>
               <td class="td-price">$120.00 / $150.00</td>
             </tr>
@@ -933,7 +386,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="sf-top">
         <div class="sf-brand">
           <a href="/" class="sf-logo">
-            <img src="images/Logo/logo.png" alt="VeraVita" class="sf-logo-img" width="203" height="90" loading="lazy" decoding="async"
+            <img src="images/Logo/logo.webp" alt="VeraVita" class="sf-logo-img" width="203" height="90" loading="lazy" decoding="async"
                  onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
             <div class="sf-logo-fallback" style="display:none;">
               <svg viewBox="0 0 24 24" fill="none"><path d="M12 3C9.5 3 7 5 7 7.5c0 3.5 3.5 7 5 9.5 1.5-2.5 5-6 5-9.5C17 5 14.5 3 12 3Z" fill="#728C69"/></svg>
@@ -975,7 +428,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <ul class="sf-links">
             <li><i class="fa-solid fa-phone sf-contact-icon"></i> <a href="tel:+15875852524">(587) 585-2524</a></li>
             <li><i class="fa-solid fa-envelope sf-contact-icon"></i> <a href="mailto:vnc@veravitaclinic.com">vnc@veravitaclinic.com</a></li>
-            <li><a href="https://www.google.com/maps/place/300,+14505+Bannister+Rd+SE+%23104,+Calgary,+AB+T2X+3J3/@50.9239402,-114.0734248,17z/" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:none;"><i class="fa-solid fa-location-dot sf-contact-icon"></i> Unit 104 – 14505 Bannister Road SE<br />    Calgary, AB T2X 3J3</a></li>
+            <li><a href="https://www.google.com/maps/place/300,+14505+Bannister+Rd+SE+%23104,+Calgary,+AB+T2X+3J3/@50.9239402,-114.0734248,17z/" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:none;"><i class="fa-solid fa-location-dot sf-contact-icon"></i> Unit 104 &ndash; 14505 Bannister Road SE<br />    Calgary, AB T2X 3J3</a></li>
           </ul>
           <h3 class="sf-col-title" style="margin-top:1.5rem">Legal</h3>
           <ul class="sf-links">

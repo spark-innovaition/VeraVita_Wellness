@@ -1,25 +1,50 @@
 {
-  "cleanUrls": true,
+  "cleanUrls": false,
+  "trailingSlash": false,
   "redirects": [
+    { "source": "/service-structural-integration.html", "destination": "/cat-osteopathy.html", "permanent": true },
+    { "source": "/service-structural-integration", "destination": "/cat-osteopathy.html", "permanent": true },
+
+
+
+
+
+
+    { "source": "/service-childrens-acupuncture.html", "destination": "/service-acupuncture-childrens.html", "permanent": true },
+    { "source": "/service-childrens-acupuncture", "destination": "/service-acupuncture-childrens.html", "permanent": true },
+    { "source": "/service-tui-na.html", "destination": "/service-acupuncture-tui-na.html", "permanent": true },
+    { "source": "/service-tui-na", "destination": "/service-acupuncture-tui-na.html", "permanent": true },
+    { "source": "/service-acupuncture-korean.html", "destination": "/cat-acupuncture.html", "permanent": true },
+    { "source": "/service-acupuncture-korean", "destination": "/cat-acupuncture.html", "permanent": true },
+    { "source": "/service-acupuncture-scalp-electro.html", "destination": "/cat-acupuncture.html", "permanent": true },
+    { "source": "/service-acupuncture-scalp-electro", "destination": "/cat-acupuncture.html", "permanent": true },
+    { "source": "/service-massage-addons.html", "destination": "/cat-massage-therapy.html", "permanent": true },
+    { "source": "/service-massage-addons", "destination": "/cat-massage-therapy.html", "permanent": true },
+    { "source": "/service-massage-standard.html", "destination": "/cat-massage-therapy.html", "permanent": true },
+    { "source": "/service-massage-standard", "destination": "/cat-massage-therapy.html", "permanent": true },
+    { "source": "/service-massage-swedish.html", "destination": "/cat-massage-therapy.html", "permanent": true },
+    { "source": "/service-massage-swedish", "destination": "/cat-massage-therapy.html", "permanent": true },
+    { "source": "/service-hot-stone-massage.html", "destination": "/cat-massage-therapy.html", "permanent": true },
+    { "source": "/service-hot-stone-massage", "destination": "/cat-massage-therapy.html", "permanent": true },
+    { "source": "/service-paediatric-massage.html", "destination": "/cat-massage-therapy.html", "permanent": true },
+    { "source": "/service-paediatric-massage", "destination": "/cat-massage-therapy.html", "permanent": true },
+    { "source": "/service-alignment-mobility.html", "destination": "/cat-osteopathy.html", "permanent": true },
+    { "source": "/service-alignment-mobility", "destination": "/cat-osteopathy.html", "permanent": true },
+    { "source": "/service-osteopathic-manual.html", "destination": "/cat-osteopathy.html", "permanent": true },
+    { "source": "/service-osteopathic-manual", "destination": "/cat-osteopathy.html", "permanent": true }
+  ],
+  "headers": [
     {
-      "source": "/fatigue-treatment-calgary/",
-      "destination": "/cat-naturopathic",
-      "permanent": true
+      "source": "/images/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
     },
     {
-      "source": "/weight-loss-treatment-in-calgary/",
-      "destination": "/cat-naturopathic",
-      "permanent": true
-    },
-    {
-      "source": "/services/pediatric-naturopathic-care",
-      "destination": "/cat-naturopathic",
-      "permanent": true
-    },
-    {
-      "source": "/services/fertility-program",
-      "destination": "/cat-naturopathic",
-      "permanent": true
+      "source": "/(css|js)/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=2592000, stale-while-revalidate=86400" }
+      ]
     }
   ]
 }

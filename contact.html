@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
 <!-- Google Tag Manager -->
@@ -11,126 +11,66 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" type="image/png" href="images/Logo/favicon.png" />
-  
-  <!-- SEO UPGRADES: METADATA -->
+
+  <!-- SEO & SOCIAL METADATA -->
   <title>Contact Naturopathic Clinic in Calgary | Book Naturopathic Doctor Near Me</title>
-  <meta name="description" content="Contact VeraVita Naturopathic Clinic in Calgary to book naturopathic medicine, IV therapy, acupuncture, massage, or osteopathy. Call, email, or book online now." />
-  
+  <meta name="description" content="Contact VeraVita Naturopathic Clinic at Unit 104, 14505 Bannister Road SE in South Calgary. Call (587) 585-2524, email vnc@veravitaclinic.com, or book online 24/7." />
+  <link rel="canonical" href="https://www.veravitaclinic.com/contact.html" />
+  <meta property="og:title" content="Contact VeraVita Naturopathic Clinic | South Calgary, AB" />
+  <meta property="og:description" content="Reach our South Calgary clinic on Bannister Road SE with free on-site parking, barrier-free elevator access, and 24/7 online booking." />
+  <meta property="og:image" content="https://www.veravitaclinic.com/images/building%20image.webp" />
+  <meta property="og:type" content="website" />
+
+  <!-- FONTS & MODULAR CORE STYLES -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
   <link rel="stylesheet" href="css/styles.css" />
 
-  <!-- PERFORMANCE UPGRADE 1: PRECONNECT FOR FASTER SCRIPT FETCHING -->
-  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
+  <!-- PERFORMANCE: NON-RENDER-BLOCKING FONT AWESOME -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" /></noscript>
 
-  <style>
-    /* FIXED NAVBAR */
-    .navbar {
-      position: fixed;
-      top: 0;
-      left: 0;
-      z-index: 1000;
-      background-color: rgba(255, 255, 255, 0.95);
-      backdrop-filter: blur(8px);
-      box-shadow: 0 4px 20px rgba(0,0,0,0.05); 
-      width: 100%;
+  <!-- STRUCTURED DATA: CONTACT PAGE & MEDICAL CLINIC -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Contact VeraVita Naturopathic Clinic",
+    "url": "https://www.veravitaclinic.com/contact.html",
+    "mainEntity": {
+      "@type": "MedicalClinic",
+      "name": "VeraVita Naturopathic Clinic",
+      "url": "https://www.veravitaclinic.com/",
+      "image": "https://www.veravitaclinic.com/images/Logo/logo.webp",
+      "telephone": "+1-587-585-2524",
+      "email": "vnc@veravitaclinic.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "14505 Bannister Road SE, Unit 104",
+        "addressLocality": "Calgary",
+        "addressRegion": "AB",
+        "postalCode": "T2X 3J3",
+        "addressCountry": "CA"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+          "opens": "08:00",
+          "closes": "21:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          "opens": "10:00",
+          "closes": "17:00"
+        }
+      ]
     }
-
-    body {
-      padding-top: 80px; 
-    }
-
-    /* INLINE TEXT LINKS (Clean bold green, underline on hover only) */
-    .text-link {
-      color: #2b5c43;
-      text-decoration: none;
-      font-weight: 600;
-      transition: color 0.3s ease, text-decoration 0.3s ease;
-    }
-    .text-link:hover {
-      color: #1e3528;
-      text-decoration: underline;
-      text-decoration-thickness: 1.5px;
-      text-underline-offset: 3px;
-    }
-
-    /* CLEAN BACKGROUND OVERRIDES */
-    .cth-section, .cfaq-section, .visit-section, .jot-section {
-      background-color: #ffffff !important;
-      position: relative;
-    }
-    .cfaq-section, .jot-section {
-      background-color: #f7faf8 !important; /* Soft alternating background */
-    }
-
-    /* Force text colors to be readable on light backgrounds */
-    .cth-title, .cfaq-title, .visit-heading, .jot-title {
-      color: #1e3528 !important;
-    }
-    .cth-sub, .visit-top-desc, .jot-desc {
-      color: #4a4a4a !important;
-    }
-    .cth-form label { color: #1e3528; }
-    .cth-inp { background-color: #f9f9f9; border: 1px solid #eaeaea; color: #1e3528; }
-
-    /* CSS-ONLY PARALLAX (Smooth & Lightweight) */
-    .section-bg-parallax {
-      position: absolute; top: 0; left: 0;
-      width: 100%; height: 100%; z-index: 0;
-      pointer-events: none;
-      background-attachment: fixed !important;
-      background-position: center !important;
-      background-size: cover !important;
-    }
-    .cth-section .section-bg-parallax {
-      background: linear-gradient(rgba(255,255,255,0.92), rgba(255,255,255,0.92)),
-        url('images/underlay%20pic%20desktop/underlay%20pic%205.webp');
-    }
-    .cfaq-section .section-bg-parallax {
-      background: linear-gradient(rgba(247,250,248,0.92), rgba(247,250,248,0.92)),
-        url('images/underlay%20pic%20desktop/underlay%20pic%2010.webp');
-    }
-
-    .cth-section .cth-top,
-    .cth-section .cth-body,
-    .cfaq-section .cfaq-inner { position: relative; z-index: 1; }
-
-    /* Disable parallax on mobile for performance */
-    @media (max-width: 860px) {
-      .section-bg-parallax {
-        background-attachment: scroll !important;
-      }
-      .cth-section .section-bg-parallax {
-        background: linear-gradient(rgba(255,255,255,0.90), rgba(255,255,255,0.90)),
-          url('images/mobile%20overlay%20pic/pexels-allecgomes-3628770%20(1).webp');
-      }
-      .cfaq-section .section-bg-parallax {
-        background: linear-gradient(rgba(247,250,248,0.90), rgba(247,250,248,0.90)),
-          url('images/mobile%20overlay%20pic/pexels-didsss-13214230.webp');
-      }
-    }
-
-    /* CAREERS STATIC IMAGE REPLACEMENT */
-    .jot-image-wrap {
-      width: 100%;
-      height: 100%;
-      min-height: 400px;
-      position: relative;
-      border-radius: 1.5rem;
-      overflow: hidden;
-    }
-    .jot-image-wrap img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      position: absolute;
-      top: 0;
-      left: 0;
-    }
-
-  </style>
+  }
+  </script>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -143,10 +83,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="container">
       <div class="navbar-inner">
         <a href="/" class="navbar-logo">
-          <picture>
-          <source media="(max-width: 860px)" srcset="images/Header%20-%20Mobile.png" />
-          <img src="images/Logo/logo.png" alt="VeraVita" class="logo-img" width="203" height="90" onerror="this.style.display='none'; var nx=this.nextElementSibling; nx.style.display='flex'; nx.nextElementSibling.style.display='inline';" />
-        </picture>
+          <img src="images/Logo/logo.webp" alt="VeraVita" class="logo-img" width="203" height="90" onerror="this.style.display='none'; var nx=this.nextElementSibling; nx.style.display='flex'; nx.nextElementSibling.style.display='inline';" />
           <div class="logo-icon" style="display:none;"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3C9.5 3 7 5 7 7.5c0 3.5 3.5 7 5 9.5 1.5-2.5 5-6 5-9.5C17 5 14.5 3 12 3Z" fill="#728C69"/></svg></div>
           <span class="logo-text" style="display:none;">VeraVita</span>
         </a>
@@ -155,30 +92,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <li class="nav-dropdown">
             <a href="#" class="nav-link">Services <i class="fa-solid fa-chevron-down" style="font-size:0.6rem;opacity:0.7;margin-left:0.1rem"></i></a>
             <div class="nav-dropdown-menu">
-              <a href="/cat-naturopathic.html" class="nav-dd-item">
-                <div class="nav-dd-icon"><i class="fa-solid fa-leaf"></i></div>
-                <div class="nav-dd-text"><strong>Naturopathic Medicine</strong><span>Lead: Dr. Jill Nazar, ND</span></div>
-              </a>
-              <a href="/cat-iv-therapy.html" class="nav-dd-item">
-                <div class="nav-dd-icon"><i class="fa-solid fa-droplet"></i></div>
-                <div class="nav-dd-text"><strong>Testing & IV Therapy</strong><span>Lead: Dr. Jill Nazar, ND</span></div>
-              </a>
-              <a href="/cat-acupuncture.html" class="nav-dd-item">
-                <div class="nav-dd-icon"><i class="fa-solid fa-hand-sparkles"></i></div>
-                <div class="nav-dd-text"><strong>Acupuncture & TCM</strong><span>Leads: Dr. Taylor & Joseph Wei</span></div>
-              </a>
-              <a href="/cat-massage-therapy.html" class="nav-dd-item">
-                <div class="nav-dd-icon"><i class="fa-solid fa-hand-holding-heart"></i></div>
-                <div class="nav-dd-text"><strong>Massage Therapy</strong><span>Registered Massage Therapy</span></div>
-              </a>
-              <a href="/cat-osteopathy.html" class="nav-dd-item">
-                <div class="nav-dd-icon"><i class="fa-solid fa-person-rays"></i></div>
-                <div class="nav-dd-text"><strong>Osteopathy</strong><span>Lead: Amy Lutz, MOMSc</span></div>
-              </a>
+              <a href="/cat-naturopathic.html" class="nav-dd-item"><div class="nav-dd-icon"><i class="fa-solid fa-leaf"></i></div><div class="nav-dd-text"><strong>Naturopathic Medicine</strong><span>Lead: Dr. Jill Nazar, ND</span></div></a>
+              <a href="/cat-iv-therapy.html" class="nav-dd-item"><div class="nav-dd-icon"><i class="fa-solid fa-droplet"></i></div><div class="nav-dd-text"><strong>Testing &amp; IV Therapy</strong><span>Lead: Dr. Jill Nazar, ND</span></div></a>
+              <a href="/cat-acupuncture.html" class="nav-dd-item"><div class="nav-dd-icon"><i class="fa-solid fa-hand-sparkles"></i></div><div class="nav-dd-text"><strong>Acupuncture &amp; TCM</strong><span>Leads: Dr. Taylor, Dr. Wei &amp; J. Chen</span></div></a>
+              <a href="/cat-massage-therapy.html" class="nav-dd-item"><div class="nav-dd-icon"><i class="fa-solid fa-hand-holding-heart"></i></div><div class="nav-dd-text"><strong>Massage Therapy (RMT)</strong><span>Leads: Jianing Chen &amp; Miranda Wolfe</span></div></a>
+              <a href="/cat-osteopathy.html" class="nav-dd-item"><div class="nav-dd-icon"><i class="fa-solid fa-person-rays"></i></div><div class="nav-dd-text"><strong>Osteopathy</strong><span>Leads: Amy Lutz &amp; Larissa Harper</span></div></a>
             </div>
           </li>
           <li><a href="/about.html" class="nav-link">About</a></li>
           <li><a href="/practitioners.html" class="nav-link">Practitioners</a></li>
+          <li><a href="/pricing.html" class="nav-link">Pricing</a></li>
           <li><a href="/contact.html" class="nav-link active">Contact</a></li>
         </ul>
         <a href="https://veravitanaturopathicclinic.janeapp.com/" target="_blank" rel="noopener" class="btn-ihb btn-ihb--primary">
@@ -192,241 +115,286 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </nav>
 
   <main id="main-content">
-    <!-- CONTACT SECTION -->
-    <section class="cth-section">
-      <div class="section-bg-parallax"></div>
 
-      <!-- Top: Heading -->
-      <div class="cth-top" style="max-width: 850px; margin: 0 auto 3rem auto; text-align: center; padding: 0 20px;">
-        <h1 class="cth-title" style="font-family: 'Libre Caslon Text', serif; font-size: clamp(2.5rem, 5vw, 4rem); color: #1e3528; margin-bottom: 1rem; line-height: 1.1;">Contact our Naturopathic<br /><em>Clinic in Calgary</em></h1>
-        <p class="cth-sub" style="font-size: 1.1rem; line-height: 1.7; color: #4a4a4a;">Reach VeraVita Naturopathic Clinic in Calgary at Unit 104, 14505 Bannister Road SE, by phone at (587) 585-2524, or by email at vnc@veravitaclinic.com. Book <a href="/cat-naturopathic.html" class="text-link">Naturopathic Medicine</a>, <a href="/cat-iv-therapy.html" class="text-link">IV Therapy</a>, <a href="/cat-acupuncture.html" class="text-link">Acupuncture</a>, <a href="/cat-massage-therapy.html" class="text-link">Massage Therapy</a>, or <a href="/cat-osteopathy.html" class="text-link">Osteopathy</a> online. Our Expert Calgary team is ready to help.</p>
+    <!-- CONTACT HEADER, DIRECT CHANNELS & FORM -->
+    <section class="cth-section">
+      <svg class="cth-bg-arch" viewBox="0 0 300 330" aria-hidden="true"><use href="#art-clinical-arch"/></svg>
+      <svg class="cth-bg-sprig-right" viewBox="0 0 240 360" aria-hidden="true"><use href="#art-eucalyptus-sprig"/></svg>
+      <svg class="cth-bg-sprig-left" viewBox="0 0 240 360" aria-hidden="true"><use href="#art-eucalyptus-sprig"/></svg>
+
+      <!-- Editorial Heading -->
+      <div class="cth-top">
+        <div class="botanical-divider" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 100 100"><use href="#art-veravita-leaf"/></svg>
+        </div>
+        <div class="cth-eyebrow-pill">
+          <i class="fa-solid fa-location-dot"></i> South Calgary &middot; Bannister Road SE
+        </div>
+        <h1 class="cth-title">Contact Our Naturopathic<br /><em>Clinic in Calgary</em></h1>
+        <p class="cth-sub">Have a question about <a href="/cat-naturopathic.html" class="text-link">Naturopathic Medicine</a>, <a href="/cat-iv-therapy.html" class="text-link">IV Therapy</a>, <a href="/cat-acupuncture.html" class="text-link">Acupuncture</a>, <a href="/cat-massage-therapy.html" class="text-link">2,200-Hour RMT Massage</a>, or <a href="/cat-osteopathy.html" class="text-link">Manual Osteopathy</a>? Book online anytime, call our front desk, or send our care team a note below.</p>
       </div>
 
-      <!-- Body: Image + Form -->
-      <div class="cth-body">
+      <!-- 3 Instant Action Cards -->
+      <div class="cth-quick-grid">
+        <a href="https://veravitanaturopathicclinic.janeapp.com/" target="_blank" rel="noopener" class="cth-quick-card">
+          <svg class="card-leaf-watermark" viewBox="0 0 100 100" aria-hidden="true"><use href="#art-veravita-leaf"/></svg>
+          <div class="cth-quick-icon"><i class="fa-regular fa-calendar-check"></i></div>
+          <div class="cth-quick-text">
+            <strong>Book Online 24/7</strong>
+            <span>Real-time schedules &amp; free 15-min Meet &amp; Greets via Jane App.</span>
+            <span class="cth-quick-cta">Open Booking Portal <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </a>
 
-        <!-- Left: Arched image -->
+        <a href="tel:+15875852524" class="cth-quick-card">
+          <svg class="card-leaf-watermark" viewBox="0 0 100 100" aria-hidden="true"><use href="#art-veravita-leaf"/></svg>
+          <div class="cth-quick-icon"><i class="fa-solid fa-phone"></i></div>
+          <div class="cth-quick-text">
+            <strong>Call or Email Direct</strong>
+            <span>(587) 585-2524 &middot; vnc@veravitaclinic.com</span>
+            <span class="cth-quick-cta">Call Front Desk <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </a>
+
+        <a href="https://www.google.com/maps/place/300,+14505+Bannister+Rd+SE+%23104,+Calgary,+AB+T2X+3J3/@50.9239402,-114.0734248,17z/" target="_blank" rel="noopener noreferrer" class="cth-quick-card">
+          <svg class="card-leaf-watermark" viewBox="0 0 100 100" aria-hidden="true"><use href="#art-veravita-leaf"/></svg>
+          <div class="cth-quick-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+          <div class="cth-quick-text">
+            <strong>Visit South Calgary</strong>
+            <span>Unit 104 &ndash; 14505 Bannister Rd SE &middot; Free parking &amp; elevator.</span>
+            <span class="cth-quick-cta">Get Directions <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </a>
+      </div>
+
+      <!-- Body: Arched Image + Inquiry Form -->
+      <div class="cth-body">
         <div class="cth-img-wrap">
-          <img src="images/contact.jpg" alt="VeraVita wellness" class="cth-img" fetchpriority="high" decoding="async" />
+          <img src="images/contact.jpg" alt="VeraVita Naturopathic Clinic consultation in South Calgary" class="cth-img" fetchpriority="high" decoding="async" />
         </div>
 
-        <!-- Right: Form -->
         <div class="cth-form-wrap">
+          <div class="cth-form-head">
+            <h2>Send Us a Message</h2>
+            <p>Our patient care team typically responds within one business day.</p>
+          </div>
+
           <form class="cth-form" action="https://api.web3forms.com/submit" method="post">
             <input type="hidden" name="access_key" value="b2dca55f-755c-443b-b6f8-1a72201fc6fb" />
-            <input type="hidden" name="subject" value="New Contact Form Submission — VeraVita" />
-            <input type="hidden" name="redirect" value="https://veravitaclinic.com/contact?submitted=true" />
+            <input type="hidden" name="subject" value="New Patient Inquiry — VeraVita Clinic Website" />
+            <input type="hidden" name="redirect" value="https://www.veravitaclinic.com/contact.html?submitted=true" />
             <input type="checkbox" name="botcheck" class="hidden" style="display:none" />
+
             <div class="cth-form-row">
               <div class="cth-field">
-                <label for="c-name">Name</label>
+                <label for="c-name">Full Name</label>
                 <input type="text" id="c-name" name="full_name" class="cth-inp" placeholder="Jane Doe" required />
               </div>
               <div class="cth-field">
-                <label for="c-email">Email</label>
-                <input type="email" id="c-email" name="email" class="cth-inp" placeholder="example@youremail.com" required />
+                <label for="c-email">Email Address</label>
+                <input type="email" id="c-email" name="email" class="cth-inp" placeholder="jane@example.com" required />
               </div>
             </div>
+
             <div class="cth-form-row">
               <div class="cth-field">
-                <label for="c-phone">Phone</label>
+                <label for="c-phone">Phone Number</label>
                 <input type="tel" id="c-phone" name="phone" class="cth-inp" placeholder="(587) 585-2524" />
               </div>
               <div class="cth-field">
-                <label for="c-subject">Subject</label>
-                <input type="text" id="c-subject" name="subject" class="cth-inp" placeholder="ex. IV Therapy" />
+                <label for="c-topic">Service of Interest</label>
+                <select id="c-topic" name="inquiry_topic" class="cth-inp">
+                  <option value="General Inquiry">General Clinic Inquiry</option>
+                  <option value="Free 15-Min Meet & Greet">Free 15-Min Meet &amp; Greet</option>
+                  <option value="Naturopathic Medicine">Naturopathic Medicine</option>
+                  <option value="Lab Testing & IV Therapy">Lab Testing &amp; IV Therapy</option>
+                  <option value="Acupuncture & TCM">Acupuncture &amp; TCM</option>
+                  <option value="Massage Therapy (RMT)">Massage Therapy (2,200-Hr RMT)</option>
+                  <option value="Manual Osteopathy">Manual Osteopathy</option>
+                </select>
               </div>
             </div>
+
             <div class="cth-field">
-              <label for="c-message">Message</label>
-              <textarea id="c-message" name="message" class="cth-inp cth-textarea" rows="5" placeholder="Please type your message here..." required></textarea>
+              <label for="c-message">How Can We Help?</label>
+              <textarea id="c-message" name="message" class="cth-inp cth-textarea" rows="4" placeholder="Tell us about your scheduling questions or general inquiry..." required></textarea>
             </div>
+
+            <p class="cth-privacy-note">
+              <i class="fa-solid fa-lock" style="color:var(--primary);margin-right:0.3rem;"></i>
+              For your privacy, please avoid sharing sensitive medical records in this general web form. Detailed clinical intake forms are sent securely via Jane App upon booking.
+            </p>
+
             <button type="submit" class="btn-ihb btn-ihb--primary cth-submit">
               <span class="btn-ihb-blob"></span>
               <span class="btn-ihb-default">Send Message</span>
               <span class="btn-ihb-reveal"><i class="fa-solid fa-arrow-right"></i> Send Message</span>
             </button>
-            <div class="cth-success" style="display:none; margin-top:1.25rem; padding:1rem 1.5rem; background:var(--green-pale); border-radius:0.75rem; color:var(--dark); font-weight:500;">
-              Thank you! Your message has been sent. We'll get back to you soon.
+
+            <div class="cth-success" role="status">
+              <i class="fa-solid fa-circle-check" style="color:var(--primary);margin-right:0.4rem;"></i>
+              Thank you! Your message has been received. Our South Calgary team will get back to you shortly.
             </div>
           </form>
-          <script>
-            if (window.location.search.includes('submitted=true')) {
-              document.querySelector('.cth-success').style.display = 'block';
-              document.querySelector('.cth-form').reset();
-            }
-          </script>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISIT OUR CALGARY CLINIC SECTION -->
+    <section class="visit-section">
+      <div class="visit-inner">
+        <div class="visit-top">
+          <div>
+            <span class="section-label">Location &amp; Hours</span>
+            <h2 class="visit-heading">Visit Our South Calgary <em>Clinic</em></h2>
+          </div>
+          <p class="visit-top-desc">Located just off Macleod Trail &amp; Canyon Meadows Drive in Midnapore, minutes from Fish Creek-Lacombe CTrain Station and serving Calgary, Shawnessy, Sundance, Airdrie, and Okotoks.</p>
         </div>
 
+        <div class="visit-body">
+          <div class="visit-card">
+            <svg class="card-leaf-watermark" viewBox="0 0 100 100" aria-hidden="true"><use href="#art-veravita-leaf"/></svg>
+            <h3 class="visit-city">Calgary, AB</h3>
+            <p class="visit-card-desc">A calm, regulated clinical environment designed for unhurried consultations, lab-guided IV infusions, and hands-on manual therapies.</p>
+            <hr class="visit-divider" />
+            <ul class="visit-details">
+              <li>
+                <span class="visit-dot"></span>
+                <strong><a href="https://www.google.com/maps/place/300,+14505+Bannister+Rd+SE+%23104,+Calgary,+AB+T2X+3J3/@50.9239402,-114.0734248,17z/" target="_blank" rel="noopener noreferrer" class="text-link">Unit 104 &ndash; 14505 Bannister Road SE, Calgary, AB T2X&nbsp;3J3</a></strong>
+              </li>
+              <li>
+                <span class="visit-dot"></span>
+                <span><strong>Phone:</strong>&nbsp; <a href="tel:+15875852524" class="text-link">(587) 585-2524</a></span>
+              </li>
+              <li>
+                <span class="visit-dot"></span>
+                <span><strong>Email:</strong>&nbsp; <a href="mailto:vnc@veravitaclinic.com" class="text-link">vnc@veravitaclinic.com</a></span>
+              </li>
+              <li>
+                <span class="visit-dot"></span>
+                <span><strong>Hours:</strong>&nbsp; Monday &ndash; Saturday &nbsp;8:00 am &ndash; 9:00 pm &nbsp;|&nbsp; Sunday &nbsp;10:00 am &ndash; 5:00 pm</span>
+              </li>
+            </ul>
+
+            <div class="visit-amenities-row">
+              <span class="visit-amenity-pill"><i class="fa-solid fa-square-parking"></i> Free On-Site Parking</span>
+              <span class="visit-amenity-pill"><i class="fa-solid fa-elevator"></i> Elevator &amp; Barrier-Free</span>
+              <span class="visit-amenity-pill"><i class="fa-solid fa-train-subway"></i> Near Fish Creek-Lacombe LRT</span>
+            </div>
+          </div>
+
+          <div class="visit-img-wrap">
+            <img src="images/building%20image.webp" alt="VeraVita Naturopathic Clinic building at 14505 Bannister Road SE Calgary" class="visit-img" loading="lazy" decoding="async" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT & APPOINTMENT FAQ SECTION -->
+    <section class="cfaq-section">
+      <div class="section-bg-parallax"></div>
+      <div class="cfaq-inner">
+        <div class="cfaq-left">
+          <span class="section-label">Before Your Visit</span>
+          <h2 class="cfaq-title">Frequently Asked <em>Questions</em></h2>
+          <div class="cfaq-support">
+            <span>Prefer to email directly?</span>
+            <a href="mailto:vnc@veravitaclinic.com" class="cfaq-email-btn">
+              Email Our Clinic <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="cfaq-list">
+          <div class="cfaq-item">
+            <button class="cfaq-q" type="button" aria-expanded="false">
+              <span>What is your cancellation and rescheduling policy?</span>
+              <span class="cfaq-icon">+</span>
+            </button>
+            <div class="cfaq-a">
+              <p>We require a minimum of 24 hours&rsquo; notice to cancel or reschedule an appointment. Appointments cancelled with less than 24 hours&rsquo; notice, as well as no-show appointments, incur a 50% cancellation fee charged to the credit card on file.</p>
+            </div>
+          </div>
+
+          <div class="cfaq-item">
+            <button class="cfaq-q" type="button" aria-expanded="false">
+              <span>What should I expect at my first visit?</span>
+              <span class="cfaq-icon">+</span>
+            </button>
+            <div class="cfaq-a">
+              <p>Your first visit includes a detailed health history review, discussion of your goals, and &mdash; depending on the discipline &mdash; functional lab requisitions or a physical assessment and hands-on treatment plan. Initial <a href="/cat-naturopathic.html" class="text-link">naturopathic consultations</a> typically run 60&ndash;75 minutes.</p>
+            </div>
+          </div>
+
+          <div class="cfaq-item">
+            <button class="cfaq-q" type="button" aria-expanded="false">
+              <span>Are naturopathic, acupuncture, RMT, and osteopathy visits covered by insurance?</span>
+              <span class="cfaq-icon">+</span>
+            </button>
+            <div class="cfaq-a">
+              <p>Yes &mdash; most Alberta extended health plans cover <a href="/cat-naturopathic.html" class="text-link">Naturopathic Medicine</a>, <a href="/cat-acupuncture.html" class="text-link">Acupuncture</a>, <a href="/cat-massage-therapy.html" class="text-link">2,200-Hour RMT Massage</a>, and <a href="/cat-osteopathy.html" class="text-link">Manual Osteopathy</a>. Official receipts with full practitioner registration numbers are issued immediately after every visit.</p>
+            </div>
+          </div>
+
+          <div class="cfaq-item">
+            <button class="cfaq-q" type="button" aria-expanded="false">
+              <span>How much do appointments cost, and do you offer free Meet &amp; Greets?</span>
+              <span class="cfaq-icon">+</span>
+            </button>
+            <div class="cfaq-a">
+              <p>We offer complimentary 10&ndash;15 minute Meet &amp; Greet consultations so you can ask questions before committing. A 60-minute <a href="/cat-naturopathic.html" class="text-link">Initial Naturopathic Consultation</a> is $220 CAD. View all session fees on our <a href="/pricing.html" class="text-link">Pricing &amp; Fee Guide</a>.</p>
+            </div>
+          </div>
+
+          <div class="cfaq-item">
+            <button class="cfaq-q" type="button" aria-expanded="false">
+              <span>Do you offer IV therapy and NAD+ infusions in Calgary?</span>
+              <span class="cfaq-icon">+</span>
+            </button>
+            <div class="cfaq-a">
+              <p>Yes. VeraVita offers a full menu of <a href="/cat-iv-therapy.html" class="text-link">IV Therapy in South Calgary</a>, including <a href="/service-nad-iv.html" class="text-link">NAD+ infusions</a>, Myers&rsquo; Cocktail, glutathione, high-dose Vitamin C, and <a href="/service-vitamin-injections.html" class="text-link">vitamin injections</a>.</p>
+            </div>
+          </div>
+
+          <div class="cfaq-item">
+            <button class="cfaq-q" type="button" aria-expanded="false">
+              <span>Do you offer virtual appointments or treat children?</span>
+              <span class="cfaq-icon">+</span>
+            </button>
+            <div class="cfaq-a">
+              <p>Yes to both. Telemedicine naturopathic consultations are available across Alberta by video or phone, and we offer gentle <a href="/service-pediatric-care.html" class="text-link">Pediatric Naturopathic Care</a> and <a href="/service-acupuncture-childrens.html" class="text-link">Children&rsquo;s Needleless Acupuncture</a>.</p>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
     <!-- JOIN OUR TEAM SECTION -->
     <section class="jot-section">
       <div class="jot-inner">
-
-        <!-- Left: Replaced Video with Image -->
         <div class="jot-image-wrap">
-          <img src="images/careers.webp" alt="Join the VeraVita Clinic Team" loading="lazy" decoding="async" />
+          <img src="images/careers.webp" alt="Join the VeraVita Clinic Team in South Calgary" loading="lazy" decoding="async" />
         </div>
 
-        <!-- Right: Content -->
         <div class="jot-content">
-          <span class="section-label" style="color: #4a6b53;"><i class="fa-solid fa-seedling"></i> &nbsp;Careers</span>
-          <h2 class="jot-title">Interested in<br /><em>joining us?</em></h2>
-          <p class="jot-desc">We are actively looking for <strong>Naturopathic Doctors, Chiropractors, Registered Massage Therapists (RMTs), Osteopaths, Acupuncturists, and Nurse Practitioners</strong> to join our growing expert team. Other clinical and administrative positions are also open!</p>
-          <ul class="jot-perks" style="color: #1e3528;">
-            <li><i class="fa-solid fa-check" style="color:#4a6b53"></i> Collaborative & supportive clinic culture</li>
-            <li><i class="fa-solid fa-check" style="color:#4a6b53"></i> Competitive compensation & benefits</li>
-            <li><i class="fa-solid fa-check" style="color:#4a6b53"></i> Ongoing professional development</li>
-            <li><i class="fa-solid fa-check" style="color:#4a6b53"></i> Beautiful, modern Calgary clinic</li>
+          <span class="section-label"><i class="fa-solid fa-seedling"></i> &nbsp;Careers at VeraVita</span>
+          <h2 class="jot-title">Interested in<br /><em>joining our team?</em></h2>
+          <p class="jot-desc">We welcome inquiries from licensed <strong>Naturopathic Doctors, Chiropractors, Registered Massage Therapists (2,200-Hr RMTs), Manual Osteopaths, Acupuncturists, and Nurse Practitioners</strong> passionate about collaborative, root-cause care in South Calgary.</p>
+          <ul class="jot-perks">
+            <li><i class="fa-solid fa-check"></i> Multidisciplinary, collaborative clinical culture</li>
+            <li><i class="fa-solid fa-check"></i> Competitive compensation &amp; administrative support</li>
+            <li><i class="fa-solid fa-check"></i> Modern treatment suites &amp; dedicated IV lounge</li>
+            <li><i class="fa-solid fa-check"></i> Convenient South Calgary location on Bannister Rd SE</li>
           </ul>
           <a href="/careers.html" class="btn-ihb btn-ihb--primary">
             <span class="btn-ihb-blob"></span>
-            <span class="btn-ihb-default">Apply Now</span>
-            <span class="btn-ihb-reveal"><i class="fa-solid fa-arrow-right"></i> Apply Now</span>
+            <span class="btn-ihb-default">View Open Roles</span>
+            <span class="btn-ihb-reveal"><i class="fa-solid fa-arrow-right"></i> View Open Roles</span>
           </a>
         </div>
-
       </div>
     </section>
 
-    <!-- FAQ SECTION -->
-    <section class="cfaq-section">
-      <div class="section-bg-parallax"></div>
-      <div class="cfaq-inner">
-
-        <!-- Left -->
-        <div class="cfaq-left">
-          <h2 class="cfaq-title">Frequently asked questions</h2>
-          <div class="cfaq-support">
-            <span style="color:#4a4a4a;">Need more support?</span>
-            <a href="mailto:vnc@veravitaclinic.com" class="cfaq-email-btn" style="color:#ffffff;">
-              Email Us <i class="fa-solid fa-arrow-right"></i>
-            </a>
-          </div>
-        </div>
-
-        <!-- Right: accordion -->
-        <div class="cfaq-list">
-
-          <div class="cfaq-item" style="border-bottom: 1px solid #eaeaea;">
-            <button class="cfaq-q" aria-expanded="false" style="color:#1e3528;">
-              <span>What does a naturopathic doctor treat?</span>
-              <span class="cfaq-icon">+</span>
-            </button>
-            <div class="cfaq-a">
-              <p style="color:#4a4a4a;"><a href="/cat-naturopathic.html" class="text-link">Naturopathic doctors</a> treat chronic fatigue, hormonal imbalance, digestive issues, weight concerns, fertility challenges, and pediatric health conditions using <a href="/service-lab-testing.html" class="text-link">functional lab testing</a>, nutrition, and natural medicine focused on root causes.</p>
-            </div>
-          </div>
-
-          <div class="cfaq-item" style="border-bottom: 1px solid #eaeaea;">
-            <button class="cfaq-q" aria-expanded="false" style="color:#1e3528;">
-              <span>How is naturopathic medicine different from conventional medicine?</span>
-              <span class="cfaq-icon">+</span>
-            </button>
-            <div class="cfaq-a">
-              <p style="color:#4a4a4a;"><a href="/cat-naturopathic.html" class="text-link">Naturopathic medicine</a> focuses on identifying and addressing the underlying cause of a condition using natural, evidence-based therapies, while working alongside conventional care rather than replacing it when needed.</p>
-            </div>
-          </div>
-
-          <div class="cfaq-item" style="border-bottom: 1px solid #eaeaea;">
-            <button class="cfaq-q" aria-expanded="false" style="color:#1e3528;">
-              <span>Do you offer IV therapy in Calgary?</span>
-              <span class="cfaq-icon">+</span>
-            </button>
-            <div class="cfaq-a">
-              <p style="color:#4a4a4a;">Yes. VeraVita offers a full range of <a href="/cat-iv-therapy.html" class="text-link">IV Therapy in Calgary</a>, including <a href="/service-nad-iv.html" class="text-link">NAD+ infusions</a>, <a href="/service-iv-therapy.html" class="text-link">Myers' Cocktail</a>, high-dose Vitamin C, and <a href="/service-vitamin-injections.html" class="text-link">vitamin injections</a> tailored to your lab results and goals.</p>
-            </div>
-          </div>
-
-          <div class="cfaq-item" style="border-bottom: 1px solid #eaeaea;">
-            <button class="cfaq-q" aria-expanded="false" style="color:#1e3528;">
-              <span>Is acupuncture covered by insurance in Calgary?</span>
-              <span class="cfaq-icon">+</span>
-            </button>
-            <div class="cfaq-a">
-              <p style="color:#4a4a4a;">Many extended health plans cover <a href="/cat-acupuncture.html" class="text-link">acupuncture</a> treatment. We recommend checking your specific plan for coverage details and direct billing options before your visit.</p>
-            </div>
-          </div>
-
-          <div class="cfaq-item" style="border-bottom: 1px solid #eaeaea;">
-            <button class="cfaq-q" aria-expanded="false" style="color:#1e3528;">
-              <span>What should I expect at my first visit?</span>
-              <span class="cfaq-icon">+</span>
-            </button>
-            <div class="cfaq-a">
-              <p style="color:#4a4a4a;">Your first visit includes a detailed health history review, discussion of your goals, and — depending on the service — a physical assessment or treatment plan. Initial <a href="/cat-naturopathic.html" class="text-link">naturopathic consultations</a> typically run 60–75 minutes.</p>
-            </div>
-          </div>
-
-          <div class="cfaq-item" style="border-bottom: 1px solid #eaeaea;">
-            <button class="cfaq-q" aria-expanded="false" style="color:#1e3528;">
-              <span>Do you treat children?</span>
-              <span class="cfaq-icon">+</span>
-            </button>
-            <div class="cfaq-a">
-              <p style="color:#4a4a4a;">Yes. We offer <a href="/service-pediatric-care.html" class="text-link">Pediatric Naturopathic Care</a> and <a href="/service-acupuncture-childrens.html" class="text-link">Children's Needleless Acupuncture</a> for children from infancy through adolescence, using gentle, age-appropriate techniques.</p>
-            </div>
-          </div>
-
-          <div class="cfaq-item" style="border-bottom: 1px solid #eaeaea;">
-            <button class="cfaq-q" aria-expanded="false" style="color:#1e3528;">
-              <span>How much does a naturopathic consultation cost in Calgary?</span>
-              <span class="cfaq-icon">+</span>
-            </button>
-            <div class="cfaq-a">
-              <p style="color:#4a4a4a;">A 60-minute <a href="/cat-naturopathic.html" class="text-link">Initial Naturopathic Consultation</a> at VeraVita is $220 CAD. Follow-up visits range from $50 to $220 depending on length. See our full <a href="/pricing.html" class="text-link">pricing</a> for details.</p>
-            </div>
-          </div>
-
-          <div class="cfaq-item" style="border-bottom: 1px solid #eaeaea;">
-            <button class="cfaq-q" aria-expanded="false" style="color:#1e3528;">
-              <span>What is your cancellation policy?</span>
-              <span class="cfaq-icon">+</span>
-            </button>
-            <div class="cfaq-a">
-              <p style="color:#4a4a4a;">We require a minimum of 24 hours notice to cancel or reschedule an appointment.<br><br>Appointments cancelled with less than 24 hours notice, as well as no-show appointments, will incur a 50% cancellation fee, charged to the credit card on file.</p>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- VISIT US SECTION -->
-    <section class="visit-section">
-      <div class="visit-inner">
-
-        <!-- Top row -->
-        <div class="visit-top">
-          <h2 class="visit-heading">Visit Our Calgary Clinic</h2>
-          <p class="visit-top-desc">Come experience naturopathic medicine in a calm, welcoming environment designed around your comfort and care.</p>
-        </div>
-
-        <!-- Bottom row: card + image -->
-        <div class="visit-body">
-          <div class="visit-card" style="background:#f7faf8;">
-            <h3 class="visit-city" style="color:#1e3528;">Calgary, AB</h3>
-            <p class="visit-card-desc" style="color:#4a4a4a;">Our clinic is conveniently located in Calgary, offering a peaceful space where every visit feels personal, unhurried, and focused entirely on you.</p>
-            <hr class="visit-divider" style="border-color:#eaeaea;"/>
-            <ul class="visit-details" style="color:#1e3528;">
-              <li><span class="visit-dot" style="background:#4a6b53;"></span><strong><a href="https://www.google.com/maps/place/300,+14505+Bannister+Rd+SE+%23104,+Calgary,+AB+T2X+3J3/@50.9239402,-114.0734248,17z/data=!3m1!4b1!4m5!3m4!1s0x5371769bac7c5303:0xcc7e7b5f0db6e853!8m2!3d50.9239368!4d-114.0708499?entry=ttu&g_ep=EgoyMDI2MDQwNS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:none;">Unit 104 – 14505 Bannister Road SE, Calgary, AB T2X&nbsp;3J3</a></strong></li>
-              <li><span class="visit-dot" style="background:#4a6b53;"></span>(587) 585-2524</li>
-              <li><span class="visit-dot" style="background:#4a6b53;"></span>vnc@veravitaclinic.com</li>
-              <li>
-                <span class="visit-dot" style="background:#4a6b53;"></span>
-                <span><strong>Hours:</strong>&nbsp; Monday – Saturday &nbsp;8:00 am – 9:00 pm &nbsp;|&nbsp; Sunday &nbsp;10:00 am – 5:00 pm</span>
-              </li>
-            </ul>
-          </div>
-          <div class="visit-img-wrap">
-            <img src="images/building%20image.webp" alt="VeraVita Naturopathic Clinic Calgary" class="visit-img" loading="lazy" decoding="async" />
-          </div>
-        </div>
-
-      </div>
-    </section>
   </main>
 
   <!-- FOOTER -->
@@ -441,7 +409,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="sf-top">
           <div class="sf-brand">
             <a href="/" class="sf-logo">
-              <img src="images/Logo/logo.png" alt="VeraVita" class="sf-logo-img" width="203" height="90" loading="lazy" decoding="async"
+              <img src="images/Logo/logo.webp" alt="VeraVita" class="sf-logo-img" width="203" height="90" loading="lazy" decoding="async"
                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
               <div class="sf-logo-fallback" style="display:none;">
                 <svg viewBox="0 0 24 24" fill="none"><path d="M12 3C9.5 3 7 5 7 7.5c0 3.5 3.5 7 5 9.5 1.5-2.5 5-6 5-9.5C17 5 14.5 3 12 3Z" fill="#728C69"/></svg>
@@ -483,7 +451,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <ul class="sf-links">
               <li><i class="fa-solid fa-phone sf-contact-icon"></i> <a href="tel:+15875852524">(587) 585-2524</a></li>
               <li><i class="fa-solid fa-envelope sf-contact-icon"></i> <a href="mailto:vnc@veravitaclinic.com">vnc@veravitaclinic.com</a></li>
-              <li><a href="https://www.google.com/maps/place/300,+14505+Bannister+Rd+SE+%23104,+Calgary,+AB+T2X+3J3/@50.9239402,-114.0734248,17z/data=!3m1!4b1!4m5!3m4!1s0x5371769bac7c5303:0xcc7e7b5f0db6e853!8m2!3d50.9239368!4d-114.0708499?entry=ttu&g_ep=EgoyMDI2MDQwNS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:none;"><i class="fa-solid fa-location-dot sf-contact-icon"></i> Unit 104 – 14505 Bannister Road SE<br />&nbsp;&nbsp;&nbsp;&nbsp;Calgary, AB T2X 3J3</a></li>
+              <li><a href="https://www.google.com/maps/place/300,+14505+Bannister+Rd+SE+%23104,+Calgary,+AB+T2X+3J3/@50.9239402,-114.0734248,17z/" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:none;"><i class="fa-solid fa-location-dot sf-contact-icon"></i> Unit 104 &ndash; 14505 Bannister Road SE<br />&nbsp;&nbsp;&nbsp;&nbsp;Calgary, AB T2X 3J3</a></li>
             </ul>
             <h3 class="sf-col-title" style="margin-top:1.5rem">Legal</h3>
             <ul class="sf-links">
@@ -502,42 +470,48 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </footer>
 
-  <!-- PERFORMANCE UPGRADE 3: DEFERRED SCRIPTS -->
+  <!-- DEFERRED SCRIPTS -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
   <script src="js/main.js" defer></script>
 
   <script>
-    // Contact FAQ accordion with GSAP
-    // Wrapping in DOMContentLoaded ensures the deferred GSAP scripts are ready
     document.addEventListener('DOMContentLoaded', function() {
-      document.querySelectorAll('.cfaq-q').forEach(btn => {
-        btn.addEventListener('click', () => {
-          const item   = btn.closest('.cfaq-item');
-          const answer = item.querySelector('.cfaq-a');
-          const isOpen = item.classList.contains('open');
+      /* Web3Forms submission confirmation banner */
+      if (window.location.search.indexOf('submitted=true') !== -1) {
+        var successEl = document.querySelector('.cth-success');
+        var formEl = document.querySelector('.cth-form');
+        if (successEl) successEl.style.display = 'block';
+        if (formEl) formEl.reset();
+      }
 
-          // Close all
-          document.querySelectorAll('.cfaq-item.open').forEach(openItem => {
+      /* Accessible Contact FAQ Accordion (works with or without GSAP) */
+      document.querySelectorAll('.cfaq-q').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          var item = btn.closest('.cfaq-item');
+          var answer = item.querySelector('.cfaq-a');
+          var isOpen = item.classList.contains('open');
+
+          document.querySelectorAll('.cfaq-item.open').forEach(function(openItem) {
             openItem.classList.remove('open');
-            gsap.to(openItem.querySelector('.cfaq-a'), {
-              height: 0, duration: 0.35,
-              ease: 'power2.inOut'
-            });
+            var openBtn = openItem.querySelector('.cfaq-q');
+            if (openBtn) openBtn.setAttribute('aria-expanded', 'false');
+            if (typeof gsap !== 'undefined') {
+              gsap.to(openItem.querySelector('.cfaq-a'), { height: 0, duration: 0.32, ease: 'power2.inOut' });
+            } else {
+              openItem.querySelector('.cfaq-a').style.height = '0px';
+            }
           });
 
-          // Open clicked if it was closed
           if (!isOpen) {
             item.classList.add('open');
-            gsap.fromTo(answer,
-              { height: 0 },
-              { height: 'auto', duration: 0.45, ease: 'power2.out' }
-            );
-            // Fade + slide the paragraph
-            gsap.fromTo(answer.querySelector('p'),
-              { opacity: 0, y: 10 },
-              { opacity: 1, y: 0, duration: 0.4, delay: 0.1, ease: 'power2.out' }
-            );
+            btn.setAttribute('aria-expanded', 'true');
+            if (typeof gsap !== 'undefined') {
+              gsap.fromTo(answer, { height: 0 }, { height: 'auto', duration: 0.4, ease: 'power2.out' });
+              gsap.fromTo(answer.querySelector('p'), { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.35, delay: 0.08, ease: 'power2.out' });
+            } else {
+              answer.style.height = 'auto';
+            }
           }
         });
       });

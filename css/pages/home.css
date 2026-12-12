@@ -1,0 +1,1114 @@
+/* =========================================================
+   VeraVita Clinic — Homepage Modules (index.html)
+   Modern Clinical Hero, Condition Router, Bento, Accordion,
+   Why Choose Us, Team Track, Reviews & FAQ
+   ========================================================= */
+
+@keyframes subtleFade {
+  0% { opacity: 0; transform: translateY(10px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+.fade-in-load {
+  animation: subtleFade 0.85s ease-out forwards;
+}
+
+.condition-router,
+.services-accord-section,
+.wcu-section,
+.team-section,
+.hp-reviews-section,
+.hp-faq-section {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 700px;
+}
+
+.botanical-divider--left {
+  justify-content: flex-start;
+}
+.botanical-divider--left::before { display: none; }
+
+/* ---- Artwork-Framed Editorial Hero ---- */
+.ph-standard-hero {
+  position: relative;
+  min-height: 86vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 5.5rem 0 6.5rem;
+  overflow: hidden;
+  background-color: var(--surface);
+}
+.hero-bg-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  z-index: 1;
+}
+.hero-gradient-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 50% 44%, rgba(255, 255, 255, 0.72) 0%, rgba(245, 248, 246, 0.96) 80%),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.99));
+  z-index: 2;
+}
+.hero-botanical {
+  position: absolute;
+  pointer-events: none;
+  z-index: 2;
+  opacity: 0.2;
+}
+.hero-botanical--left {
+  bottom: 10px;
+  left: -24px;
+  width: clamp(180px, 22vw, 330px);
+}
+.hero-botanical--right {
+  top: 32px;
+  right: -24px;
+  width: clamp(180px, 22vw, 330px);
+  transform: rotate(180deg);
+}
+@media (max-width: 768px) {
+  .ph-standard-hero {
+    min-height: 78vh;
+    padding: 4rem 0 5.5rem;
+  }
+  .hero-botanical { opacity: 0.12; }
+}
+
+.ph-standard-hero .hero-content {
+  position: relative;
+  z-index: 3;
+  max-width: 880px;
+  padding: 0 20px;
+  color: var(--dark);
+}
+.hero-pill-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.42rem 1.15rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid var(--gold-soft);
+  font-family: var(--font-b);
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-size: 0.76rem;
+  margin-bottom: 1.35rem;
+  color: var(--dark);
+}
+.hero-pill-eyebrow i { color: var(--gold); font-size: 0.74rem; }
+
+.ph-standard-hero .hero-heading {
+  font-family: var(--font-h);
+  font-size: clamp(2.65rem, 5.8vw, 4.5rem);
+  line-height: 1.07;
+  margin-bottom: 1.35rem;
+  color: var(--dark);
+}
+.ph-standard-hero .hero-heading em {
+  color: var(--primary);
+  font-style: italic;
+}
+.ph-standard-hero .hero-sub {
+  font-family: var(--font-b);
+  font-size: clamp(1.04rem, 1.65vw, 1.16rem);
+  margin: 0 auto 2.25rem;
+  max-width: 64ch;
+  color: var(--body-text);
+  line-height: 1.72;
+}
+.hero-cta-group {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* ---- Floating Clinical Trust Ribbon ---- */
+.hp-trust-ribbon-wrap {
+  position: relative;
+  z-index: 5;
+  margin-top: -2.4rem;
+  padding: 0 1.25rem;
+}
+.hp-trust-ribbon {
+  max-width: 1160px;
+  margin: 0 auto;
+  background: var(--white);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--r-card);
+  padding: 1.15rem 2rem;
+  box-shadow: 0 10px 28px rgba(24, 46, 34, 0.06);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+.hp-trust-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  font-size: 0.88rem;
+  color: var(--dark);
+  font-weight: 500;
+}
+.hp-trust-item:not(:last-child) {
+  border-right: 1px solid var(--border);
+  padding-right: 1rem;
+}
+.hp-trust-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--dark-2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 0.86rem;
+}
+@media (max-width: 860px) {
+  .hp-trust-ribbon {
+    grid-template-columns: 1fr;
+    gap: 0.85rem;
+    padding: 1.2rem;
+  }
+  .hp-trust-item {
+    justify-content: flex-start;
+    border-right: none !important;
+    padding-right: 0 !important;
+  }
+}
+
+/* ---- Clinical Condition Router ("What Brings You In?") ---- */
+.condition-router {
+  padding: 4.75rem 0 4.5rem;
+  background: var(--canvas);
+  border-bottom: 1px solid var(--border);
+}
+.cr-header {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 2.75rem;
+}
+.cr-header h2 {
+  font-size: clamp(1.9rem, 3.5vw, 2.6rem);
+  margin-bottom: 0.65rem;
+}
+.cr-header h2 em { color: var(--primary); }
+.cr-header p {
+  font-size: 1rem;
+  color: var(--muted-text);
+  line-height: 1.65;
+  margin: 0;
+}
+.cr-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.25rem;
+}
+@media (max-width: 1024px) {
+  .cr-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+  .cr-grid { grid-template-columns: 1fr; }
+}
+.cr-card {
+  position: relative;
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r-card);
+  padding: 1.75rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform var(--dur) var(--ease), border-color var(--dur) var(--ease), background var(--dur) var(--ease);
+}
+.cr-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--gold-soft);
+  background: var(--white);
+}
+.cr-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  color: var(--dark-2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.08rem;
+  margin-bottom: 1.1rem;
+  transition: background var(--dur) var(--ease), color var(--dur) var(--ease), border-color var(--dur) var(--ease);
+}
+.cr-card:hover .cr-icon {
+  background: var(--dark);
+  border-color: var(--dark);
+  color: #e9dfc4;
+}
+.cr-card h3 {
+  font-size: 1.2rem;
+  margin: 0 0 0.5rem;
+  line-height: 1.3;
+}
+.cr-card p {
+  font-size: 0.91rem;
+  color: var(--body-text);
+  line-height: 1.62;
+  margin: 0 0 1.25rem;
+}
+.cr-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding-top: 0.95rem;
+  border-top: 1px solid var(--border);
+}
+.cr-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--dark);
+  text-decoration: none;
+  padding: 0.22rem 0;
+  transition: color var(--dur) var(--ease);
+}
+.cr-link:hover { color: var(--primary); }
+.cr-link i { font-size: 0.72rem; opacity: 0.75; }
+
+/* ---- Split Intro & Bento Gallery ---- */
+.hwnu-section {
+  position: relative;
+  background: var(--canvas) !important;
+  padding: 5.5rem 0 !important;
+  text-align: left;
+  overflow: hidden;
+}
+.split-intro {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.5rem;
+  margin-bottom: 3.5rem;
+}
+@media (min-width: 860px) {
+  .split-intro {
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 3.5rem;
+    align-items: stretch;
+  }
+}
+.split-intro-left h2 {
+  font-size: clamp(2rem, 3.8vw, 2.65rem);
+  line-height: 1.18;
+  margin-bottom: 1.25rem;
+}
+.split-intro-left h2 em { color: var(--primary); }
+.split-intro-left p {
+  font-size: 1.02rem;
+  color: var(--body-text);
+  line-height: 1.75;
+  margin-bottom: 1.25rem;
+}
+.split-intro-right {
+  position: relative;
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r-card);
+  padding: 2.65rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.intro-card-watermark {
+  position: absolute;
+  bottom: -18px;
+  right: -18px;
+  width: 160px;
+  height: 160px;
+  opacity: 0.06;
+  pointer-events: none;
+}
+.split-intro-right h3 {
+  font-size: 1.65rem;
+  margin-bottom: 0.95rem;
+  position: relative;
+  z-index: 1;
+}
+.split-intro-right p {
+  font-size: 1rem;
+  color: var(--body-text);
+  line-height: 1.72;
+  position: relative;
+  z-index: 1;
+}
+
+.bento-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+.bento-item {
+  width: 100%;
+  height: 250px;
+  border-radius: var(--r-card);
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+.bento-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: saturate(0.93) contrast(1.03);
+  transition: transform 0.6s var(--ease);
+}
+.bento-item:hover img { transform: scale(1.04); }
+@media (min-width: 768px) {
+  .bento-grid {
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 210px);
+    gap: 1.25rem;
+  }
+  .bento-item:nth-child(1) { grid-column: span 2; grid-row: span 2; height: 100%; }
+  .bento-item:nth-child(2) { grid-column: span 1; grid-row: span 1; height: 100%; }
+  .bento-item:nth-child(3) { grid-column: span 1; grid-row: span 1; height: 100%; }
+}
+
+/* ---- Services Accordion Section ---- */
+.services-accord-section {
+  position: relative;
+  background: var(--surface) !important;
+  padding: 5.5rem 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  overflow: hidden;
+}
+.accord-bg-artwork {
+  position: absolute;
+  top: 2rem;
+  right: -70px;
+  width: 360px;
+  opacity: 0.055;
+  pointer-events: none;
+  z-index: 0;
+}
+.accord-video-overlay { display: none; }
+.services-accord-content .section-label { color: var(--primary) !important; }
+.services-accord-content h2 { color: var(--dark) !important; }
+.services-accord-content h2 em { color: var(--primary); }
+
+.accord-item {
+  border-bottom: 1px solid var(--border) !important;
+  transition: background 0.25s ease;
+}
+.accord-item:first-child {
+  border-top: 1px solid var(--border) !important;
+}
+.accord-trigger { padding: 1.25rem 0.5rem !important; }
+.accord-num { color: var(--muted-text) !important; font-weight: 700 !important; font-variant-numeric: tabular-nums; }
+.accord-label { color: var(--dark) !important; font-weight: 600 !important; }
+.accord-icon { color: var(--primary) !important; }
+.accord-svc-icon {
+  background: var(--white) !important;
+  color: var(--dark-2) !important;
+  border: 1px solid var(--border);
+}
+.accord-item.open .accord-svc-icon,
+.accord-trigger:hover .accord-svc-icon {
+  background: var(--dark) !important;
+  color: #e9dfc4 !important;
+  border-color: var(--dark);
+}
+.accord-item.open .accord-label,
+.accord-trigger:hover .accord-label {
+  color: var(--dark-2) !important;
+}
+.accord-body-inner p { color: var(--body-text) !important; }
+.accord-learn { color: var(--dark-2) !important; }
+
+.accord-img-card {
+  border: 1px solid var(--gold-soft) !important;
+  box-shadow: 0 16px 38px rgba(24, 46, 34, 0.1);
+}
+
+/* ---- Why Choose VeraVita Section ---- */
+.wcu-section {
+  position: relative;
+  background: var(--canvas) !important;
+  padding: 5.75rem 0;
+  border-bottom: 1px solid var(--border);
+  overflow: hidden;
+}
+.wcu-bg-artwork {
+  position: absolute;
+  bottom: -20px;
+  left: -50px;
+  width: 340px;
+  opacity: 0.06;
+  pointer-events: none;
+}
+.wcu-grid { gap: 1.5rem !important; }
+.wcu-item {
+  position: relative;
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r-card);
+  padding: 2.25rem 2rem;
+  transition: transform var(--dur) var(--ease), border-color var(--dur) var(--ease);
+}
+.wcu-item:hover {
+  transform: translateY(-4px);
+  border-color: var(--gold-soft);
+}
+.wcu-card-watermark {
+  position: absolute;
+  bottom: -10px;
+  right: -10px;
+  width: 96px;
+  height: 96px;
+  opacity: 0.045;
+  pointer-events: none;
+}
+.wcu-icon-svg {
+  color: var(--dark-2) !important;
+  margin-bottom: 1.25rem !important;
+}
+.wcu-item-title {
+  font-size: 1.2rem !important;
+  font-weight: 700 !important;
+  margin-bottom: 0.65rem !important;
+}
+
+.wcu-cert-card {
+  position: relative;
+  overflow: hidden;
+  background: var(--dark) !important;
+  border: 1px solid var(--gold-soft);
+  border-radius: var(--r-card) !important;
+  padding: 2.5rem 3rem !important;
+}
+.wcu-cert-card .wcu-cert-title { color: var(--white) !important; }
+.wcu-cert-card .wcu-cert-icon { color: var(--gold) !important; }
+.wcu-cert-card .wcu-cert-badge-title { color: var(--white) !important; }
+.wcu-cert-card .wcu-cert-badge-sub { color: rgba(233, 223, 196, 0.82) !important; }
+.wcu-cert-card .wcu-cert-divider { background: rgba(255, 255, 255, 0.16) !important; }
+.cert-banner-artwork {
+  position: absolute;
+  right: -25px;
+  bottom: -35px;
+  width: 240px;
+  opacity: 0.12;
+  pointer-events: none;
+}
+
+/* ---- Practitioner Showcase Track ---- */
+.team-section {
+  position: relative;
+  padding: 5.75rem 0 6.25rem;
+  background-color: var(--surface);
+  border-bottom: 1px solid var(--border);
+  overflow: hidden;
+}
+.team-header-center {
+  text-align: center;
+  max-width: 860px;
+  margin: 0 auto 3.25rem;
+  padding: 0 20px;
+}
+.team-header-center h2 {
+  font-size: clamp(2.25rem, 4.6vw, 3.25rem);
+  line-height: 1.12;
+  margin-bottom: 1.25rem;
+  color: var(--dark) !important;
+}
+.team-header-center h2 em { color: var(--primary); }
+.team-header-center p {
+  font-size: 1.03rem;
+  color: var(--body-text) !important;
+  margin-bottom: 2.15rem;
+  line-height: 1.7;
+}
+.full-width-track {
+  display: flex;
+  gap: 0.85rem;
+  padding: 0 2vw;
+  width: 100%;
+  max-width: 1640px;
+  margin: 0 auto;
+}
+.team-card-large {
+  display: block;
+  text-decoration: none;
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+  height: 396px;
+  border-radius: var(--r-card);
+  overflow: hidden;
+  border: 1px solid var(--border-strong);
+  transition: transform 0.35s var(--ease), border-color 0.35s var(--ease);
+  background: var(--surface-2);
+}
+.team-card-large:hover {
+  transform: translateY(-6px);
+  border-color: var(--gold);
+}
+.team-card-large img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  transition: transform 0.5s var(--ease);
+}
+.team-card-large:hover img { transform: scale(1.04); }
+.tc-info {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 3.75rem 0.75rem 1.25rem;
+  background: linear-gradient(to top, rgba(24, 46, 34, 0.96) 0%, rgba(24, 46, 34, 0.56) 55%, transparent 100%);
+  color: var(--white);
+  pointer-events: none;
+  text-align: center;
+}
+.tc-name {
+  display: block;
+  font-family: var(--font-h);
+  font-size: clamp(0.92rem, 1.12vw, 1.1rem);
+  margin-bottom: 0.2rem;
+}
+.tc-title {
+  display: block;
+  font-family: var(--font-b);
+  font-size: clamp(0.66rem, 0.8vw, 0.76rem);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #dceada;
+  font-weight: 600;
+}
+@media (max-width: 1240px) {
+  .full-width-track {
+    overflow-x: auto;
+    padding: 0.75rem 5vw 2rem;
+    scrollbar-width: none;
+    scroll-snap-type: x mandatory;
+  }
+  .full-width-track::-webkit-scrollbar { display: none; }
+  .team-card-large {
+    flex: 0 0 242px;
+    scroll-snap-align: start;
+  }
+}
+
+/* ---- Patient Reviews Section ---- */
+.hp-reviews-section {
+  padding: 5.5rem 0;
+  background: var(--canvas);
+  border-bottom: 1px solid var(--border);
+}
+.snap-track {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.25rem;
+  padding: 0.5rem 0 1.25rem;
+}
+@media (max-width: 1080px) {
+  .snap-track {
+    display: flex;
+    overflow-x: auto;
+    scrollbar-width: none;
+    scroll-snap-type: x mandatory;
+  }
+  .snap-track::-webkit-scrollbar { display: none; }
+  .snap-item {
+    flex: 0 0 305px;
+    scroll-snap-align: start;
+  }
+}
+.testi-card {
+  position: relative;
+  overflow: hidden;
+  background: var(--surface);
+  padding: 1.85rem;
+  border-radius: var(--r-card);
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform var(--dur) var(--ease), border-color var(--dur) var(--ease);
+}
+.testi-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--gold-soft);
+}
+.testi-stars {
+  color: var(--gold);
+  margin-bottom: 0.9rem;
+  letter-spacing: 2px;
+  font-size: 0.92rem;
+}
+.testi-quote {
+  font-style: italic;
+  color: var(--body-text);
+  margin-bottom: 1.4rem;
+  font-size: 0.93rem;
+  line-height: 1.66;
+}
+.testi-author {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  padding-top: 0.95rem;
+  border-top: 1px solid var(--border);
+}
+.testi-author img {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--gold-soft);
+}
+.testi-author-info strong { display: block; font-size: 0.92rem; color: var(--dark); }
+.testi-author-info span { font-size: 0.76rem; color: var(--muted-text); }
+
+/* ---- Homepage FAQ Section ---- */
+.hp-faq-section {
+  position: relative;
+  background: var(--surface);
+  padding: 5.5rem 0 6.75rem;
+  overflow: hidden;
+}
+.hp-faq-header {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 2.75rem;
+}
+.hp-faq-header h2 {
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  margin-bottom: 0.75rem;
+}
+.hp-faq-card-wrap {
+  max-width: 840px;
+  margin: 0 auto;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--r-card);
+  padding: 0.5rem 2.25rem;
+}
+@media (max-width: 640px) {
+  .hp-faq-card-wrap { padding: 0.4rem 1.25rem; }
+}
+.hp-faq-item { border-bottom: 1px solid var(--border); }
+.hp-faq-item:last-child { border-bottom: none; }
+.hp-faq-trigger {
+  width: 100%;
+  text-align: left;
+  padding: 1.35rem 0;
+  background: none;
+  border: none;
+  font-family: var(--font-b);
+  font-weight: 600;
+  font-size: 1.02rem;
+  color: var(--dark);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+.hp-faq-trigger:hover { color: var(--primary); }
+.hp-faq-trigger .fa-plus {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--dark-2);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.76rem;
+  flex-shrink: 0;
+  transition: transform 0.28s ease, background 0.28s ease, color 0.28s ease;
+}
+.hp-faq-body {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.32s ease;
+}
+.hp-faq-body-inner {
+  padding-bottom: 1.4rem;
+  color: var(--body-text);
+  line-height: 1.7;
+  font-size: 0.96rem;
+}
+.hp-faq-item.open .hp-faq-body { max-height: 500px; }
+.hp-faq-item.open .fa-plus {
+  transform: rotate(45deg);
+  background: var(--dark);
+  border-color: var(--dark);
+  color: #e9dfc4;
+}
+
+/* ---- New Patient 3-Step Free Consult Bridge ---- */
+.first-step-bridge {
+  margin-top: 2.25rem;
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--r-card);
+  padding: 2.25rem 2.5rem;
+}
+.fsb-top {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.75rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--border);
+}
+.fsb-top h3 {
+  font-size: clamp(1.45rem, 2.5vw, 1.85rem);
+  margin: 0.25rem 0 0;
+}
+.fsb-top h3 em { color: var(--primary); }
+.fsb-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.38rem 0.9rem;
+  border-radius: 999px;
+  background: var(--white);
+  border: 1px solid var(--gold-soft);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--dark);
+}
+.fsb-pill i { color: var(--gold); }
+
+.fsb-steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+@media (max-width: 860px) {
+  .first-step-bridge { padding: 1.75rem 1.35rem; }
+  .fsb-steps { grid-template-columns: 1fr; gap: 1.15rem; }
+}
+.fsb-step {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 0.85rem;
+  padding: 1.4rem 1.35rem;
+}
+.fsb-num {
+  display: inline-block;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--primary);
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 0.45rem;
+}
+.fsb-step h4 {
+  font-size: 1.12rem;
+  margin: 0 0 0.4rem;
+}
+.fsb-step p {
+  font-size: 0.89rem;
+  color: var(--body-text);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* ---- Google Rating Summary Pill ---- */
+.google-rating-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.45rem 1.1rem;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--gold-soft);
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--dark);
+  margin-bottom: 1rem;
+  font-variant-numeric: tabular-nums;
+}
+.google-rating-stars {
+  color: var(--gold);
+  letter-spacing: 1.5px;
+}
+
+/* ---- South Calgary Location & Parking Section ---- */
+.hp-location-section {
+  background: var(--canvas);
+  padding: 5.25rem 0;
+  border-top: 1px solid var(--border);
+}
+.hp-loc-card {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 2.5rem;
+  align-items: center;
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--r-card);
+  padding: 2.75rem 3rem;
+  position: relative;
+  overflow: hidden;
+}
+@media (max-width: 900px) {
+  .hp-loc-card {
+    grid-template-columns: 1fr;
+    padding: 2rem 1.5rem;
+    gap: 1.75rem;
+  }
+}
+.hp-loc-left h2 {
+  font-size: clamp(1.85rem, 3.2vw, 2.45rem);
+  margin: 0.35rem 0 0.85rem;
+  line-height: 1.16;
+}
+.hp-loc-left h2 em { color: var(--primary); }
+.hp-loc-desc {
+  font-size: 0.98rem;
+  color: var(--body-text);
+  line-height: 1.68;
+  margin: 0 0 1.5rem;
+}
+.hp-loc-meta-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.85rem;
+  margin-bottom: 1.65rem;
+}
+@media (max-width: 560px) {
+  .hp-loc-meta-grid { grid-template-columns: 1fr; }
+}
+.hp-loc-meta-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  padding: 0.85rem 1rem;
+}
+.hp-loc-meta-item i {
+  color: var(--primary);
+  font-size: 0.95rem;
+  margin-top: 0.18rem;
+}
+.hp-loc-meta-item strong {
+  display: block;
+  font-size: 0.86rem;
+  color: var(--dark);
+}
+.hp-loc-meta-item span {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--muted-text);
+  line-height: 1.45;
+}
+.hp-loc-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  flex-wrap: wrap;
+}
+
+.hp-loc-right {
+  background: var(--dark);
+  border: 1px solid var(--gold-soft);
+  border-radius: var(--r-card);
+  padding: 2.15rem 2rem;
+  color: var(--white);
+  position: relative;
+  z-index: 1;
+}
+.hp-loc-right h3 {
+  color: var(--white);
+  font-size: 1.35rem;
+  margin: 0 0 1rem;
+}
+.hp-hours-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.35rem;
+  font-variant-numeric: tabular-nums;
+}
+.hp-hours-list li {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.58rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  font-size: 0.88rem;
+  color: rgba(255, 255, 255, 0.88);
+}
+.hp-hours-list li:last-child { border-bottom: none; }
+.hp-hours-list li strong { color: #e9dfc4; font-weight: 600; }
+.hp-loc-areas {
+  font-size: 0.8rem;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.74);
+  margin: 0;
+}
+/* =========================================================
+   Clinical-Botanical Artwork & Ambient Depth Layer
+   ========================================================= */
+@keyframes gentleBotanicalFloat {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50%      { transform: translateY(-8px) rotate(1.2deg); }
+}
+@keyframes gentleBotanicalFloatFlip {
+  0%, 100% { transform: rotate(180deg) translateY(0px); }
+  50%      { transform: rotate(181.2deg) translateY(-8px); }
+}
+
+.hero-botanical {
+  opacity: 0.34 !important;
+}
+.hero-botanical--left {
+  animation: gentleBotanicalFloat 9s ease-in-out infinite;
+}
+.hero-botanical--right {
+  animation: gentleBotanicalFloatFlip 10s ease-in-out infinite;
+}
+
+/* Soft organic radial depth so white sections feel warm & dimensional */
+.condition-router {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 0% 15%, rgba(95, 125, 91, 0.07) 0%, transparent 48%),
+    radial-gradient(ellipse at 100% 90%, rgba(196, 164, 96, 0.09) 0%, transparent 48%),
+    var(--canvas) !important;
+}
+.hwnu-section {
+  background:
+    radial-gradient(ellipse at 95% 10%, rgba(95, 125, 91, 0.08) 0%, transparent 50%),
+    var(--canvas) !important;
+}
+.wcu-section {
+  background:
+    radial-gradient(ellipse at 8% 85%, rgba(95, 125, 91, 0.08) 0%, transparent 50%),
+    radial-gradient(ellipse at 92% 12%, rgba(196, 164, 96, 0.08) 0%, transparent 45%),
+    var(--canvas) !important;
+}
+.hp-reviews-section {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(95, 125, 91, 0.09) 0%, transparent 60%),
+    var(--canvas) !important;
+}
+
+/* Section Corner & Meridian Artwork Positioning */
+.sec-art-deco {
+  position: absolute;
+  pointer-events: none;
+  z-index: 0;
+}
+.cr-art-arch {
+  top: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 340px;
+  height: 340px;
+  opacity: 0.24;
+}
+.cr-art-sprig-right {
+  bottom: -24px;
+  right: -18px;
+  width: 240px;
+  opacity: 0.22;
+  transform: rotate(-12deg);
+}
+.cr-art-sprig-left {
+  top: 28px;
+  left: -24px;
+  width: 220px;
+  opacity: 0.18;
+  transform: scaleX(-1) rotate(-8deg);
+}
+.hwnu-meridian-wave {
+  bottom: 8px;
+  left: 0;
+  width: 100%;
+  height: 95px;
+  opacity: 0.55;
+}
+.accord-bg-artwork {
+  opacity: 0.16 !important;
+  width: 380px !important;
+}
+.wcu-bg-artwork {
+  opacity: 0.18 !important;
+  width: 350px !important;
+}
+.reviews-art-sprig {
+  top: 20px;
+  right: -20px;
+  width: 250px;
+  opacity: 0.2;
+}
+.faq-art-sprig {
+  bottom: -20px;
+  left: -18px;
+  width: 260px;
+  opacity: 0.2;
+}
+
+/* Interactive Card Watermarks — subtle bloom on hover */
+.card-leaf-watermark,
+.wcu-card-watermark {
+  opacity: 0.09 !important;
+  transition: transform 0.45s var(--ease), opacity 0.45s var(--ease);
+}
+.cr-card:hover .card-leaf-watermark,
+.wcu-item:hover .wcu-card-watermark,
+.hp-loc-card:hover .card-leaf-watermark {
+  opacity: 0.2 !important;
+  transform: scale(1.08) rotate(-4deg);
+}
+.intro-card-watermark {
+  opacity: 0.14 !important;
+}
+
+/* Bento Gallery Architectural Arch Accent on Focal Photo */
+@media (min-width: 768px) {
+  .bento-item:nth-child(1) {
+    border-radius: 1.125rem 5.5rem 1.125rem 1.125rem;
+    border-color: var(--gold-soft);
+  }
+}
+
+@media (max-width: 768px) {
+  .cr-art-sprig-left,
+  .reviews-art-sprig { display: none; }
+  .cr-art-sprig-right,
+  .faq-art-sprig { opacity: 0.12; width: 170px; }
+}

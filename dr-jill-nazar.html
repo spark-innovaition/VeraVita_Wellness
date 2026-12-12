@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
 <!-- Google Tag Manager -->
@@ -11,73 +11,64 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" type="image/png" href="images/Logo/favicon.png" />
-  
-  <!-- SEO UPGRADES: METADATA -->
-  <title>Naturopathic Doctor in Calgary - Dr. Jill Nazar | Best Naturopathic Specialist Near Me</title>
-  <meta name="description" content="Meet Dr. Jill Nazar, ND, Top-Rated naturopathic doctor and founder of VeraVita Naturopathic Clinic in Calgary. Specializing in root-cause, functional care. Book now." />
-  
+
+  <!-- SEO & SOCIAL METADATA -->
+  <title>Naturopathic Doctor in Calgary - Dr. Jill Nazar, ND | VeraVita Clinic</title>
+  <meta name="description" content="Meet Dr. Jill Nazar, ND — Founder, Clinical Director, and licensed Naturopathic Doctor at VeraVita Clinic in South Calgary. Former Pediatric MD specializing in functional lab testing, hormones, IV therapy, and root-cause family care." />
+  <link rel="canonical" href="https://www.veravitaclinic.com/dr-jill-nazar.html" />
+  <meta property="og:title" content="Dr. Jill Nazar, ND | Founder &amp; Naturopathic Doctor in Calgary" />
+  <meta property="og:description" content="Licensed Naturopathic Doctor and former Pediatric MD leading root-cause naturopathic medicine, functional lab diagnostics, and IV nutrient therapy in South Calgary." />
+  <meta property="og:image" content="https://www.veravitaclinic.com/images/Practitioner%20Main%20page/Dr.%20Jill%20Nazar,%20ND.webp" />
+  <meta property="og:type" content="profile" />
+
+  <!-- FONTS & MODULAR CORE STYLES -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
   <link rel="stylesheet" href="css/styles.css" />
 
-  <!-- PERFORMANCE UPGRADE 1: PRECONNECT & HERO IMAGE PRELOAD -->
-  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
+  <!-- PERFORMANCE: NON-RENDER-BLOCKING FONT AWESOME & PORTRAIT PRELOAD -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" /></noscript>
   <link rel="preload" as="image" href="images/Practitioner%20Main%20page/Dr.%20Jill%20Nazar,%20ND.webp" fetchpriority="high" />
 
-  <style>
-    /* INLINE TEXT LINKS (Clean bold green, underline on hover only) */
-    .text-link {
-      color: #2b5c43;
-      text-decoration: none;
-      font-weight: 600;
-      transition: color 0.3s ease, text-decoration 0.3s ease;
+  <!-- STRUCTURED DATA: PHYSICIAN SCHEMA -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Physician",
+    "name": "Dr. Jill Nazar, ND",
+    "jobTitle": "Founder & Naturopathic Doctor",
+    "url": "https://www.veravitaclinic.com/dr-jill-nazar.html",
+    "image": "https://www.veravitaclinic.com/images/Practitioner%20Main%20page/Dr.%20Jill%20Nazar,%20ND.webp",
+    "telephone": "+1-587-585-2524",
+    "medicalSpecialty": ["Naturopathic", "Pediatrics", "Endocrine"],
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Canadian College of Naturopathic Medicine"
+    },
+    "memberOf": [
+      { "@type": "Organization", "name": "College of Naturopathic Doctors of Alberta (CNDA)" },
+      { "@type": "Organization", "name": "Canadian Association of Naturopathic Doctors (CAND)" },
+      { "@type": "Organization", "name": "Alberta Association of Naturopathic Doctors (AAND)" }
+    ],
+    "worksFor": {
+      "@type": "MedicalClinic",
+      "name": "VeraVita Naturopathic Clinic",
+      "url": "https://www.veravitaclinic.com/",
+      "image": "https://www.veravitaclinic.com/images/Logo/logo.webp",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "14505 Bannister Road SE, Unit 104",
+        "addressLocality": "Calgary",
+        "addressRegion": "AB",
+        "postalCode": "T2X 3J3",
+        "addressCountry": "CA"
+      }
     }
-    .text-link:hover {
-      color: #1e3528;
-      text-decoration: underline;
-      text-decoration-thickness: 1.5px;
-      text-underline-offset: 3px;
-    }
-
-    /* ====================================================
-       STATIONARY PARALLAX ENGINE
-       ==================================================== */
-    .dr-jill-nazar .pd-detail-section,
-    .dr-jill-nazar .pd-booking-section {
-      background: transparent !important;
-      position: relative;
-      overflow: hidden;
-    }
-    .dr-jill-nazar .pd-services-section {
-      background: #fff !important;
-    }
-    .section-bg-parallax {
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100vh;
-      z-index: 0;
-      will-change: transform;
-      pointer-events: none;
-    }
-    /* Unique Assets for Dr. Nazar */
-    .pd-detail-section .section-bg-parallax {
-      background: linear-gradient(rgba(234,242,234,0.90), rgba(234,242,234,0.90)),
-        url('images/underlay%20pic%20desktop/underlay%20pic%2020.webp') center / cover no-repeat;
-    }
-    .pd-booking-section .section-bg-parallax {
-      background: linear-gradient(rgba(234,242,234,0.90), rgba(234,242,234,0.90)),
-        url('images/underlay%20pic%20desktop/underlay%20pic%2021.webp') center / cover no-repeat;
-    }
-    .pd-detail-section .container-medium,
-    .pd-booking-section .container-medium {
-      position: relative;
-      z-index: 1;
-    }
-  </style>
+  }
+  </script>
 </head>
 <body class="dr-jill-nazar">
 <!-- Google Tag Manager (noscript) -->
@@ -89,7 +80,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="container">
     <div class="navbar-inner">
       <a href="/" class="navbar-logo">
-        <img src="images/Logo/logo.png" alt="VeraVita" class="logo-img" width="203" height="90" onerror="this.style.display='none'; var nx=this.nextElementSibling; nx.style.display='flex'; nx.nextElementSibling.style.display='inline';" />
+        <img src="images/Logo/logo.webp" alt="VeraVita" class="logo-img" width="203" height="90" onerror="this.style.display='none'; var nx=this.nextElementSibling; nx.style.display='flex'; nx.nextElementSibling.style.display='inline';" />
         <div class="logo-icon" style="display:none;"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3C9.5 3 7 5 7 7.5c0 3.5 3.5 7 5 9.5 1.5-2.5 5-6 5-9.5C17 5 14.5 3 12 3Z" fill="#728C69"/></svg></div>
         <span class="logo-text" style="display:none;">VeraVita</span>
       </a>
@@ -100,12 +91,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div class="nav-dropdown-menu">
             <a href="/cat-naturopathic.html" class="nav-dd-item"><div class="nav-dd-icon"><i class="fa-solid fa-leaf"></i></div><div class="nav-dd-text"><strong>Naturopathic Medicine</strong><span>Lead: Dr. Jill Nazar, ND</span></div></a>
             <a href="/cat-iv-therapy.html" class="nav-dd-item"><div class="nav-dd-icon"><i class="fa-solid fa-droplet"></i></div><div class="nav-dd-text"><strong>Testing &amp; IV Therapy</strong><span>Lead: Dr. Jill Nazar, ND</span></div></a>
-            <a href="/cat-acupuncture.html" class="nav-dd-item"><div class="nav-dd-icon"><i class="fa-solid fa-hand-sparkles"></i></div><div class="nav-dd-text"><strong>Acupuncture &amp; TCM</strong><span>Leads: Dr. Viktoriia Taylor, DTCM & Joseph Wei</span></div></a>
-            <a href="/cat-massage-therapy.html" class="nav-dd-item"><div class="nav-dd-icon"><i class="fa-solid fa-hand-holding-heart"></i></div><div class="nav-dd-text"><strong>Massage Therapy</strong><span>Lead: Jean-Wilson Raymond, RMT</span></div></a>
-            <a href="/cat-osteopathy.html" class="nav-dd-item"><div class="nav-dd-icon"><i class="fa-solid fa-person-rays"></i></div><div class="nav-dd-text"><strong>Osteopathy</strong><span>Lead: Amy Lutz, MOMSc</span></div></a></div>
+            <a href="/cat-acupuncture.html" class="nav-dd-item"><div class="nav-dd-icon"><i class="fa-solid fa-hand-sparkles"></i></div><div class="nav-dd-text"><strong>Acupuncture &amp; TCM</strong><span>Leads: Dr. Taylor, Dr. Wei &amp; J. Chen</span></div></a>
+            <a href="/cat-massage-therapy.html" class="nav-dd-item"><div class="nav-dd-icon"><i class="fa-solid fa-hand-holding-heart"></i></div><div class="nav-dd-text"><strong>Massage Therapy (RMT)</strong><span>Leads: Jianing Chen &amp; Miranda Wolfe</span></div></a>
+            <a href="/cat-osteopathy.html" class="nav-dd-item"><div class="nav-dd-icon"><i class="fa-solid fa-person-rays"></i></div><div class="nav-dd-text"><strong>Osteopathy</strong><span>Leads: Amy Lutz &amp; Larissa Harper</span></div></a>
+          </div>
         </li>
         <li><a href="/about.html" class="nav-link">About</a></li>
         <li><a href="/practitioners.html" class="nav-link active">Practitioners</a></li>
+        <li><a href="/pricing.html" class="nav-link">Pricing</a></li>
         <li><a href="/contact.html" class="nav-link">Contact</a></li>
       </ul>
       <a href="https://veravitanaturopathicclinic.janeapp.com/" target="_blank" rel="noopener" class="btn-ihb btn-ihb--primary">
@@ -119,160 +112,348 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </nav>
 
 <main id="main-content">
+
+  <!-- BREADCRUMB & REGULATORY STATUS BAR -->
   <div class="pd-back">
-    <div class="container-medium">
+    <div class="container-medium pd-back-inner">
       <a href="/practitioners.html" class="pd-back-link">
         <i class="fa-solid fa-arrow-left"></i> Back to All Practitioners
       </a>
+      <span class="pd-reg-pill"><i class="fa-solid fa-shield-halved"></i> CNDA Regulated &middot; Accepting New Calgary &amp; Alberta Telehealth Patients</span>
     </div>
   </div>
 
+  <!-- SPLIT CLINICAL PROFILE HERO -->
   <section class="pd-hero">
+    <svg class="pd-hero-sprig" viewBox="0 0 240 360" aria-hidden="true"><use href="#art-eucalyptus-sprig"/></svg>
+
     <div class="container-medium">
       <div class="pd-hero-inner">
         <div class="pd-hero-content">
-          <span class="pd-label">Founder &amp; Expert Practitioner</span>
-          <h1 class="pd-name">Meet Dr. Jill Nazar<br /><em>Naturopathic Doctor in Calgary, AB</em></h1>
-          <p class="pd-specialty">Founder &amp; Naturopathic Doctor</p>
-          <p class="pd-short-bio">Dr. Jill Nazar, ND, is the founder and lead <a href="/cat-naturopathic.html" class="text-link">Naturopathic Doctor</a> at VeraVita in Calgary, specializing in chronic disease management, <a href="/service-lab-testing.html" class="text-link">functional lab testing</a>, and personalized <a href="/cat-iv-therapy.html" class="text-link">IV Nutrient Therapy</a>. Patients can book <a href="/service-naturopathic-care.html" class="text-link">Naturopathic Care</a>, <a href="/service-fatigue-treatment.html" class="text-link">Fatigue Treatment</a>, or <a href="/cat-iv-therapy.html" class="text-link">IV Therapy</a> directly with Dr. Nazar. Schedule your Calgary consultation today.</p>
+          <span class="pd-label"><i class="fa-solid fa-stethoscope"></i> Founder &amp; Clinical Director</span>
+          <h1 class="pd-name">Dr. Jill Nazar, ND<em>Naturopathic Doctor in Calgary, AB</em></h1>
+          <p class="pd-specialty">Naturopathic Medicine &middot; Functional Diagnostics &middot; IV Nutrient Therapy</p>
+          <p class="pd-short-bio">Dr. Jill Nazar, ND, is the founder and lead <a href="/cat-naturopathic.html" class="text-link">Naturopathic Doctor</a> at VeraVita in South Calgary, pairing over a decade of prior Pediatric Medical Doctor experience with modern <a href="/service-lab-testing.html" class="text-link">functional lab testing</a> and personalized <a href="/cat-iv-therapy.html" class="text-link">IV Nutrient Therapy</a> to uncover root causes of fatigue, hormonal imbalance, metabolic weight, and family health concerns.</p>
+
+          <div class="pd-quick-chips">
+            <span class="pd-quick-chip"><i class="fa-solid fa-comments"></i> Free 10&ndash;15 Min Meet &amp; Greet</span>
+            <span class="pd-quick-chip"><i class="fa-solid fa-video"></i> In-Clinic &amp; Alberta Telemedicine</span>
+            <span class="pd-quick-chip"><i class="fa-solid fa-file-shield"></i> Extended Health Insurance Eligible</span>
+          </div>
 
           <div class="pd-meta-grid">
             <div class="pd-meta-block">
-              <h4>Areas of Expertise</h4>
+              <h4>Areas of Clinical Focus</h4>
               <ul class="pd-expertise-list">
-                <li>Traditional Chinese Medicine &amp; Acupuncture</li>
-                <li>Botanical Medicine &amp; Homeopathy</li>
-                <li>IV Nutrient Therapy</li>
-                <li>Pediatric &amp; Family Health</li>
-                <li>Hormonal &amp; Endocrine Health</li>
-                <li>Skin &amp; Dermatological Conditions</li>
+                <li>Functional Lab Testing &amp; Root-Cause Diagnostics</li>
+                <li>IV Nutrient Therapy &amp; Vitamin Injections</li>
+                <li>Hormonal, Thyroid &amp; Endocrine Balance</li>
+                <li>Chronic Fatigue &amp; Metabolic Weight Care</li>
+                <li>Pediatric &amp; Family Naturopathic Medicine</li>
+                <li>Skin, Digestive &amp; Botanical Medicine</li>
               </ul>
             </div>
             <div class="pd-meta-block">
-              <h4>Credentials &amp; Education</h4>
+              <h4>Credentials &amp; Governance</h4>
               <ul class="pd-cred-list">
-                <li>ND — Canadian College of Naturopathic Medicine, Toronto</li>
-                <li>Former MD — Pediatrics &amp; Neonatology</li>
-                <li>Member, College of Naturopathic Doctors of Alberta (CNDA)</li>
+                <li>ND &mdash; Canadian College of Naturopathic Medicine (CCNM), Toronto</li>
+                <li>Former MD &mdash; Pediatrics &amp; Neonatology (10+ Yrs)</li>
+                <li>Registered Member, College of Naturopathic Doctors of Alberta (CNDA)</li>
                 <li>Member, Canadian Association of Naturopathic Doctors (CAND)</li>
                 <li>Member, Alberta Association of Naturopathic Doctors (AAND)</li>
               </ul>
             </div>
           </div>
 
-          <a href="https://veravitanaturopathicclinic.janeapp.com/locations/veravita-naturopathic-clinic/book#/staff_member/1" target="_blank" rel="noopener" class="btn-ihb btn-ihb--primary">
-            <span class="btn-ihb-blob"></span>
-            <span class="btn-ihb-default">Book with Dr. Nazar</span>
-            <span class="btn-ihb-reveal"><i class="fa-solid fa-arrow-right"></i> Book with Dr. Nazar</span>
-          </a>
+          <div class="pd-hero-actions">
+            <a href="https://veravitanaturopathicclinic.janeapp.com/locations/veravita-naturopathic-clinic/book#/staff_member/1" target="_blank" rel="noopener" class="btn-ihb btn-ihb--primary">
+              <span class="btn-ihb-blob"></span>
+              <span class="btn-ihb-default">Book with Dr. Nazar</span>
+              <span class="btn-ihb-reveal"><i class="fa-solid fa-arrow-right"></i> Book with Dr. Nazar</span>
+            </a>
+            <a href="#fees-and-insurance" class="btn btn-outline">View Consultation &amp; IV Fees</a>
+          </div>
         </div>
 
         <div class="pd-photo-wrap">
-          <img src="images/Practitioner%20Main%20page/Dr.%20Jill%20Nazar,%20ND.webp" alt="Dr. Jill Nazar, ND" class="pd-photo" fetchpriority="high" decoding="async" />
+          <img src="images/Practitioner%20Main%20page/Dr.%20Jill%20Nazar,%20ND.webp" alt="Dr. Jill Nazar, ND — Naturopathic Doctor in Calgary" class="pd-photo" width="520" height="650" fetchpriority="high" decoding="async" />
         </div>
       </div>
     </div>
   </section>
 
+  <!-- WHAT TO EXPECT IN YOUR FIRST VISIT -->
+  <section class="pd-expect-section">
+    <div class="container-medium">
+      <div class="pd-expect-head">
+        <div>
+          <span class="section-label">Before Your Appointment</span>
+          <h2>What to Expect at Your <em>First Visit</em></h2>
+        </div>
+        <p>Unhurried clinical time designed to map out your complete health picture before building a treatment plan.</p>
+      </div>
+
+      <div class="pd-expect-grid">
+        <article class="pd-expect-card">
+          <svg class="card-leaf-watermark" viewBox="0 0 100 100" aria-hidden="true"><use href="#art-veravita-leaf"/></svg>
+          <span class="pd-expect-step">Step 01 &middot; Preparation</span>
+          <h3>Bring Labs &amp; Current List</h3>
+          <p>Complete your digital Jane App intake ahead of time and bring any recent bloodwork, imaging, medications, or supplements so Dr. Nazar can review your baseline right away.</p>
+        </article>
+
+        <article class="pd-expect-card">
+          <svg class="card-leaf-watermark" viewBox="0 0 100 100" aria-hidden="true"><use href="#art-veravita-leaf"/></svg>
+          <span class="pd-expect-step">Step 02 &middot; 60&ndash;75 Min Intake</span>
+          <h3>Comprehensive Assessment</h3>
+          <p>Walk through your health history, energy, hormones, digestion, and sleep in an unhurried consultation &mdash; available in clinic on Bannister Rd SE or via Alberta Telemedicine.</p>
+        </article>
+
+        <article class="pd-expect-card">
+          <svg class="card-leaf-watermark" viewBox="0 0 100 100" aria-hidden="true"><use href="#art-veravita-leaf"/></svg>
+          <span class="pd-expect-step">Step 03 &middot; Action Plan</span>
+          <h3>Targeted Labs &amp; Next Steps</h3>
+          <p>Leave with a clear, realistic protocol covering nutrition, functional lab requisitions, botanical or IV options, and official CNDA receipts ready for extended health submission.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLINICAL BIOGRAPHY & APPROACH -->
   <section class="pd-detail-section">
     <div class="section-bg-parallax"></div>
     <div class="container-medium">
-      <div class="pd-detail-inner">
-        <h2>About Dr. Nazar</h2>
-        <p>Dr. Jill Nazar is a licensed naturopathic doctor and a graduate of the Canadian College of Naturopathic Medicine (CCNM) in Toronto, ON. She is dedicated to helping her patients take an active role in their health journey through personalised, integrative care. With a focus on whole-body wellness, Dr. Nazar blends modern science with traditional healing methods to support her patients in achieving long-term balance and vitality.</p>
-        <p>Before becoming a naturopathic doctor, Dr. Nazar spent over a decade practising as a Medical Doctor in Central Asia, specialising in Pediatrics and Neonatology. Her work centred on general health, nutrition-related conditions, and weight management. After immigrating to Canada, she expanded on her medical expertise by transitioning into naturopathic medicine — bringing the best of both disciplines to her patients at VeraVita.</p>
-        <p>During her clinical internship at the Robert Schad Naturopathic Clinic, she also worked with diverse patient populations at the Flemingdon Community Health Centre, gaining valuable experience treating a wide range of health concerns across all ages. She is a proud member of the College of Naturopathic Doctors of Alberta (CNDA), the Canadian Association of Naturopathic Doctors (CAND), and the Alberta Association of Naturopathic Doctors (AAND).</p>
+      <article class="pd-detail-card">
+        <svg class="card-leaf-watermark" viewBox="0 0 100 100" aria-hidden="true"><use href="#art-veravita-leaf"/></svg>
+        <span class="section-label">Clinical Background</span>
+        <h2>About <em>Dr. Jill Nazar, ND</em></h2>
+        <p>Dr. Jill Nazar is a licensed Naturopathic Doctor and graduate of the Canadian College of Naturopathic Medicine (CCNM) in Toronto, ON. She founded VeraVita Naturopathic Clinic in South Calgary to give patients unhurried, diagnostic-driven primary care that bridges modern medical science with restorative natural therapies.</p>
+        <p>Before becoming a Naturopathic Doctor in Canada, Dr. Nazar spent over a decade practising as a Medical Doctor in Central Asia, specializing in Pediatrics and Neonatology with a clinical focus on nutrition-related conditions, preventive family health, and metabolic weight management. That dual clinical foundation shapes every consultation &mdash; combining thorough differential assessment and objective lab data with individualized nutrition, botanical medicine, and IV micronutrient protocols.</p>
+        <p style="margin-bottom:0;">During her clinical internship at the Robert Schad Naturopathic Clinic and Flemingdon Community Health Centre, she treated diverse patient populations across every stage of life. Today, she practices in good standing with the College of Naturopathic Doctors of Alberta (CNDA), CAND, and AAND.</p>
 
-        <h3 class="pd-help-heading">What Dr. Nazar Can Help With:</h3>
-        <ul class="pd-help-list">
-          <li>Skin and dermatological conditions</li>
-          <li>Endocrine health and hormonal imbalances</li>
-          <li>Pediatric care — from infancy through adolescence</li>
-          <li>Diabetes management and blood sugar regulation</li>
-          <li>Digestive and gastrointestinal issues</li>
-          <li>Nutrition and sustainable weight support</li>
-          <li>Chronic fatigue and fibromyalgia</li>
-        </ul>
+        <div class="pd-clinical-columns">
+          <div class="pd-clinical-box">
+            <h3><i class="fa-solid fa-notes-medical"></i> Conditions Commonly Treated</h3>
+            <ul class="pd-help-list">
+              <li>Chronic fatigue, burnout, and fibromyalgia</li>
+              <li>Endocrine, thyroid, and hormonal imbalances</li>
+              <li>Vitality, preconception, and fertility support</li>
+              <li>Pediatric health &mdash; from infancy through adolescence</li>
+              <li>Metabolic weight management and blood sugar regulation</li>
+              <li>Digestive and gastrointestinal disorders</li>
+              <li>Skin and chronic dermatological conditions</li>
+            </ul>
+          </div>
 
-        <h3 class="pd-approach-heading">Her Approach:</h3>
-        <ul class="pd-approach-list">
-          <li>Comprehensive initial consultations covering the full health history</li>
-          <li>Traditional Chinese Medicine, Acupuncture, and Botanical Medicine</li>
-          <li>Homeopathy and clinical nutrition guidance</li>
-          <li>Intramuscular vitamin injections and IV Nutrient Therapy</li>
-          <li>Personalised treatment plans with clear, measurable milestones</li>
-          <li>Compassionate, education-first care — empowering each patient with knowledge</li>
-        </ul>
+          <div class="pd-clinical-box">
+            <h3><i class="fa-solid fa-microscope"></i> Her Clinical Approach</h3>
+            <ul class="pd-approach-list">
+              <li>Unhurried 60-to-75-minute initial consultations reviewing full health history</li>
+              <li>Functional and conventional bloodwork to replace guesswork with data</li>
+              <li>Lab-guided IV Nutrient Therapy, NAD+, and intramuscular vitamin injections</li>
+              <li>Evidence-informed clinical nutrition, botanical medicine, and acupuncture</li>
+              <li>Coordinated referrals with VeraVita&rsquo;s in-house RMT, TCM, and Osteopathy team</li>
+              <li>Realistic, education-first treatment plans with measurable follow-up milestones</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- DIRECT PRICING & INSURANCE TRANSPARENCY -->
+  <section class="pd-fees-section" id="fees-and-insurance">
+    <div class="container-medium">
+      <div class="pd-fees-wrap">
+        <div class="pd-fees-ledger">
+          <div class="pd-fees-ledger-hd">
+            <h2>Session Fees &amp; <em>Consultations</em></h2>
+            <span class="pd-fees-cad-tag">All Rates in CAD</span>
+          </div>
+          <ul class="pd-fee-list">
+            <li>
+              <div class="pd-fee-name">
+                <strong>Meet &amp; Greet Consultation</strong>
+                <span>10 min In-Clinic or 15 min Video &middot; Zero obligation</span>
+              </div>
+              <span class="pd-fee-amt is-free">Free</span>
+            </li>
+            <li>
+              <div class="pd-fee-name">
+                <strong>Naturopathic Initial Consultation / Telemedicine</strong>
+                <span>60 min ($220) or Extended 75 min ($250)</span>
+              </div>
+              <span class="pd-fee-amt">$220 &ndash; $250</span>
+            </li>
+            <li>
+              <div class="pd-fee-name">
+                <strong>Pediatric Naturopathic Consultation</strong>
+                <span>60 min &middot; Children under 12 years</span>
+              </div>
+              <span class="pd-fee-amt">$180.00</span>
+            </li>
+            <li>
+              <div class="pd-fee-name">
+                <strong>Naturopathic Follow-Up Visits</strong>
+                <span>15 min to 60 min based on clinical needs</span>
+              </div>
+              <span class="pd-fee-amt">$50 &ndash; $220</span>
+            </li>
+            <li>
+              <div class="pd-fee-name">
+                <strong>IV Nutrient Therapy &amp; Vitamin Injections</strong>
+                <span>Initial IV ($220) &middot; Drips ($140&ndash;$280) &middot; Shots ($45&ndash;$65)</span>
+              </div>
+              <span class="pd-fee-amt">$45 &ndash; $280</span>
+            </li>
+          </ul>
+          <div class="pd-fees-footer">
+            <span style="color:var(--muted-text);">Lab testing fees vary by panel and are reviewed upfront.</span>
+            <a href="/pricing.html#naturopathic" class="text-link">See Full Fee Guide <i class="fa-solid fa-arrow-right" style="font-size:0.8em;"></i></a>
+          </div>
+        </div>
+
+        <aside class="pd-insurance-card">
+          <svg class="svc-cta-card-art" viewBox="0 0 280 300" aria-hidden="true"><use href="#art-botanical-branch"/></svg>
+          <div style="position:relative;z-index:1;">
+            <div class="pd-insurance-icon"><i class="fa-solid fa-file-shield"></i></div>
+            <h3>Extended Health &amp; HSA Coverage</h3>
+            <p>Most Alberta extended health plans and Health Spending Accounts reimburse naturopathic visits with a CNDA-licensed doctor.</p>
+            <ul class="pd-insurance-list">
+              <li><i class="fa-solid fa-check"></i> Official CNDA registration receipts issued every visit</li>
+              <li><i class="fa-solid fa-check"></i> No family doctor referral required to book</li>
+              <li><i class="fa-solid fa-check"></i> Free parking &amp; elevator access on Bannister Rd SE</li>
+            </ul>
+          </div>
+          <a href="https://veravitanaturopathicclinic.janeapp.com/locations/veravita-naturopathic-clinic/book#/staff_member/1" target="_blank" rel="noopener" class="btn-ihb btn-ihb--primary" style="width:100%;justify-content:center;position:relative;z-index:1;">
+            <span class="btn-ihb-blob"></span>
+            <span class="btn-ihb-default">Book Free Meet &amp; Greet</span>
+            <span class="btn-ihb-reveal"><i class="fa-solid fa-arrow-right"></i> Book Free Meet &amp; Greet</span>
+          </a>
+        </aside>
       </div>
     </div>
   </section>
 
+  <!-- TAILORED SPECIALTY SERVICES (ALL WEBP) -->
   <section class="pd-services-section">
     <div class="container-medium">
       <div class="pd-services-header">
-        <span class="section-label">Related Services</span>
-        <h2>Dr. Nazar's<br /><em>Speciality Areas</em></h2>
+        <span class="section-label">Clinical Programs</span>
+        <h2>Dr. Nazar&rsquo;s<br /><em>Specialty Areas</em></h2>
       </div>
       <div class="pd-services-grid">
-        <a href="/service-naturopathic-care.html" class="pd-svc-card">
+        <a href="/cat-naturopathic.html" class="pd-svc-card">
           <div class="pd-svc-img-wrap">
-            <img src="images/Nathuropathy%20service/Hero%20section%2016-9.png" alt="Naturopathic Care" class="pd-svc-img" loading="lazy" decoding="async" />
+            <img src="images/Treatments/Nathuropathic%20care.webp" alt="Naturopathic Medicine in Calgary" class="pd-svc-img" width="600" height="400" loading="lazy" decoding="async" />
           </div>
           <div class="pd-svc-body">
-            <h3 class="pd-svc-title">Naturopathic Care</h3>
-            <p class="pd-svc-desc">Comprehensive assessments and evidence-informed therapies addressing root causes of chronic illness.</p>
+            <h3 class="pd-svc-title">Naturopathic Medicine</h3>
+            <p class="pd-svc-desc">Root-cause primary care for chronic fatigue, hormonal &amp; thyroid balance, metabolic weight, digestion, and fertility.</p>
           </div>
         </a>
-        <a href="/service-iv-therapy.html" class="pd-svc-card">
+        <a href="/cat-iv-therapy.html" class="pd-svc-card">
           <div class="pd-svc-img-wrap">
-            <img src="images/IV%20Therapy/IV%20therapy%2016-9.png" alt="IV Therapy" class="pd-svc-img" loading="lazy" decoding="async" />
+            <img src="images/Treatments/IV%20therapy.webp" alt="IV Nutrient Therapy in South Calgary" class="pd-svc-img" width="600" height="400" loading="lazy" decoding="async" />
           </div>
           <div class="pd-svc-body">
-            <h3 class="pd-svc-title">IV Nutrient Therapy</h3>
-            <p class="pd-svc-desc">Targeted vitamin and mineral infusions to rapidly restore systemic energy and cellular function.</p>
+            <h3 class="pd-svc-title">Functional Labs &amp; IV Therapy</h3>
+            <p class="pd-svc-desc">Objective diagnostic panels paired with custom multivitamin drips, NAD+ infusions, glutathione, and B12/D3 injections.</p>
           </div>
         </a>
-        <a href="/service-fatigue-treatment.html" class="pd-svc-card">
+        <a href="/service-pediatric-care.html" class="pd-svc-card">
           <div class="pd-svc-img-wrap">
-            <img src="images/Fatigue%20service/fatigue%2016-9.png" alt="Fatigue Treatment" class="pd-svc-img" loading="lazy" decoding="async" />
+            <img src="images/Home%20page%20-%20marquee/pexels-rdne-8312830.webp" alt="Pediatric and Family Naturopathic Care in Calgary" class="pd-svc-img" width="600" height="400" loading="lazy" decoding="async" />
           </div>
           <div class="pd-svc-body">
-            <h3 class="pd-svc-title">Fatigue Treatment</h3>
-            <p class="pd-svc-desc">In-depth clinical evaluation to uncover the hormonal imbalances driving persistent low energy.</p>
+            <h3 class="pd-svc-title">Pediatric &amp; Family Care</h3>
+            <p class="pd-svc-desc">Gentle, evidence-informed naturopathic support for infants, children, and adolescents backed by 10+ years of pediatric MD experience.</p>
           </div>
         </a>
       </div>
     </div>
   </section>
 
+  <!-- WORKS COLLABORATIVELY WITH -->
+  <section class="pd-collab-section">
+    <div class="container-medium">
+      <div class="pd-collab-head">
+        <div>
+          <span class="section-label">Multidisciplinary Care Under One Roof</span>
+          <h2>Works Collaboratively <em>With</em></h2>
+        </div>
+        <a href="/practitioners.html" class="text-link">Meet All 7 Clinicians <i class="fa-solid fa-arrow-right" style="font-size:0.8em;"></i></a>
+      </div>
+
+      <div class="pd-collab-grid">
+        <a href="/dr-viktoriia-taylor.html" class="pd-collab-card">
+          <div class="pd-collab-top">
+            <img src="images/Practitioner%20Main%20page/Dr.%20Viktoriia%20Taylor,%20DTCM.webp" alt="Dr. Viktoriia Taylor, DTCM" class="pd-collab-avatar" width="60" height="60" loading="lazy" decoding="async" onerror="this.src='images/placeholder-practitioner.webp'" />
+            <div>
+              <strong>Dr. Viktoriia Taylor, DTCM</strong>
+              <span>Acupuncture &amp; TCM</span>
+            </div>
+          </div>
+          <p>Frequently paired for fertility optimization, hormonal stress regulation, migraines, and needleless pediatric acupressure.</p>
+          <span class="pd-collab-link">View Profile <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+        <a href="/miranda-wolfe.html" class="pd-collab-card">
+          <div class="pd-collab-top">
+            <img src="images/Practitioner%20Main%20page/MIRANDA%20WOLFE.webp" alt="Miranda Wolfe, RMT" class="pd-collab-avatar" width="60" height="60" loading="lazy" decoding="async" onerror="this.src='images/placeholder-practitioner.webp'" />
+            <div>
+              <strong>Miranda Wolfe, RMT</strong>
+              <span>2,200-Hour Massage Therapy</span>
+            </div>
+          </div>
+          <p>Coordinated for manual lymphatic drainage, myofascial release, TMJ tension, and prenatal or postpartum physical recovery.</p>
+          <span class="pd-collab-link">View Profile <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+        <a href="/amy-lutz.html" class="pd-collab-card">
+          <div class="pd-collab-top">
+            <img src="images/Practitioner%20Main%20page/Amy%20lutz%20Main%20page.webp" alt="Amy Lutz, MOMSc" class="pd-collab-avatar" width="60" height="60" loading="lazy" decoding="async" onerror="this.src='images/placeholder-practitioner.webp'" />
+            <div>
+              <strong>Amy Lutz, MOMSc</strong>
+              <span>Manual Osteopathy</span>
+            </div>
+          </div>
+          <p>Integrates gentle structural alignment and pediatric osteopathy alongside Dr. Nazar&rsquo;s nutritional and systemic care plans.</p>
+          <span class="pd-collab-link">View Profile <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- JANE APP BOOKING SECTION -->
   <section class="pd-booking-section">
     <div class="section-bg-parallax"></div>
     <div class="container-medium">
       <div class="pd-booking-inner">
         <div>
-          <span class="section-label">Book a Visit</span>
-          <h2 class="pd-booking-heading">Ready to Book<br /><em>Your Appointment?</em></h2>
-          <p class="pd-booking-sub">We use Jane App for seamless online booking — choose your preferred time, service, and practitioner in just a few clicks.</p>
+          <span class="section-label">Schedule Online</span>
+          <h2 class="pd-booking-heading">Ready to Book with<br /><em>Dr. Jill Nazar, ND?</em></h2>
+          <p class="pd-booking-sub">Book an Initial Naturopathic Consultation, IV infusion, Telemedicine visit, or complimentary 10&ndash;15 minute Meet &amp; Greet online in seconds.</p>
           <ul class="pd-booking-perks">
-            <li><i class="fa-solid fa-circle-check"></i> Real-time availability</li>
-            <li><i class="fa-solid fa-circle-check"></i> Instant confirmation</li>
-            <li><i class="fa-solid fa-circle-check"></i> Easy rescheduling &amp; reminders</li>
+            <li><i class="fa-solid fa-circle-check"></i> Real-time calendar availability on Jane App</li>
+            <li><i class="fa-solid fa-circle-check"></i> Free 10&ndash;15 min Meet &amp; Greet option (in-clinic or video)</li>
+            <li><i class="fa-solid fa-circle-check"></i> Official CNDA receipts for extended health insurance</li>
           </ul>
         </div>
         <div class="pd-jane-card">
-          <div class="pd-jane-icon"><i class="fa-solid fa-calendar-check"></i></div>
+          <div class="pd-jane-icon"><i class="fa-regular fa-calendar-check"></i></div>
           <h3 class="pd-jane-title">Book with Dr. Nazar</h3>
-          <p class="pd-jane-desc">Select your service, date, and time directly through our secure booking portal.</p>
+          <p class="pd-jane-desc">Choose your consultation type, date, and time directly through our secure South Calgary booking portal.</p>
           <a href="https://veravitanaturopathicclinic.janeapp.com/locations/veravita-naturopathic-clinic/book#/staff_member/1" target="_blank" rel="noopener" class="btn-ihb btn-ihb--primary pd-jane-btn">
             <span class="btn-ihb-blob"></span>
-            <span class="btn-ihb-default">Open Booking Portal</span>
-            <span class="btn-ihb-reveal"><i class="fa-solid fa-arrow-right"></i> Open Booking Portal</span>
+            <span class="btn-ihb-default">Open Jane App Portal</span>
+            <span class="btn-ihb-reveal"><i class="fa-solid fa-arrow-right"></i> Open Jane App Portal</span>
           </a>
-          <p class="pd-jane-note"><i class="fa-solid fa-lock"></i> Secure &nbsp;&middot;&nbsp; Powered by Jane App</p>
+          <p class="pd-jane-note"><i class="fa-solid fa-lock"></i> Secure &nbsp;&middot;&nbsp; Unit 104 &ndash; 14505 Bannister Rd SE</p>
         </div>
       </div>
     </div>
   </section>
+
 </main>
 
 <footer class="sf-footer">
@@ -282,7 +463,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="sf-top">
         <div class="sf-brand">
           <a href="/" class="sf-logo">
-            <img src="images/Logo/logo.png" alt="VeraVita" class="sf-logo-img" width="203" height="90" loading="lazy" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <img src="images/Logo/logo.webp" alt="VeraVita" class="sf-logo-img" width="203" height="90" loading="lazy" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
             <div class="sf-logo-fallback" style="display:none;"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3C9.5 3 7 5 7 7.5c0 3.5 3.5 7 5 9.5 1.5-2.5 5-6 5-9.5C17 5 14.5 3 12 3Z" fill="#728C69"/></svg><span>VeraVita</span></div>
           </a>
           <p class="sf-desc">Naturopathic Medicine in Calgary. Committed to helping you achieve lasting wellness through personalised, evidence-based care.</p>
@@ -316,7 +497,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <ul class="sf-links">
             <li><i class="fa-solid fa-phone sf-contact-icon"></i> <a href="tel:+15875852524">(587) 585-2524</a></li>
             <li><i class="fa-solid fa-envelope sf-contact-icon"></i> <a href="mailto:vnc@veravitaclinic.com">vnc@veravitaclinic.com</a></li>
-            <li><a href="https://www.google.com/maps/place/300,+14505+Bannister+Rd+SE+%23104,+Calgary,+AB+T2X+3J3/@50.9239402,-114.0734248,17z/data=!3m1!4b1!4m5!3m4!1s0x5371769bac7c5303:0xcc7e7b5f0db6e853!8m2!3d50.9239368!4d-114.0708499?entry=ttu&g_ep=EgoyMDI2MDQwNS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:none;"><i class="fa-solid fa-location-dot sf-contact-icon"></i> Unit 104 – 14505 Bannister Road SE<br />    Calgary, AB T2X 3J3</a></li>
+            <li><a href="https://www.google.com/maps/place/300,+14505+Bannister+Rd+SE+%23104,+Calgary,+AB+T2X+3J3/@50.9239402,-114.0734248,17z/" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:none;"><i class="fa-solid fa-location-dot sf-contact-icon"></i> Unit 104 &ndash; 14505 Bannister Road SE<br />    Calgary, AB T2X 3J3</a></li>
           </ul>
           <h3 class="sf-col-title" style="margin-top:1.5rem">Legal</h3>
           <ul class="sf-links">
@@ -343,22 +524,22 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 document.addEventListener('DOMContentLoaded', function () {
   if (typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined') return;
   gsap.registerPlugin(ScrollTrigger);
-  
-  let mm = gsap.matchMedia();
-  mm.add("(min-width: 861px)", () => {
+
+  var mm = gsap.matchMedia();
+  mm.add('(min-width: 861px)', function () {
     document.querySelectorAll('.pd-detail-section, .pd-booking-section').forEach(function (section) {
       var bg = section.querySelector('.section-bg-parallax');
       if (!bg) return;
       gsap.fromTo(bg,
-        { y: -60 },
+        { y: -50 },
         {
-          y: 60,
+          y: 50,
           ease: 'none',
           scrollTrigger: {
             trigger: section,
             start: 'top bottom',
             end: 'bottom top',
-            scrub: 1, // Reduced scrub weight for CPU efficiency
+            scrub: 1,
             invalidateOnRefresh: true
           }
         }

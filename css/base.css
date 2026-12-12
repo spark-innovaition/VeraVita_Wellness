@@ -1,0 +1,81 @@
+﻿/* =========================================================
+   VeraVita Clinic — Base & Modern Clinical Design Tokens
+   ========================================================= */
+:root {
+  --dark:         #182E22;
+  --dark-2:       #264434;
+  --primary:      #5F7D5B;
+  --primary-dark: #4B6648;
+  --gold:         #C4A460;
+  --gold-soft:    rgba(196, 164, 96, 0.35);
+
+  --canvas:       #FFFFFF;
+  --surface:      #F5F8F6;
+  --surface-2:    #EDF3EE;
+  --border:       rgba(24, 46, 34, 0.12);
+  --border-strong:rgba(24, 46, 34, 0.22);
+
+  --body-text:    #3B4940;
+  --muted-text:   #5B6C61;
+  --white:        #FFFFFF;
+
+  --font-h:       'Libre Caslon Text', Georgia, serif;
+  --font-b:       'DM Sans', Arial, sans-serif;
+
+  --max-w:        1400px;
+  --mid-w:        1180px;
+  --inn-w:        960px;
+  --gap:          1.875rem;
+
+  --r-btn:        999px;
+  --r-sm:         0.5rem;
+  --r-card:       1.125rem;
+  --ease:         cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --dur:          0.28s;
+}
+
+body {
+  font-family: var(--font-b);
+  color: var(--body-text);
+  background-color: var(--canvas);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-h);
+  color: var(--dark);
+  letter-spacing: -0.02em;
+}
+
+/* Crisp alignment for clinical fees, durations & phone numbers */
+.price-table, .ptab-item-price, .pd-treatment-price, .td-price, .td-dur {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-link {
+  color: var(--dark-2);
+  font-weight: 600;
+  text-decoration: none;
+  transition: color var(--dur) var(--ease);
+}
+.text-link:hover {
+  color: var(--dark);
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+}
+
+/* Refined Clinical Primary Buttons */
+.btn-primary,
+.btn-ihb--primary {
+  background: var(--dark) !important;
+  border-color: var(--dark) !important;
+  color: var(--white) !important;
+  box-shadow: none !important;
+  transition: background var(--dur) var(--ease), border-color var(--dur) var(--ease), transform 0.15s ease !important;
+}
+.btn-primary:hover,
+.btn-ihb--primary:hover {
+  background: var(--primary) !important;
+  border-color: var(--primary) !important;
+}
