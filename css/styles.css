@@ -221,3 +221,22 @@
     padding: 6.5rem 0 3.5rem !important;
   }
 }
+/* Exact Fix: Anchor .prac-discipline-pill to bottom-left so it never overlaps faces */
+.prac-img-stage .prac-discipline-pill {
+  top: auto !important;
+  bottom: 0.85rem !important;
+  left: 0.85rem !important;
+  right: auto !important;
+  z-index: 3 !important;
+  box-shadow: 0 4px 14px rgba(24, 43, 33, 0.18) !important;
+}
+
+.prac-img-stage img {
+  object-position: center 12% !important;
+}
+/* 6-card responsive grid for About page .tmd-bottom (8-practitioner roster) */
+@media (min-width: 1100px) {
+  .tmd-bottom {
+    grid-template-columns: repeat(3, 1fr) !important;
+  }
+}

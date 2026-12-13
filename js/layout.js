@@ -1,5 +1,5 @@
-/* ============================================
-   VeraVita Clinic â€” Global Layout Injection
+﻿/* ============================================
+   VeraVita Clinic — Global Layout Injection
    Botanical SVGs, Navbar, Footer, Team Sync, Mobile Bar
    ============================================ */
 
@@ -24,7 +24,7 @@ function injectBotanicalSvgDefs() {
           <circle cx="168" cy="142" r="2.5" fill="#728C69"/>
           <circle cx="244" cy="48" r="3" fill="#C9A962"/>
         </g>
-                <g id="art-veravita-leaf" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <g id="art-veravita-leaf" fill="none" stroke-linecap="round" stroke-linejoin="round">
           <path d="M34 92 C 36 58, 56 26, 88 10 C 84 46, 66 74, 34 92 Z" stroke="#5F7D5B" stroke-width="2.2" fill="rgba(95,125,91,0.15)"/>
           <path d="M34 92 C 52 64, 68 38, 84 14" stroke="#C4A460" stroke-width="1.6"/>
           <path d="M28 92 C 14 72, 14 48, 26 32 C 36 50, 36 72, 28 92 Z" stroke="#C4A460" stroke-width="2" fill="rgba(196,164,96,0.15)"/>
@@ -70,7 +70,8 @@ function injectNavbar() {
   const isHome = currentPath === '/' || currentPath.endsWith('index.html');
   const isPractitionerPage =
     currentPath.includes('practitioners') ||
-    document.querySelector('.pd-hero') !== null;
+    document.querySelector('.pd-hero') !== null ||
+    document.querySelector('.pd-reg-pill') !== null;
 
   navbarElement.innerHTML = `
     <div class="nav-topbar">
@@ -115,11 +116,11 @@ function injectNavbar() {
 
                 <a href="/cat-naturopathic.html" class="nav-dd-item">
                   <div class="nav-dd-icon"><i class="fa-solid fa-leaf"></i></div>
-                  <div class="nav-dd-text"><strong>Naturopathic Medicine</strong><span>Lead: Dr. Jill Nazar, ND</span></div>
+                  <div class="nav-dd-text"><strong>Naturopathic Medicine</strong><span>Leads: Dr. Jill Nazar &amp; Dr. Roksana Nor</span></div>
                 </a>
                 <a href="/cat-iv-therapy.html" class="nav-dd-item">
                   <div class="nav-dd-icon"><i class="fa-solid fa-droplet"></i></div>
-                  <div class="nav-dd-text"><strong>Testing &amp; IV Therapy</strong><span>Lead: Dr. Jill Nazar, ND</span></div>
+                  <div class="nav-dd-text"><strong>Testing &amp; IV Therapy</strong><span>Leads: Dr. Jill Nazar &amp; Dr. Roksana Nor</span></div>
                 </a>
                 <a href="/cat-acupuncture.html" class="nav-dd-item">
                   <div class="nav-dd-icon"><i class="fa-solid fa-hand-sparkles"></i></div>
@@ -314,7 +315,7 @@ function syncPractitionerGrids() {
     }
 
     const bottomPractitioners = VERAVITA_PRACTITIONERS.slice(2);
-    tmdBottom.style.gridTemplateColumns = `repeat(${Math.min(bottomPractitioners.length, 5)}, 1fr)`;
+    tmdBottom.style.removeProperty('grid-template-columns');
     tmdBottom.innerHTML = bottomPractitioners.map(renderAboutCard).join('');
   }
 
@@ -389,6 +390,36 @@ function injectMobileStickyCTA() {
         font-size: 0.9375rem;
         text-decoration: none;
       }
+
+      /* Fix Footer CTA Strip mobile layout (.sf-cta-strip) */
+      .sf-cta-strip {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        text-align: center !important;
+        padding: 1.85rem 1.35rem !important;
+        gap: 1.25rem !important;
+      }
+      .sf-cta-strip-text {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        text-align: center !important;
+        gap: 0.85rem !important;
+        width: 100% !important;
+      }
+      .sf-cta-strip-actions {
+        display: flex !important;
+        flex-direction: column !important;
+        width: 100% !important;
+        gap: 0.7rem !important;
+      }
+      .sf-cta-strip-actions a {
+        width: 100% !important;
+        justify-content: center !important;
+        text-align: center !important;
+        box-sizing: border-box !important;
+      }
     }
   `;
   document.head.appendChild(styleEl);
@@ -396,11 +427,18 @@ function injectMobileStickyCTA() {
   let bookHref = VERAVITA_CLINIC.bookingUrl;
   let bookLabel = 'Book an Appointment';
 
-  const pdHeroJaneBtn = document.querySelector('.pd-hero a[href*="janeapp.com"]');
-  if (pdHeroJaneBtn) {
-    bookHref = pdHeroJaneBtn.href;
-    const defaultSpan = pdHeroJaneBtn.querySelector('.btn-ihb-default');
-    const txt = (defaultSpan ? defaultSpan.textContent : pdHeroJaneBtn.textContent).trim();
+  const isIndividualPracPage =
+    document.querySelector('.pd-hero') !== null ||
+    document.querySelector('.pd-reg-pill') !== null;
+
+  const heroJaneBtn = isIndividualPracPage
+    ? document.querySelector('.pd-hero a[href*="janeapp.com"], .svc-detail-hero a[href*="janeapp.com"]')
+    : null;
+
+  if (heroJaneBtn) {
+    bookHref = heroJaneBtn.href;
+    const defaultSpan = heroJaneBtn.querySelector('.btn-ihb-default');
+    const txt = (defaultSpan ? defaultSpan.textContent : heroJaneBtn.textContent).trim();
     if (txt) bookLabel = txt;
   }
 
