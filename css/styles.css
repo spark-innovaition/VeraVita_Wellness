@@ -495,3 +495,22 @@ body[class*="svc-"] img[src*="roksana"]:hover {
   }
 }
 /* === END SUB-SERVICE COLOR, DEPTH & ANIMATIONS === */
+
+/* === SITE-WIDE DARK CTA BANNER BOOK BUTTON FIX === */
+.svc-cta-btns .btn-ihb--primary {
+  background-color: #728C69 !important;
+  color: #FFFFFF !important;
+  border: 1px solid rgba(255, 255, 255, 0.25) !important;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18) !important;
+}
+
+.svc-cta-btns .btn-ihb--primary .btn-ihb-blob {
+  background-color: #84A07B !important;
+}
+
+.svc-cta-btns .btn-ihb--primary:hover {
+  background-color: #84A07B !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.24) !important;
+}
+/* === END SITE-WIDE DARK CTA BANNER BOOK BUTTON FIX === */
