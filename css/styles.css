@@ -514,3 +514,186 @@ body[class*="svc-"] img[src*="roksana"]:hover {
   box-shadow: 0 10px 22px rgba(0, 0, 0, 0.24) !important;
 }
 /* === END SITE-WIDE DARK CTA BANNER BOOK BUTTON FIX === */
+
+/* === MOBILE SUB-SERVICE FIXES: PRACTITIONER CARD & HERO IMAGE === */
+@media (max-width: 768px) {
+  /* 1. Restructure practitioner card into a clean vertical centered stack */
+  body[class*="svc-"] .svc-practitioner-card,
+  body[class*="svc-"] .practitioner-card,
+  body[class*="svc-"] [class*="practitioner-card"] {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center !important;
+    gap: 1.25rem !important;
+    padding: 2rem 1.25rem !important;
+  }
+
+  body[class*="svc-"] .svc-practitioner-card img,
+  body[class*="svc-"] .practitioner-card img,
+  body[class*="svc-"] [class*="practitioner-card"] img {
+    width: 120px !important;
+    height: 120px !important;
+    min-width: 120px !important;
+    border-radius: 50% !important;
+    object-fit: cover !important;
+    object-position: center top !important;
+    margin: 0 auto !important;
+  }
+
+  body[class*="svc-"] .svc-practitioner-info,
+  body[class*="svc-"] .practitioner-info,
+  body[class*="svc-"] [class*="practitioner-card"] > div {
+    width: 100% !important;
+    max-width: 100% !important;
+    text-align: center !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+  }
+
+  body[class*="svc-"] [class*="practitioner-card"] a,
+  body[class*="svc-"] [class*="practitioner-card"] .btn,
+  body[class*="svc-"] [class*="practitioner-card"] .btn-ihb {
+    width: 100% !important;
+    justify-content: center !important;
+    text-align: center !important;
+  }
+
+  /* 2. Remove the tall empty bottom inside the hero image card on mobile */
+  body[class*="svc-"] .svc-hero-media,
+  body[class*="svc-"] .svc-hero-img,
+  body[class*="svc-"] main > section:first-of-type .hero-media,
+  body[class*="svc-"] main > section:first-of-type [class*="hero-img"],
+  body[class*="svc-"] main > section:first-of-type [class*="hero-media"] {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    aspect-ratio: auto !important;
+    padding: 0 !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    overflow: visible !important;
+    display: block !important;
+  }
+
+  body[class*="svc-"] .svc-hero-media img,
+  body[class*="svc-"] .svc-hero-img img,
+  body[class*="svc-"] main > section:first-of-type img {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    aspect-ratio: auto !important;
+    object-fit: contain !important;
+    max-height: none !important;
+    object-position: center center !important;
+    border-radius: 16px !important;
+    box-shadow: 0 12px 28px -12px rgba(26, 46, 30, 0.2) !important;
+    display: block !important;
+  }
+}
+/* === END MOBILE SUB-SERVICE FIXES === */
+
+/* === MOBILE SUB-SERVICE LEAD PRACTITIONER CARD REDESIGN === */
+@media (max-width: 768px) {
+  .svc-lead-card {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    text-align: center !important;
+    gap: 1rem !important;
+    padding: 1.5rem 1.25rem !important;
+    height: auto !important;
+    min-height: 0 !important;
+  }
+
+  .svc-lead-left {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    text-align: center !important;
+    gap: 0.65rem !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    flex: 0 0 auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .svc-lead-avatar {
+    width: 104px !important;
+    height: 104px !important;
+    min-width: 104px !important;
+    border-radius: 50% !important;
+    object-fit: cover !important;
+    object-position: center top !important;
+    margin: 0 auto !important;
+  }
+
+  .svc-lead-left > div {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    flex: 0 0 auto !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* Center multi-line role label cleanly without the misaligned side dot */
+  .svc-lead-left .section-label {
+    display: block !important;
+    width: 100% !important;
+    text-align: center !important;
+    margin: 0 auto 0.2rem !important;
+    padding: 0 !important;
+  }
+
+  .svc-lead-left .section-label::before,
+  .svc-lead-left .section-label::after {
+    display: none !important;
+    content: none !important;
+  }
+
+  .svc-lead-left h3 {
+    margin: 0.1rem 0 0.35rem !important;
+    text-align: center !important;
+  }
+
+  .svc-lead-left p {
+    max-width: 100% !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
+    text-align: center !important;
+    line-height: 1.5 !important;
+  }
+
+  .svc-lead-actions {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 0.6rem !important;
+    width: 100% !important;
+    max-width: 280px !important;
+    flex: 0 0 auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .svc-lead-actions .btn,
+  .svc-lead-actions .btn-ihb {
+    width: 100% !important;
+    justify-content: center !important;
+    text-align: center !important;
+  }
+}
+/* === END MOBILE SUB-SERVICE LEAD PRACTITIONER CARD REDESIGN === */
