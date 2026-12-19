@@ -20,7 +20,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <link rel="canonical" href="https://www.veravitaclinic.com/cat-naturopathic.html" />
   <meta property="og:title" content="Naturopathic Medicine &amp; BHRT in Calgary | VeraVita Naturopathic Clinic" />
   <meta property="og:description" content="Root-cause naturopathic care, Bioidentical HRT, GLP-1 consultations, functional lab testing, fertility support, and pediatric care in South Calgary." />
-  <meta property="og:image" content="https://www.veravitaclinic.com/images/Service%20Hero%20secion%20images/Nathuropathy%2016-9.webp" />
+  <meta property="og:image" content="https://www.veravitaclinic.com/images/Clinic/dr-jill-nazar-consultation-calgary.webp" />
   <meta property="og:type" content="website" />
 
   <!-- FONTS & MODULAR CORE STYLES -->
@@ -38,6 +38,79 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <link rel="preload" as="image" href="images/Service%20Hero%20secion%20images/Nathuropathy%2016-9.webp" media="(min-width: 769px)" fetchpriority="high" />
   <link rel="preload" as="image" href="images/Service%20Hero%20secion%20images/Nathuropathy%209-16.webp" media="(max-width: 768px)" fetchpriority="high" />
 
+  <!-- NATUROPATHIC SUITE SHOWCASE SCOPED STYLES -->
+  <style>
+    .nd-suite-showcase {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.35rem;
+      margin: 2.5rem auto 0;
+    }
+    .nd-suite-card {
+      background: #FFFFFF;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid rgba(114, 140, 105, 0.16);
+      box-shadow: 0 10px 28px rgba(26, 43, 32, 0.05);
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.35s ease, box-shadow 0.35s ease;
+    }
+    .nd-suite-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 34px rgba(26, 43, 32, 0.1);
+    }
+    .nd-suite-media {
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background: #EDEAE3;
+    }
+    .nd-suite-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.55s ease;
+    }
+    .nd-suite-media img.img-consult-focus {
+      object-position: center 22%;
+    }
+    .nd-suite-card:hover .nd-suite-media img {
+      transform: scale(1.04);
+    }
+    .nd-suite-caption {
+      padding: 1rem 1.2rem 1.15rem;
+    }
+    .nd-suite-tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #728C69;
+      margin-bottom: 0.2rem;
+    }
+    .nd-suite-caption h3 {
+      font-family: 'Libre Caslon Text', serif;
+      font-size: 1.04rem;
+      color: #1F2E23;
+      margin: 0 0 0.25rem;
+    }
+    .nd-suite-caption p {
+      font-size: 0.87rem;
+      color: #5A675D;
+      line-height: 1.5;
+      margin: 0;
+    }
+    @media (max-width: 960px) {
+      .nd-suite-showcase {
+        grid-template-columns: 1fr;
+        gap: 1.1rem;
+      }
+    }
+  </style>
+
   <!-- STRUCTURED DATA: NATUROPATHIC MEDICINE SERVICES -->
   <script type="application/ld+json">
   {
@@ -45,7 +118,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     "@type": "MedicalBusiness",
     "name": "VeraVita Naturopathic Clinic — Naturopathic Medicine",
     "url": "https://www.veravitaclinic.com/cat-naturopathic.html",
-    "image": "https://www.veravitaclinic.com/images/Logo/logo.webp",
+    "image": [
+      "https://www.veravitaclinic.com/images/Logo/logo.webp",
+      "https://www.veravitaclinic.com/images/Clinic/dr-jill-nazar-consultation-calgary.webp",
+      "https://www.veravitaclinic.com/images/Clinic/veravita-reception-calgary.webp",
+      "https://www.veravitaclinic.com/images/Clinic/veravita-waiting-lounge-calgary.webp"
+    ],
     "telephone": "+1-587-585-2524",
     "address": {
       "@type": "PostalAddress",
@@ -191,7 +269,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </div>
 
-  <!-- ELEVATED INTRO SECTION -->
+  <!-- ELEVATED INTRO SECTION + REAL NATUROPATHIC CONSULTATION SHOWCASE -->
   <section class="intro-section">
     <div class="container">
       <div class="intro-top">
@@ -217,6 +295,42 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <h3>Who Is a Candidate for<br /><em>Naturopathic Medicine?</em></h3>
           <p>Our naturopathic and hormone programs are ideal for anyone managing <a href="/service-fatigue-treatment.html" class="text-link">chronic fatigue</a>, perimenopause or menopause symptoms, thyroid or adrenal imbalance, digestive concerns, <a href="/service-weight-loss.html" class="text-link">metabolic weight resistance</a>, <a href="/service-fertility-program.html" class="text-link">fertility challenges</a>, or a child&rsquo;s recurring health concern.</p>
         </div>
+      </div>
+
+      <!-- 3-PHOTO REAL NATUROPATHIC CARE SHOWCASE -->
+      <div class="nd-suite-showcase" aria-label="Inside VeraVita Naturopathic Consultations in South Calgary">
+        <figure class="nd-suite-card">
+          <div class="nd-suite-media">
+            <img src="images/Clinic/dr-jill-nazar-consultation-calgary.webp" alt="Dr. Jill Nazar, ND conducting a one-on-one naturopathic consultation with a patient at VeraVita Calgary" width="600" height="375" class="img-consult-focus" loading="lazy" decoding="async" />
+          </div>
+          <figcaption class="nd-suite-caption">
+            <span class="nd-suite-tag">60–90 Min Consultations</span>
+            <h3>Unhurried One-on-One Care</h3>
+            <p>Thorough health history, lab review, and root-cause treatment planning without feeling rushed.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="nd-suite-card">
+          <div class="nd-suite-media">
+            <img src="images/Clinic/veravita-reception-calgary.webp" alt="Front desk check-in and supplement support at VeraVita Naturopathic Clinic in South Calgary" width="600" height="375" loading="lazy" decoding="async" />
+          </div>
+          <figcaption class="nd-suite-caption">
+            <span class="nd-suite-tag">Bannister Road SE</span>
+            <h3>Dispensary &amp; Insurance Support</h3>
+            <p>Professional-grade supplement guidance and official extended-health receipts at check-out.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="nd-suite-card">
+          <div class="nd-suite-media">
+            <img src="images/Clinic/veravita-waiting-lounge-calgary.webp" alt="Calm patient waiting lounge with sage seating at VeraVita Naturopathic Clinic Calgary" width="600" height="375" loading="lazy" decoding="async" />
+          </div>
+          <figcaption class="nd-suite-caption">
+            <span class="nd-suite-tag">Patient Experience</span>
+            <h3>Calm South Calgary Space</h3>
+            <p>Settle in with herbal tea or water in our quiet lounge before your naturopathic or hormone visit.</p>
+          </figcaption>
+        </figure>
       </div>
     </div>
   </section>

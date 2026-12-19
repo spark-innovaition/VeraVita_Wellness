@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
 <!-- Google Tag Manager -->
@@ -20,7 +20,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <link rel="canonical" href="https://www.veravitaclinic.com/cat-osteopathy.html" />
   <meta property="og:title" content="Osteopathy Clinic in Calgary | VeraVita Naturopathic Clinic" />
   <meta property="og:description" content="Gentle, hands-on manual osteopathy with Amy Lutz, MOMSc and Larissa Harper, MOT, BSc (Kin) in South Calgary. Free 15-minute phone consultation available." />
-  <meta property="og:image" content="https://www.veravitaclinic.com/images/Service%20Hero%20secion%20images/Osteopathy%2016-9.webp" />
+  <meta property="og:image" content="https://www.veravitaclinic.com/images/Clinic/veravita-treatment-suite-calgary.webp" />
   <meta property="og:type" content="website" />
 
   <!-- FONTS & MODULAR CORE STYLES -->
@@ -38,6 +38,76 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <link rel="preload" as="image" href="images/Service%20Hero%20secion%20images/Osteopathy%2016-9.webp" media="(min-width: 769px)" fetchpriority="high" />
   <link rel="preload" as="image" href="images/Service%20Hero%20secion%20images/Osteopathy%209-16.webp" media="(max-width: 768px)" fetchpriority="high" />
 
+  <!-- OSTEOPATHY SUITE SHOWCASE SCOPED STYLES -->
+  <style>
+    .osteo-suite-showcase {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+      margin: 2.5rem auto 0;
+    }
+    .osteo-suite-card {
+      background: #FFFFFF;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid rgba(114, 140, 105, 0.16);
+      box-shadow: 0 10px 28px rgba(26, 43, 32, 0.05);
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.35s ease, box-shadow 0.35s ease;
+    }
+    .osteo-suite-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 34px rgba(26, 43, 32, 0.1);
+    }
+    .osteo-suite-media {
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background: #EDEAE3;
+    }
+    .osteo-suite-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.55s ease;
+    }
+    .osteo-suite-card:hover .osteo-suite-media img {
+      transform: scale(1.04);
+    }
+    .osteo-suite-caption {
+      padding: 1.1rem 1.3rem 1.25rem;
+    }
+    .osteo-suite-tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #728C69;
+      margin-bottom: 0.2rem;
+    }
+    .osteo-suite-caption h3 {
+      font-family: 'Libre Caslon Text', serif;
+      font-size: 1.08rem;
+      color: #1F2E23;
+      margin: 0 0 0.28rem;
+    }
+    .osteo-suite-caption p {
+      font-size: 0.88rem;
+      color: #5A675D;
+      line-height: 1.52;
+      margin: 0;
+    }
+    @media (max-width: 820px) {
+      .osteo-suite-showcase {
+        grid-template-columns: 1fr;
+        gap: 1.15rem;
+      }
+    }
+  </style>
+
   <!-- STRUCTURED DATA: OSTEOPATHY SERVICES & PROVIDERS -->
   <script type="application/ld+json">
   {
@@ -45,7 +115,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     "@type": "MedicalBusiness",
     "name": "VeraVita Naturopathic Clinic — Osteopathy",
     "url": "https://www.veravitaclinic.com/cat-osteopathy.html",
-    "image": "https://www.veravitaclinic.com/images/Logo/logo.webp",
+    "image": [
+      "https://www.veravitaclinic.com/images/Logo/logo.webp",
+      "https://www.veravitaclinic.com/images/Clinic/veravita-treatment-suite-calgary.webp",
+      "https://www.veravitaclinic.com/images/Clinic/veravita-waiting-lounge-calgary.webp",
+      "https://www.veravitaclinic.com/images/Clinic/veravita-reception-calgary.webp"
+    ],
     "telephone": "+1-587-585-2524",
     "address": {
       "@type": "PostalAddress",
@@ -88,6 +163,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WLXFFNWL"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
+
+<!-- SHARED SVG BOTANICAL ARTWORK DEFINITIONS -->
+<svg width="0" height="0" style="position:absolute;visibility:hidden;" aria-hidden="true">
+  <defs>
+    <g id="art-veravita-leaf" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M34 92 C 36 58, 56 26, 88 10 C 84 46, 66 74, 34 92 Z" stroke="#728C69" stroke-width="2.2" fill="rgba(114,140,105,0.13)"/>
+      <path d="M34 92 C 52 64, 68 38, 84 14" stroke="#C9A962" stroke-width="1.6"/>
+      <path d="M28 92 C 14 72, 14 48, 26 32 C 36 50, 36 72, 28 92 Z" stroke="#C9A962" stroke-width="2" fill="rgba(201,169,98,0.13)"/>
+    </g>
+  </defs>
+</svg>
 
 <nav class="navbar">
   <div class="container">
@@ -172,7 +258,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </div>
 
-  <!-- ELEVATED INTRO SECTION -->
+  <!-- ELEVATED INTRO SECTION + REAL OSTEOPATHY SUITE SHOWCASE -->
   <section class="intro-section">
     <div class="container">
       <div class="intro-top">
@@ -198,6 +284,31 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <h3>What Conditions Does<br /><em>Osteopathy Treat?</em></h3>
           <p>Osteopathic manual therapy is commonly used for musculoskeletal pain, postural imbalances, mobility restrictions, joint stiffness, headaches, and nervous system regulation. Many patients also seek pediatric osteopathy to support structural development, and it pairs seamlessly with <a href="/cat-massage-therapy.html" class="text-link">Massage Therapy</a> for lasting recovery.</p>
         </div>
+      </div>
+
+      <!-- 2-PHOTO REAL OSTEOPATHY TREATMENT SUITE & LOUNGE SHOWCASE -->
+      <div class="osteo-suite-showcase" aria-label="Inside VeraVita Manual Osteopathy Suites in South Calgary">
+        <figure class="osteo-suite-card">
+          <div class="osteo-suite-media">
+            <img src="images/Clinic/veravita-treatment-suite-calgary.webp" alt="Private manual osteopathy treatment suite with comfortable assessment table at VeraVita Clinic Calgary" width="680" height="425" loading="lazy" decoding="async" />
+          </div>
+          <figcaption class="osteo-suite-caption">
+            <span class="osteo-suite-tag">Private South Calgary Suites</span>
+            <h3>Gentle, Unhurried Structural Care</h3>
+            <p>Quiet private suites designed for comfortable, clothed whole-body osteopathic assessment and gentle manual alignment.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="osteo-suite-card">
+          <div class="osteo-suite-media">
+            <img src="images/Clinic/veravita-waiting-lounge-calgary.webp" alt="Relaxing patient waiting lounge with sage seating at VeraVita Naturopathic Clinic South Calgary" width="680" height="425" loading="lazy" decoding="async" />
+          </div>
+          <figcaption class="osteo-suite-caption">
+            <span class="osteo-suite-tag">Barrier-Free &amp; Free Parking</span>
+            <h3>Easy Arrival on Bannister Road SE</h3>
+            <p>Enjoy complimentary on-site parking, elevator access, and a peaceful lounge before your osteopathic session.</p>
+          </figcaption>
+        </figure>
       </div>
     </div>
   </section>

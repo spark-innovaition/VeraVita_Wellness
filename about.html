@@ -19,8 +19,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <meta name="description" content="Meet Dr. Jill Nazar, ND, Dr. Roksana Nor, ND, NP, and the 8-practitioner clinical team at VeraVita Naturopathic Clinic in South Calgary. Root-cause collaborative care across naturopathic medicine, BHRT, IV therapy, acupuncture, RMT massage, and osteopathy." />
   <link rel="canonical" href="https://www.veravitaclinic.com/about.html" />
   <meta property="og:title" content="About VeraVita Naturopathic Clinic | Integrative Clinical Care in Calgary" />
-  <meta property="og:description" content="Discover VeraVita's clinical philosophy, regulatory standards, and 8-practitioner multidisciplinary team in South Calgary." />
-  <meta property="og:image" content="https://www.veravitaclinic.com/images/About%20page%20hero%20-%20Desktop.webp" />
+  <meta property="og:description" content="Discover VeraVita's clinical philosophy, regulatory standards, South Calgary clinic tour, and 8-practitioner multidisciplinary team." />
+  <meta property="og:image" content="https://www.veravitaclinic.com/images/Clinic/veravita-reception-calgary.webp" />
   <meta property="og:type" content="website" />
 
   <!-- FONTS & MODULAR CORE STYLES -->
@@ -38,6 +38,106 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <link rel="preload" as="image" href="images/About%20page%20hero%20-%20Desktop.webp" media="(min-width: 769px)" fetchpriority="high" />
   <link rel="preload" as="image" href="images/About%20page%20hero%20-%20Mobile.webp" media="(max-width: 768px)" fetchpriority="high" />
 
+  <!-- CLINIC GALLERY SCOPED STYLES -->
+  <style>
+    .about-clinic-gallery {
+      padding: 4.5rem 0 5rem;
+      background: #FAF8F4;
+      border-bottom: 1px solid rgba(114, 140, 105, 0.14);
+    }
+    .clinic-gallery-head {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 2.75rem;
+    }
+    .clinic-gallery-head h2 {
+      font-family: 'Libre Caslon Text', serif;
+      font-size: clamp(1.85rem, 3vw, 2.45rem);
+      color: #1F2E23;
+      margin: 0.35rem 0 0.75rem;
+      line-height: 1.22;
+    }
+    .clinic-gallery-head p {
+      color: #4F5D52;
+      font-size: 1rem;
+      line-height: 1.65;
+      margin: 0;
+    }
+    .clinic-gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.35rem;
+    }
+    .clinic-gallery-card {
+      background: #FFFFFF;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid rgba(114, 140, 105, 0.16);
+      box-shadow: 0 10px 28px rgba(26, 43, 32, 0.05);
+      transition: transform 0.35s ease, box-shadow 0.35s ease;
+      display: flex;
+      flex-direction: column;
+      margin: 0;
+    }
+    .clinic-gallery-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 36px rgba(26, 43, 32, 0.1);
+    }
+    .clinic-gallery-media {
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      background: #EDEAE3;
+    }
+    .clinic-gallery-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.55s ease;
+    }
+    .clinic-gallery-card:hover .clinic-gallery-media img {
+      transform: scale(1.04);
+    }
+    .clinic-gallery-caption {
+      padding: 1.1rem 1.2rem 1.25rem;
+    }
+    .clinic-gallery-tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #728C69;
+      margin-bottom: 0.25rem;
+    }
+    .clinic-gallery-caption h3 {
+      font-family: 'Libre Caslon Text', serif;
+      font-size: 1.06rem;
+      color: #1F2E23;
+      margin: 0 0 0.3rem;
+    }
+    .clinic-gallery-caption p {
+      font-size: 0.88rem;
+      color: #5A675D;
+      line-height: 1.5;
+      margin: 0;
+    }
+    @media (max-width: 1024px) {
+      .clinic-gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    @media (max-width: 560px) {
+      .about-clinic-gallery {
+        padding: 3.25rem 0 3.75rem;
+      }
+      .clinic-gallery-grid {
+        grid-template-columns: 1fr;
+        gap: 1.1rem;
+      }
+    }
+  </style>
+
   <!-- STRUCTURED DATA: ABOUT PAGE & CLINIC TEAM -->
   <script type="application/ld+json">
   {
@@ -49,7 +149,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       "@type": "MedicalClinic",
       "name": "VeraVita Naturopathic Clinic",
       "url": "https://www.veravitaclinic.com/",
-      "image": "https://www.veravitaclinic.com/images/Logo/logo.webp",
+      "image": [
+        "https://www.veravitaclinic.com/images/Logo/logo.webp",
+        "https://www.veravitaclinic.com/images/Clinic/veravita-reception-calgary.webp",
+        "https://www.veravitaclinic.com/images/Clinic/veravita-iv-lounge-calgary.webp",
+        "https://www.veravitaclinic.com/images/Clinic/veravita-treatment-suite-calgary.webp"
+      ],
       "telephone": "+1-587-585-2524",
       "email": "vnc@veravitaclinic.com",
       "foundingDate": "2023",
@@ -186,7 +291,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="hs-right" role="img" aria-label="VeraVita Naturopathic Clinic team and care in Calgary"></div>
   </section>
 
-  <!-- VISITING OUR SOUTH CALGARY CLINIC &mdash; PRACTICAL FACILITY STRIP -->
+  <!-- VISITING OUR SOUTH CALGARY CLINIC — PRACTICAL FACILITY STRIP -->
   <section class="about-facility-strip" aria-label="Clinic Amenities and Accessibility">
     <div class="container">
       <div class="facility-grid">
@@ -218,6 +323,66 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <span>Licensed ND, NP, R.Ac, 2,200-Hr RMT &amp; Osteo</span>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIDE OUR SOUTH CALGARY CLINIC — 4-PHOTO GALLERY STRIP -->
+  <section class="about-clinic-gallery" id="clinic-tour" aria-label="Inside Our South Calgary Clinic">
+    <div class="container">
+      <div class="clinic-gallery-head">
+        <div class="botanical-divider" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 100 100"><use href="#art-veravita-leaf"/></svg>
+        </div>
+        <span class="section-label">Unit 104 &ndash; 14505 Bannister Road SE</span>
+        <h2>Inside Our <em>South Calgary Clinic</em></h2>
+        <p>Step inside our warm, purpose-built clinical space designed for unhurried consultations, monitored IV nutrient infusions, and restorative hands-on therapies.</p>
+      </div>
+
+      <div class="clinic-gallery-grid">
+        <figure class="clinic-gallery-card">
+          <div class="clinic-gallery-media">
+            <img src="images/Clinic/veravita-reception-calgary.webp" alt="Warm patient check-in at VeraVita Naturopathic Clinic reception desk in South Calgary" width="600" height="450" loading="lazy" decoding="async" />
+          </div>
+          <figcaption class="clinic-gallery-caption">
+            <span class="clinic-gallery-tag">Arrival</span>
+            <h3>Welcoming Reception</h3>
+            <p>Easy check-in, supplement dispensary support, and extended-health insurance receipts.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="clinic-gallery-card">
+          <div class="clinic-gallery-media">
+            <img src="images/Clinic/veravita-iv-lounge-calgary.webp" alt="VeraVita dedicated reclining IV therapy lounge in South Calgary" width="600" height="450" loading="lazy" decoding="async" />
+          </div>
+          <figcaption class="clinic-gallery-caption">
+            <span class="clinic-gallery-tag">IV Suite</span>
+            <h3>Dedicated IV Lounge</h3>
+            <p>Natural-light reclining chairs for monitored IV Iron, NAD+, and custom vitamin drips.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="clinic-gallery-card">
+          <div class="clinic-gallery-media">
+            <img src="images/Clinic/veravita-treatment-suite-calgary.webp" alt="Private clinical treatment room for acupuncture, massage therapy, and osteopathy at VeraVita Calgary" width="600" height="450" loading="lazy" decoding="async" />
+          </div>
+          <figcaption class="clinic-gallery-caption">
+            <span class="clinic-gallery-tag">Private Suites</span>
+            <h3>Calm Treatment Rooms</h3>
+            <p>Quiet, comfortable suites for acupuncture, 2,200-hour RMT massage, and manual osteopathy.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="clinic-gallery-card">
+          <div class="clinic-gallery-media">
+            <img src="images/Clinic/veravita-waiting-lounge-calgary.webp" alt="Relaxing patient waiting lounge with sage seating at VeraVita Naturopathic Clinic" width="600" height="450" loading="lazy" decoding="async" />
+          </div>
+          <figcaption class="clinic-gallery-caption">
+            <span class="clinic-gallery-tag">Patient Comfort</span>
+            <h3>Relaxing Waiting Lounge</h3>
+            <p>A peaceful space to unwind with tea or water before your scheduled appointment.</p>
+          </figcaption>
+        </figure>
       </div>
     </div>
   </section>
@@ -321,10 +486,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <div class="standards-visual-grid">
           <div class="standards-img-frame">
-            <img src="images/background%204K.webp" alt="VeraVita Naturopathic Clinic environment in South Calgary" width="600" height="390" loading="lazy" decoding="async" />
+            <img src="images/Clinic/dr-jill-nazar-consultation-calgary.webp" alt="Dr. Jill Nazar, ND conducting a one-on-one naturopathic consultation at VeraVita Calgary" width="600" height="390" loading="lazy" decoding="async" />
           </div>
           <div class="standards-img-frame">
-            <img src="images/core%20values.webp" alt="Patient-centred clinical care standards at VeraVita" width="600" height="390" loading="lazy" decoding="async" />
+            <img src="images/Clinic/veravita-iv-infusion-care.webp" alt="Sterile clinical IV nutrient administration at VeraVita Naturopathic Clinic" width="600" height="390" loading="lazy" decoding="async" />
           </div>
         </div>
       </div>

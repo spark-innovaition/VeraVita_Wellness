@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
 <!-- Google Tag Manager -->
@@ -16,11 +16,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
   <!-- SEO & SOCIAL METADATA -->
   <title>Personalized IV Nutrient Therapy in Calgary | VeraVita Clinic</title>
-  <meta name="description" content="Customized intravenous nutrient infusions in South Calgary — Myers' Cocktail, glutathione, and high-dose Vitamin C — formulated by Dr. Jill Nazar, ND for maximum absorption." />
+  <meta name="description" content="Customized intravenous nutrient infusions in South Calgary — Myers' Cocktail, glutathione, and high-dose Vitamin C — formulated by Dr. Jill Nazar, ND and Dr. Roksana Nor, ND, NP for maximum absorption." />
   <link rel="canonical" href="https://www.veravitaclinic.com/service-iv-therapy.html" />
   <meta property="og:title" content="Personalized IV Nutrient Therapy in Calgary | VeraVita Clinic" />
-  <meta property="og:description" content="Lab-guided IV vitamin infusions including Myers' Cocktail, glutathione, and high-dose Vitamin C administered by licensed Naturopathic Doctors in South Calgary." />
-  <meta property="og:image" content="https://www.veravitaclinic.com/images/IV%20Therapy/IV%20therapy%2016-9.png" />
+  <meta property="og:description" content="Lab-guided IV vitamin infusions including Myers' Cocktail, glutathione, and high-dose Vitamin C administered by licensed clinicians in South Calgary." />
+  <meta property="og:image" content="https://www.veravitaclinic.com/images/Clinic/veravita-iv-infusion-care.webp" />
   <meta property="og:type" content="website" />
 
   <!-- FONTS & MODULAR CORE STYLES -->
@@ -33,7 +33,81 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <!-- PERFORMANCE: NON-RENDER-BLOCKING FONT AWESOME & HERO PRELOAD -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" media="print" onload="this.media='all'" />
   <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" /></noscript>
-  <link rel="preload" as="image" href="images/IV%20Therapy/IV%20therapy%2016-9.png" fetchpriority="high" />
+  <link rel="preload" as="image" href="images/Clinic/veravita-iv-infusion-care.webp" fetchpriority="high" />
+
+  <!-- IV SERVICE PHOTO SHOWCASE SCOPED STYLES -->
+  <style>
+    .svc-photo-showcase {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.4rem;
+      margin-top: 2rem;
+    }
+    .svc-photo-card {
+      background: #FFFFFF;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid rgba(114, 140, 105, 0.16);
+      box-shadow: 0 10px 28px rgba(26, 43, 32, 0.05);
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.35s ease, box-shadow 0.35s ease;
+    }
+    .svc-photo-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 34px rgba(26, 43, 32, 0.1);
+    }
+    .svc-photo-media {
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background: #EDEAE3;
+    }
+    .svc-photo-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.55s ease;
+    }
+    .svc-photo-card:hover .svc-photo-media img {
+      transform: scale(1.04);
+    }
+    .svc-photo-caption {
+      padding: 1.05rem 1.25rem 1.2rem;
+    }
+    .svc-photo-tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #728C69;
+      margin-bottom: 0.2rem;
+    }
+    .svc-photo-caption h3 {
+      font-family: 'Libre Caslon Text', serif;
+      font-size: 1.06rem;
+      color: #1F2E23;
+      margin: 0 0 0.25rem;
+    }
+    .svc-photo-caption p {
+      font-size: 0.88rem;
+      color: #5A675D;
+      line-height: 1.5;
+      margin: 0;
+    }
+    .svc-leads-stack {
+      display: grid;
+      gap: 1.25rem;
+    }
+    @media (max-width: 820px) {
+      .svc-photo-showcase {
+        grid-template-columns: 1fr;
+        gap: 1.1rem;
+      }
+    }
+  </style>
 
   <!-- STRUCTURED DATA: MEDICAL THERAPY -->
   <script type="application/ld+json">
@@ -41,13 +115,26 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     "@context": "https://schema.org",
     "@type": "MedicalTherapy",
     "name": "Personalized IV Nutrient Therapy",
-    "description": "Customized intravenous nutrient infusions including Myers' Cocktail, glutathione, and high-dose Vitamin C formulated by licensed Naturopathic Doctors in South Calgary.",
+    "description": "Customized intravenous nutrient infusions including Myers' Cocktail, glutathione, and high-dose Vitamin C formulated by licensed Naturopathic Doctors and Nurse Practitioners in South Calgary.",
     "url": "https://www.veravitaclinic.com/service-iv-therapy.html",
+    "image": [
+      "https://www.veravitaclinic.com/images/Clinic/veravita-iv-infusion-care.webp",
+      "https://www.veravitaclinic.com/images/Clinic/veravita-iv-vials-prep.webp",
+      "https://www.veravitaclinic.com/images/Clinic/veravita-iv-lounge-calgary.webp"
+    ],
     "provider": {
       "@type": "MedicalClinic",
       "name": "VeraVita Naturopathic Clinic",
       "url": "https://www.veravitaclinic.com/",
-      "telephone": "+1-587-585-2524"
+      "telephone": "+1-587-585-2524",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "14505 Bannister Road SE, Unit 104",
+        "addressLocality": "Calgary",
+        "addressRegion": "AB",
+        "postalCode": "T2X 3J3",
+        "addressCountry": "CA"
+      }
     }
   }
   </script>
@@ -57,6 +144,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WLXFFNWL"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
+
+<!-- SHARED SVG BOTANICAL ARTWORK DEFINITIONS -->
+<svg width="0" height="0" style="position:absolute;visibility:hidden;" aria-hidden="true">
+  <defs>
+    <g id="art-veravita-leaf" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M34 92 C 36 58, 56 26, 88 10 C 84 46, 66 74, 34 92 Z" stroke="#728C69" stroke-width="2.2" fill="rgba(114,140,105,0.13)"/>
+      <path d="M34 92 C 52 64, 68 38, 84 14" stroke="#C9A962" stroke-width="1.6"/>
+      <path d="M28 92 C 14 72, 14 48, 26 32 C 36 50, 36 72, 28 92 Z" stroke="#C9A962" stroke-width="2" fill="rgba(201,169,98,0.13)"/>
+    </g>
+  </defs>
+</svg>
 
 <nav class="navbar">
   <div class="container">
@@ -125,7 +223,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </div>
         </div>
         <div class="svc-hero-media">
-          <img src="images/IV%20Therapy/IV%20therapy%2016-9.png" alt="Personalized IV Nutrient Therapy in South Calgary" width="800" height="500" fetchpriority="high" decoding="async" />
+          <img src="images/Clinic/veravita-iv-infusion-care.webp" alt="Dr. Jill Nazar, ND administering personalized sterile IV nutrient therapy at VeraVita Clinic in South Calgary" width="800" height="533" fetchpriority="high" decoding="async" />
         </div>
       </div>
     </div>
@@ -145,20 +243,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
         <div class="svc-fact-item">
           <span class="svc-fact-icon"><i class="fa-solid fa-shield-heart"></i></span>
-          <div class="svc-fact-text"><strong>Clinical Safety</strong><span>Administered by licensed Naturopathic Doctors</span></div>
+          <div class="svc-fact-text"><strong>Clinical Safety</strong><span>Administered by licensed ND &amp; ND/NP clinicians</span></div>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- MAIN OVERVIEW & BREAKDOWN -->
+  <!-- MAIN OVERVIEW, BREAKDOWN & REAL IV SUITE PHOTOS -->
   <section class="svc-detail-body">
     <div class="container-medium">
       <article class="svc-overview-card">
         <svg class="card-leaf-watermark" viewBox="0 0 100 100" aria-hidden="true"><use href="#art-veravita-leaf"/></svg>
         <span class="section-label">Direct Cellular Delivery</span>
         <h2>Why Choose <em>Personalized IV Therapy?</em></h2>
-        <p>Oral supplements are limited by digestive absorption and gut inflammation. IV therapy bypasses the digestive tract entirely &mdash; delivering therapeutic concentrations of vitamins, minerals, and antioxidants directly into the bloodstream. At VeraVita, every bag is custom-designed around your clinical lab work and health goals rather than one-size-fits-all menus.</p>
+        <p>Oral supplements are limited by digestive absorption and gut inflammation. IV therapy bypasses the digestive tract entirely &mdash; delivering therapeutic concentrations of vitamins, minerals, and antioxidants directly into the bloodstream. At VeraVita, every bag is custom-designed around your <a href="/service-lab-testing.html" class="text-link">functional lab work</a> and health goals rather than one-size-fits-all menus &mdash; and for patients needing ferritin restoration or mitochondrial support, we also provide monitored <a href="/service-iron-infusion.html" class="text-link">IV Iron Transfusions</a> and <a href="/service-nad-iv.html" class="text-link">NAD&#8314; IV Therapy</a>.</p>
       </article>
 
       <div class="svc-columns-grid">
@@ -176,10 +274,35 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <ul class="svc-check-list">
             <li>Clinical pre-infusion health screening and bloodwork review</li>
             <li>Custom IV formula (Myers&rsquo; Cocktail, Glutathione, Vitamin C, or MultiVitamin)</li>
-            <li>Comfortable 30&ndash;75 minute monitored infusion in a calm clinical suite</li>
+            <li>Comfortable 30&ndash;75 minute monitored infusion in our reclining IV lounge</li>
             <li>Guided oral supplement and hydration tips to extend your results</li>
           </ul>
         </div>
+      </div>
+
+      <!-- 2-PHOTO REAL IV SUITE SHOWCASE -->
+      <div class="svc-photo-showcase" aria-label="Inside VeraVita Personalized IV Nutrient Suite in South Calgary">
+        <figure class="svc-photo-card">
+          <div class="svc-photo-media">
+            <img src="images/Clinic/veravita-iv-vials-prep.webp" alt="Pharmaceutical-grade IV vitamins, minerals, and glutathione prepared cleanly at VeraVita Calgary" width="640" height="400" loading="lazy" decoding="async" />
+          </div>
+          <figcaption class="svc-photo-caption">
+            <span class="svc-photo-tag">Sterile Compounding</span>
+            <h3>Pharmaceutical-Grade Nutrients</h3>
+            <p>Each drip is compounded cleanly to match your bloodwork, kidney/liver screening, and clinical goals.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="svc-photo-card">
+          <div class="svc-photo-media">
+            <img src="images/Clinic/veravita-iv-lounge-calgary.webp" alt="Dedicated natural-light reclining IV therapy lounge at VeraVita Naturopathic Clinic in South Calgary" width="640" height="400" loading="lazy" decoding="async" />
+          </div>
+          <figcaption class="svc-photo-caption">
+            <span class="svc-photo-tag">South Calgary IV Lounge</span>
+            <h3>Relaxing Reclining Suite</h3>
+            <p>Settle into spacious reclining chairs with natural window light, warm pillows, and herbal tea while you infuse.</p>
+          </figcaption>
+        </figure>
       </div>
     </div>
   </section>
@@ -196,7 +319,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <article class="svc-step-card">
           <span class="svc-step-num">Step 02 &middot; Infuse</span>
           <h3>Relax &amp; Replenish</h3>
-          <p>Unwind in a comfortable chair with a book or device while your custom nutrient drip infuses over 30&ndash;75 minutes.</p>
+          <p>Unwind in a comfortable reclining chair with a book or device while your custom nutrient drip infuses over 30&ndash;75 minutes.</p>
         </article>
         <article class="svc-step-card">
           <span class="svc-step-num">Step 03 &middot; Sustain</span>
@@ -207,14 +330,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </section>
 
-  <!-- LEAD PRACTITIONER STRIP -->
+  <!-- LEAD PRACTITIONERS STRIP -->
   <section class="svc-lead-band">
-    <div class="container-medium">
+    <div class="container-medium svc-leads-stack">
       <div class="svc-lead-card">
         <div class="svc-lead-left">
-          <img src="images/Practitioner%20Main%20page/Dr.%20Jill%20Nazar,%20ND.webp" alt="Dr. Jill Nazar, ND" class="svc-lead-avatar" width="84" height="84" loading="lazy" decoding="async" />
+          <img src="images/Practitioner%20Main%20page/Dr.%20Jill%20Nazar,%20ND.webp" alt="Dr. Jill Nazar, ND" class="svc-lead-avatar" width="84" height="84" loading="lazy" decoding="async" onerror="this.src='images/placeholder-practitioner.webp'" />
           <div>
-            <span class="section-label" style="margin-bottom:0.15rem;">Lead Practitioner</span>
+            <span class="section-label" style="margin-bottom:0.15rem;">Founder &amp; Lead IV Clinician</span>
             <h3>Dr. Jill Nazar, ND</h3>
             <p>Founder &amp; licensed Naturopathic Doctor specializing in lab-guided IV nutrient therapy, NAD+ infusions, and functional medicine.</p>
           </div>
@@ -223,8 +346,27 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <a href="/dr-jill-nazar.html" class="btn btn-outline">View Profile</a>
           <a href="https://veravitanaturopathicclinic.janeapp.com/locations/veravita-naturopathic-clinic/book#/staff_member/1" target="_blank" rel="noopener" class="btn-ihb btn-ihb--primary">
             <span class="btn-ihb-blob"></span>
-            <span class="btn-ihb-default">Book IV Session</span>
-            <span class="btn-ihb-reveal"><i class="fa-solid fa-arrow-right"></i> Book IV Session</span>
+            <span class="btn-ihb-default">Book with Dr. Nazar</span>
+            <span class="btn-ihb-reveal"><i class="fa-solid fa-arrow-right"></i> Book with Dr. Nazar</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="svc-lead-card">
+        <div class="svc-lead-left">
+          <img src="images/Practitioner%20Main%20page/Dr.%20Roksana%20Nor%20ND%2C%20NP.webp" alt="Dr. Roksana Nor, ND, NP" class="svc-lead-avatar" width="84" height="84" loading="lazy" decoding="async" onerror="this.src='images/placeholder-practitioner.webp'" />
+          <div>
+            <span class="section-label" style="margin-bottom:0.15rem;">IV &amp; Iron Infusion Clinician</span>
+            <h3>Dr. Roksana Nor, ND, NP</h3>
+            <p>Dual-credentialed Naturopathic Doctor &amp; Nurse Practitioner providing custom IV nutrient drips, monitored IV Iron Transfusions, and BHRT.</p>
+          </div>
+        </div>
+        <div class="svc-lead-actions">
+          <a href="/dr-roksana-nor.html" class="btn btn-outline">View Profile</a>
+          <a href="https://veravitanaturopathicclinic.janeapp.com/#/staff_member/38/bio" target="_blank" rel="noopener" class="btn-ihb btn-ihb--primary">
+            <span class="btn-ihb-blob"></span>
+            <span class="btn-ihb-default">Book with Dr. Nor</span>
+            <span class="btn-ihb-reveal"><i class="fa-solid fa-arrow-right"></i> Book with Dr. Nor</span>
           </a>
         </div>
       </div>

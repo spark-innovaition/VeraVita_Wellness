@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
 <!-- Google Tag Manager -->
@@ -20,7 +20,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <link rel="canonical" href="https://www.veravitaclinic.com/cat-acupuncture.html" />
   <meta property="og:title" content="Acupuncture &amp; TCM in Calgary | VeraVita Naturopathic Clinic" />
   <meta property="og:description" content="Traditional and cosmetic facial acupuncture, Tui Na, cupping, moxibustion, herbal medicine, and children's needleless acupuncture in South Calgary." />
-  <meta property="og:image" content="https://www.veravitaclinic.com/images/Service%20Hero%20secion%20images/Accupuncture%2016-9.webp" />
+  <meta property="og:image" content="https://www.veravitaclinic.com/images/Clinic/veravita-acupuncture-ear.webp" />
   <meta property="og:type" content="website" />
 
   <!-- FONTS & MODULAR CORE STYLES -->
@@ -38,6 +38,79 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <link rel="preload" as="image" href="images/Service%20Hero%20secion%20images/Accupuncture%2016-9.webp" media="(min-width: 769px)" fetchpriority="high" />
   <link rel="preload" as="image" href="images/Service%20Hero%20secion%20images/Accupuncture%209-16.webp" media="(max-width: 768px)" fetchpriority="high" />
 
+  <!-- ACUPUNCTURE SUITE SHOWCASE SCOPED STYLES -->
+  <style>
+    .acu-suite-showcase {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.35rem;
+      margin: 2.5rem auto 0;
+    }
+    .acu-suite-card {
+      background: #FFFFFF;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid rgba(114, 140, 105, 0.16);
+      box-shadow: 0 10px 28px rgba(26, 43, 32, 0.05);
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.35s ease, box-shadow 0.35s ease;
+    }
+    .acu-suite-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 34px rgba(26, 43, 32, 0.1);
+    }
+    .acu-suite-media {
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background: #EDEAE3;
+    }
+    .acu-suite-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.55s ease;
+    }
+    .acu-suite-media img.img-ear-focus {
+      object-position: center 42%;
+    }
+    .acu-suite-card:hover .acu-suite-media img {
+      transform: scale(1.04);
+    }
+    .acu-suite-caption {
+      padding: 1rem 1.2rem 1.15rem;
+    }
+    .acu-suite-tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #728C69;
+      margin-bottom: 0.2rem;
+    }
+    .acu-suite-caption h3 {
+      font-family: 'Libre Caslon Text', serif;
+      font-size: 1.04rem;
+      color: #1F2E23;
+      margin: 0 0 0.25rem;
+    }
+    .acu-suite-caption p {
+      font-size: 0.87rem;
+      color: #5A675D;
+      line-height: 1.5;
+      margin: 0;
+    }
+    @media (max-width: 960px) {
+      .acu-suite-showcase {
+        grid-template-columns: 1fr;
+        gap: 1.1rem;
+      }
+    }
+  </style>
+
   <!-- STRUCTURED DATA: ACUPUNCTURE & TCM SERVICES -->
   <script type="application/ld+json">
   {
@@ -45,7 +118,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     "@type": "MedicalBusiness",
     "name": "VeraVita Naturopathic Clinic — Acupuncture & TCM",
     "url": "https://www.veravitaclinic.com/cat-acupuncture.html",
-    "image": "https://www.veravitaclinic.com/images/Logo/logo.webp",
+    "image": [
+      "https://www.veravitaclinic.com/images/Logo/logo.webp",
+      "https://www.veravitaclinic.com/images/Clinic/veravita-acupuncture-ear.webp",
+      "https://www.veravitaclinic.com/images/Clinic/veravita-acupuncture-body-calgary.webp",
+      "https://www.veravitaclinic.com/images/Clinic/veravita-treatment-suite-calgary.webp"
+    ],
     "telephone": "+1-587-585-2524",
     "address": {
       "@type": "PostalAddress",
@@ -95,6 +173,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WLXFFNWL"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
+
+<!-- SHARED SVG BOTANICAL ARTWORK DEFINITIONS -->
+<svg width="0" height="0" style="position:absolute;visibility:hidden;" aria-hidden="true">
+  <defs>
+    <g id="art-veravita-leaf" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M34 92 C 36 58, 56 26, 88 10 C 84 46, 66 74, 34 92 Z" stroke="#728C69" stroke-width="2.2" fill="rgba(114,140,105,0.13)"/>
+      <path d="M34 92 C 52 64, 68 38, 84 14" stroke="#C9A962" stroke-width="1.6"/>
+      <path d="M28 92 C 14 72, 14 48, 26 32 C 36 50, 36 72, 28 92 Z" stroke="#C9A962" stroke-width="2" fill="rgba(201,169,98,0.13)"/>
+    </g>
+  </defs>
+</svg>
 
 <nav class="navbar">
   <div class="container">
@@ -179,7 +268,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </div>
 
-  <!-- ELEVATED INTRO SECTION -->
+  <!-- ELEVATED INTRO SECTION + REAL ACUPUNCTURE SUITE SHOWCASE -->
   <section class="intro-section">
     <div class="container">
       <div class="intro-top">
@@ -205,6 +294,42 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <h3>What Conditions Does<br /><em>Acupuncture Treat?</em></h3>
           <p>Patients commonly seek acupuncture in Calgary for chronic pain, headaches and migraines, stress and anxiety, insomnia, digestive concerns, and <a href="/service-fertility-program.html" class="text-link">hormonal or fertility-related goals</a>. It also works seamlessly alongside <a href="/cat-naturopathic.html" class="text-link">Naturopathic Medicine</a> and conventional medical care.</p>
         </div>
+      </div>
+
+      <!-- 3-PHOTO REAL ACUPUNCTURE & SUITE SHOWCASE -->
+      <div class="acu-suite-showcase" aria-label="Inside VeraVita Acupuncture Care in South Calgary">
+        <figure class="acu-suite-card">
+          <div class="acu-suite-media">
+            <img src="images/Clinic/veravita-acupuncture-ear.webp" alt="Precision auricular ear acupuncture for stress, sleep, and nervous system balance at VeraVita Calgary" width="600" height="375" class="img-ear-focus" loading="lazy" decoding="async" />
+          </div>
+          <figcaption class="acu-suite-caption">
+            <span class="acu-suite-tag">Auricular Therapy</span>
+            <h3>Nervous System &amp; Stress Relief</h3>
+            <p>Precision ear acupuncture points supporting vagus nerve calm, sleep quality, and hormonal balance.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="acu-suite-card">
+          <div class="acu-suite-media">
+            <img src="images/Clinic/veravita-acupuncture-body-calgary.webp" alt="Gentle sterile body acupuncture treatment for digestion, fertility, and pain relief at VeraVita Clinic" width="600" height="375" loading="lazy" decoding="async" />
+          </div>
+          <figcaption class="acu-suite-caption">
+            <span class="acu-suite-tag">Ultra-Fine Sterile Needles</span>
+            <h3>Targeted Meridian Care</h3>
+            <p>Single-use, hair-thin needles placed gently to ease pain, digestive tension, and reproductive imbalances.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="acu-suite-card">
+          <div class="acu-suite-media">
+            <img src="images/Clinic/veravita-treatment-suite-calgary.webp" alt="Warm private acupuncture treatment room at VeraVita Naturopathic Clinic in South Calgary" width="600" height="375" loading="lazy" decoding="async" />
+          </div>
+          <figcaption class="acu-suite-caption">
+            <span class="acu-suite-tag">Private South Calgary Suites</span>
+            <h3>Warm, Restorative Rooms</h3>
+            <p>Quiet private suites equipped with plush linens, heat lamps, and calming ambient lighting.</p>
+          </figcaption>
+        </figure>
       </div>
     </div>
   </section>

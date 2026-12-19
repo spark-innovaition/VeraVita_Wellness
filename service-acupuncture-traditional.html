@@ -20,7 +20,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <link rel="canonical" href="https://www.veravitaclinic.com/service-acupuncture-traditional.html" />
   <meta property="og:title" content="Traditional Acupuncture in Calgary | VeraVita Clinic" />
   <meta property="og:description" content="Classical Chinese needling to restore energetic balance, relieve pain, reduce stress, and support your body's innate healing capacity in South Calgary." />
-  <meta property="og:image" content="https://www.veravitaclinic.com/images/Sub%20services%20images/Traditional%20Acupuncture/16-9.webp" />
+  <meta property="og:image" content="https://www.veravitaclinic.com/images/Clinic/veravita-acupuncture-body-calgary.webp" />
   <meta property="og:type" content="website" />
 
   <!-- FONTS & MODULAR CORE STYLES -->
@@ -33,7 +33,80 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <!-- PERFORMANCE: NON-RENDER-BLOCKING FONT AWESOME & HERO PRELOAD -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" media="print" onload="this.media='all'" />
   <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" /></noscript>
-  <link rel="preload" as="image" href="images/Sub%20services%20images/Traditional%20Acupuncture/16-9.webp" fetchpriority="high" />
+  <link rel="preload" as="image" href="images/Clinic/veravita-acupuncture-body-calgary.webp" fetchpriority="high" />
+
+  <!-- ACUPUNCTURE SERVICE PHOTO SHOWCASE SCOPED STYLES -->
+  <style>
+    .svc-photo-showcase {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.4rem;
+      margin-top: 2rem;
+    }
+    .svc-photo-card {
+      background: #FFFFFF;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid rgba(114, 140, 105, 0.16);
+      box-shadow: 0 10px 28px rgba(26, 43, 32, 0.05);
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.35s ease, box-shadow 0.35s ease;
+    }
+    .svc-photo-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 34px rgba(26, 43, 32, 0.1);
+    }
+    .svc-photo-media {
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background: #EDEAE3;
+    }
+    .svc-photo-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.55s ease;
+    }
+    .svc-photo-media img.img-ear-focus {
+      object-position: center 42%;
+    }
+    .svc-photo-card:hover .svc-photo-media img {
+      transform: scale(1.04);
+    }
+    .svc-photo-caption {
+      padding: 1.05rem 1.25rem 1.2rem;
+    }
+    .svc-photo-tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #728C69;
+      margin-bottom: 0.2rem;
+    }
+    .svc-photo-caption h3 {
+      font-family: 'Libre Caslon Text', serif;
+      font-size: 1.06rem;
+      color: #1F2E23;
+      margin: 0 0 0.25rem;
+    }
+    .svc-photo-caption p {
+      font-size: 0.88rem;
+      color: #5A675D;
+      line-height: 1.5;
+      margin: 0;
+    }
+    @media (max-width: 820px) {
+      .svc-photo-showcase {
+        grid-template-columns: 1fr;
+        gap: 1.1rem;
+      }
+    }
+  </style>
 
   <!-- STRUCTURED DATA: MEDICAL THERAPY -->
   <script type="application/ld+json">
@@ -43,11 +116,24 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     "name": "Traditional Acupuncture",
     "description": "Classical Chinese needling to restore energetic balance, relieve acute and chronic pain, reduce stress, improve sleep, and support whole-body healing in South Calgary.",
     "url": "https://www.veravitaclinic.com/service-acupuncture-traditional.html",
+    "image": [
+      "https://www.veravitaclinic.com/images/Clinic/veravita-acupuncture-body-calgary.webp",
+      "https://www.veravitaclinic.com/images/Clinic/veravita-acupuncture-ear.webp",
+      "https://www.veravitaclinic.com/images/Clinic/veravita-treatment-suite-calgary.webp"
+    ],
     "provider": {
       "@type": "MedicalClinic",
       "name": "VeraVita Naturopathic Clinic",
       "url": "https://www.veravitaclinic.com/",
-      "telephone": "+1-587-585-2524"
+      "telephone": "+1-587-585-2524",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "14505 Bannister Road SE, Unit 104",
+        "addressLocality": "Calgary",
+        "addressRegion": "AB",
+        "postalCode": "T2X 3J3",
+        "addressCountry": "CA"
+      }
     }
   }
   </script>
@@ -57,6 +143,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WLXFFNWL"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
+
+<!-- SHARED SVG BOTANICAL ARTWORK DEFINITIONS -->
+<svg width="0" height="0" style="position:absolute;visibility:hidden;" aria-hidden="true">
+  <defs>
+    <g id="art-veravita-leaf" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M34 92 C 36 58, 56 26, 88 10 C 84 46, 66 74, 34 92 Z" stroke="#728C69" stroke-width="2.2" fill="rgba(114,140,105,0.13)"/>
+      <path d="M34 92 C 52 64, 68 38, 84 14" stroke="#C9A962" stroke-width="1.6"/>
+      <path d="M28 92 C 14 72, 14 48, 26 32 C 36 50, 36 72, 28 92 Z" stroke="#C9A962" stroke-width="2" fill="rgba(201,169,98,0.13)"/>
+    </g>
+  </defs>
+</svg>
 
 <nav class="navbar">
   <div class="container">
@@ -125,7 +222,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </div>
         </div>
         <div class="svc-hero-media">
-          <img src="images/Sub%20services%20images/Traditional%20Acupuncture/16-9.webp" alt="Traditional Acupuncture in South Calgary" width="800" height="500" fetchpriority="high" decoding="async" />
+          <img src="images/Clinic/veravita-acupuncture-body-calgary.webp" alt="Gentle sterile Traditional Acupuncture treatment at VeraVita Naturopathic Clinic in South Calgary" width="800" height="533" fetchpriority="high" decoding="async" />
         </div>
       </div>
     </div>
@@ -151,14 +248,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </div>
 
-  <!-- MAIN OVERVIEW & BREAKDOWN -->
+  <!-- MAIN OVERVIEW, BREAKDOWN & REAL ACUPUNCTURE SUITE PHOTOS -->
   <section class="svc-detail-body">
     <div class="container-medium">
       <article class="svc-overview-card">
         <svg class="card-leaf-watermark" viewBox="0 0 100 100" aria-hidden="true"><use href="#art-veravita-leaf"/></svg>
         <span class="section-label">Root-Cause TCM Care</span>
         <h2>Why Choose Traditional <em>Acupuncture at VeraVita?</em></h2>
-        <p>Our acupuncture team bridges classical Traditional Chinese Medicine with modern diagnostic thinking. Whether you are working with Dr. Viktoriia Taylor (DTCM and former Western Medical Doctor), Dr. Joseph Wei (20+ years of clinical experience), or Jianing Chen (dual-licensed R.Ac, TCMP &amp; RMT), every session addresses the underlying pattern behind your symptoms for lasting, restorative relief.</p>
+        <p>Our acupuncture team bridges classical Traditional Chinese Medicine with modern diagnostic thinking. Whether you are working with <a href="/dr-viktoriia-taylor.html" class="text-link">Dr. Viktoriia Taylor</a> (DTCM and former Western Medical Doctor), <a href="/joseph-wei.html" class="text-link">Dr. Joseph Wei</a> (20+ years of clinical experience), or <a href="/jianing-chen.html" class="text-link">Jianing Chen</a> (dual-licensed R.Ac, TCMP &amp; RMT), every session addresses the underlying pattern behind your symptoms for lasting, restorative relief.</p>
       </article>
 
       <div class="svc-columns-grid">
@@ -180,6 +277,31 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <li>Post-treatment diet, lifestyle, and optional herbal or cupping recommendations</li>
           </ul>
         </div>
+      </div>
+
+      <!-- 2-PHOTO REAL ACUPUNCTURE & SUITE SHOWCASE -->
+      <div class="svc-photo-showcase" aria-label="Inside VeraVita Traditional Acupuncture Care in South Calgary">
+        <figure class="svc-photo-card">
+          <div class="svc-photo-media">
+            <img src="images/Clinic/veravita-acupuncture-ear.webp" alt="Precision auricular ear acupuncture for stress, sleep, and nervous system balance at VeraVita Calgary" width="640" height="400" class="img-ear-focus" loading="lazy" decoding="async" />
+          </div>
+          <figcaption class="svc-photo-caption">
+            <span class="svc-photo-tag">Auricular &amp; Meridian Care</span>
+            <h3>Ultra-Fine Sterile Needling</h3>
+            <p>Hair-thin single-use needles placed gently along body and ear points to calm the nervous system and ease pain.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="svc-photo-card">
+          <div class="svc-photo-media">
+            <img src="images/Clinic/veravita-treatment-suite-calgary.webp" alt="Warm private acupuncture treatment room at VeraVita Naturopathic Clinic in South Calgary" width="640" height="400" loading="lazy" decoding="async" />
+          </div>
+          <figcaption class="svc-photo-caption">
+            <span class="svc-photo-tag">Private South Calgary Suites</span>
+            <h3>Warm, Restorative Rooms</h3>
+            <p>Unwind during your 20&ndash;30 minute needle retention in quiet private suites with plush linens and soothing lighting.</p>
+          </figcaption>
+        </figure>
       </div>
     </div>
   </section>

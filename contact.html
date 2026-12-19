@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
 <!-- Google Tag Manager -->
@@ -20,7 +20,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <link rel="canonical" href="https://www.veravitaclinic.com/contact.html" />
   <meta property="og:title" content="Contact VeraVita Naturopathic Clinic | South Calgary, AB" />
   <meta property="og:description" content="Reach our South Calgary clinic on Bannister Road SE with free on-site parking, barrier-free elevator access, and 24/7 online booking." />
-  <meta property="og:image" content="https://www.veravitaclinic.com/images/building%20image.webp" />
+  <meta property="og:image" content="https://www.veravitaclinic.com/images/Clinic/veravita-reception-calgary.webp" />
   <meta property="og:type" content="website" />
 
   <!-- FONTS & MODULAR CORE STYLES -->
@@ -30,9 +30,83 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/styles.css" />
 
-  <!-- PERFORMANCE: NON-RENDER-BLOCKING FONT AWESOME -->
+  <!-- PERFORMANCE: NON-RENDER-BLOCKING FONT AWESOME & HERO IMAGE PRELOAD -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" media="print" onload="this.media='all'" />
   <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" /></noscript>
+  <link rel="preload" as="image" href="images/Clinic/veravita-reception-calgary.webp" fetchpriority="high" />
+
+  <!-- ARRIVAL INTERIOR STRIP SCOPED STYLES -->
+  <style>
+    .cth-img {
+      object-position: center 35%;
+    }
+    .visit-interior-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.35rem;
+      margin-top: 2rem;
+    }
+    .visit-interior-card {
+      background: #FFFFFF;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid rgba(114, 140, 105, 0.16);
+      box-shadow: 0 10px 28px rgba(26, 43, 32, 0.05);
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.35s ease, box-shadow 0.35s ease;
+    }
+    .visit-interior-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 34px rgba(26, 43, 32, 0.1);
+    }
+    .visit-interior-media {
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background: #EDEAE3;
+    }
+    .visit-interior-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.55s ease;
+    }
+    .visit-interior-card:hover .visit-interior-media img {
+      transform: scale(1.04);
+    }
+    .visit-interior-caption {
+      padding: 1rem 1.2rem 1.15rem;
+    }
+    .visit-interior-tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #728C69;
+      margin-bottom: 0.2rem;
+    }
+    .visit-interior-caption h3 {
+      font-family: 'Libre Caslon Text', serif;
+      font-size: 1.04rem;
+      color: #1F2E23;
+      margin: 0 0 0.25rem;
+    }
+    .visit-interior-caption p {
+      font-size: 0.87rem;
+      color: #5A675D;
+      line-height: 1.5;
+      margin: 0;
+    }
+    @media (max-width: 960px) {
+      .visit-interior-strip {
+        grid-template-columns: 1fr;
+        gap: 1.1rem;
+      }
+    }
+  </style>
 
   <!-- STRUCTURED DATA: CONTACT PAGE & MEDICAL CLINIC -->
   <script type="application/ld+json">
@@ -45,7 +119,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       "@type": "MedicalClinic",
       "name": "VeraVita Naturopathic Clinic",
       "url": "https://www.veravitaclinic.com/",
-      "image": "https://www.veravitaclinic.com/images/Logo/logo.webp",
+      "image": [
+        "https://www.veravitaclinic.com/images/Logo/logo.webp",
+        "https://www.veravitaclinic.com/images/building%20image.webp",
+        "https://www.veravitaclinic.com/images/Clinic/veravita-reception-calgary.webp",
+        "https://www.veravitaclinic.com/images/Clinic/veravita-waiting-lounge-calgary.webp",
+        "https://www.veravitaclinic.com/images/Clinic/veravita-iv-lounge-calgary.webp"
+      ],
       "telephone": "+1-587-585-2524",
       "email": "vnc@veravitaclinic.com",
       "address": {
@@ -79,6 +159,29 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WLXFFNWL"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
+
+  <!-- SHARED SVG BOTANICAL & ARCHITECTURAL ARTWORK DEFINITIONS -->
+  <svg width="0" height="0" style="position:absolute;visibility:hidden;" aria-hidden="true">
+    <defs>
+      <g id="art-veravita-leaf" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M34 92 C 36 58, 56 26, 88 10 C 84 46, 66 74, 34 92 Z" stroke="#728C69" stroke-width="2.2" fill="rgba(114,140,105,0.13)"/>
+        <path d="M34 92 C 52 64, 68 38, 84 14" stroke="#C9A962" stroke-width="1.6"/>
+        <path d="M28 92 C 14 72, 14 48, 26 32 C 36 50, 36 72, 28 92 Z" stroke="#C9A962" stroke-width="2" fill="rgba(201,169,98,0.13)"/>
+      </g>
+      <g id="art-clinical-arch" fill="none" stroke-linecap="round">
+        <path d="M30 320 L 30 140 A 120 120 0 0 1 270 140 L 270 320" stroke="#C9A962" stroke-width="1.4" opacity="0.35"/>
+        <path d="M46 320 L 46 144 A 104 104 0 0 1 254 144 L 254 320" stroke="#728C69" stroke-width="1.1" opacity="0.25"/>
+      </g>
+      <g id="art-eucalyptus-sprig" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M120 340 C 118 250, 126 150, 142 30" stroke="#728C69" stroke-width="1.5" opacity="0.4"/>
+        <ellipse cx="96" cy="260" rx="22" ry="13" transform="rotate(-25 96 260)" stroke="#728C69" stroke-width="1.2" fill="rgba(114,140,105,0.08)"/>
+        <ellipse cx="148" cy="215" rx="22" ry="13" transform="rotate(22 148 215)" stroke="#C9A962" stroke-width="1.2" fill="rgba(201,169,98,0.08)"/>
+        <ellipse cx="102" cy="165" rx="20" ry="12" transform="rotate(-20 102 165)" stroke="#C9A962" stroke-width="1.2" fill="rgba(201,169,98,0.08)"/>
+        <ellipse cx="156" cy="120" rx="20" ry="12" transform="rotate(25 156 120)" stroke="#728C69" stroke-width="1.2" fill="rgba(114,140,105,0.08)"/>
+        <ellipse cx="118" cy="75" rx="18" ry="10" transform="rotate(-18 118 75)" stroke="#728C69" stroke-width="1.2" fill="rgba(114,140,105,0.08)"/>
+      </g>
+    </defs>
+  </svg>
 
   <!-- NAVBAR -->
   <nav class="navbar">
@@ -133,7 +236,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <i class="fa-solid fa-location-dot"></i> South Calgary &middot; Bannister Road SE
         </div>
         <h1 class="cth-title">Contact Our Naturopathic<br /><em>Clinic in Calgary</em></h1>
-        <p class="cth-sub">Have a question about <a href="/cat-naturopathic.html" class="text-link">Naturopathic Medicine</a>, <a href="/cat-iv-therapy.html" class="text-link">IV Therapy</a>, <a href="/cat-acupuncture.html" class="text-link">Acupuncture</a>, <a href="/cat-massage-therapy.html" class="text-link">2,200-Hour RMT Massage</a>, or <a href="/cat-osteopathy.html" class="text-link">Manual Osteopathy</a>? Book online anytime, call our front desk, or send our care team a note below.</p>
+        <p class="cth-sub">Have a question about <a href="/cat-naturopathic.html" class="text-link">Naturopathic Medicine &amp; BHRT</a>, <a href="/cat-iv-therapy.html" class="text-link">IV Therapy &amp; Iron Infusions</a>, <a href="/cat-acupuncture.html" class="text-link">Acupuncture</a>, <a href="/cat-massage-therapy.html" class="text-link">2,200-Hour RMT Massage</a>, or <a href="/cat-osteopathy.html" class="text-link">Manual Osteopathy</a>? Book online anytime, call our front desk, or send our care team a note below.</p>
       </div>
 
       <!-- 3 Instant Action Cards -->
@@ -169,10 +272,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </a>
       </div>
 
-      <!-- Body: Arched Image + Inquiry Form -->
+      <!-- Body: Arched Authentic Reception Image + Inquiry Form -->
       <div class="cth-body">
         <div class="cth-img-wrap">
-          <img src="images/contact.jpg" alt="VeraVita Naturopathic Clinic consultation in South Calgary" class="cth-img" fetchpriority="high" decoding="async" />
+          <img src="images/Clinic/veravita-reception-calgary.webp" alt="Welcoming front desk check-in at VeraVita Naturopathic Clinic in South Calgary" class="cth-img" fetchpriority="high" decoding="async" />
         </div>
 
         <div class="cth-form-wrap">
@@ -209,6 +312,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                   <option value="General Inquiry">General Clinic Inquiry</option>
                   <option value="Free 15-Min Meet & Greet">Free 15-Min Meet &amp; Greet</option>
                   <option value="Naturopathic Medicine">Naturopathic Medicine</option>
+                  <option value="Bioidentical HRT (BHRT)">Bioidentical HRT (BHRT)</option>
+                  <option value="IV Iron Transfusion">IV Iron Transfusion</option>
+                  <option value="DUTCH Hormone Test">DUTCH Hormone Test</option>
+                  <option value="GLP-1 Consultation">GLP-1 Consultation</option>
                   <option value="Lab Testing & IV Therapy">Lab Testing &amp; IV Therapy</option>
                   <option value="Acupuncture & TCM">Acupuncture &amp; TCM</option>
                   <option value="Massage Therapy (RMT)">Massage Therapy (2,200-Hr RMT)</option>
@@ -286,8 +393,44 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </div>
 
           <div class="visit-img-wrap">
-            <img src="images/building%20image.webp" alt="VeraVita Naturopathic Clinic building at 14505 Bannister Road SE Calgary" class="visit-img" loading="lazy" decoding="async" />
+            <img src="images/building%20image.webp" alt="VeraVita Naturopathic Clinic building exterior at 14505 Bannister Road SE Calgary" class="visit-img" loading="lazy" decoding="async" />
           </div>
+        </div>
+
+        <!-- 3-PHOTO ARRIVAL & INTERIOR PREVIEW STRIP -->
+        <div class="visit-interior-strip" aria-label="What to Expect When You Arrive at VeraVita South Calgary">
+          <figure class="visit-interior-card">
+            <div class="visit-interior-media">
+              <img src="images/Clinic/veravita-reception-calgary.webp" alt="Unit 104 reception desk check-in at VeraVita Naturopathic Clinic Calgary" width="600" height="375" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="visit-interior-caption">
+              <span class="visit-interior-tag">Step 01 &middot; Unit 104 Arrival</span>
+              <h3>Front-Desk Check-In</h3>
+              <p>Step off the main floor into Unit 104 for warm check-in and instant insurance receipts.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="visit-interior-card">
+            <div class="visit-interior-media">
+              <img src="images/Clinic/veravita-waiting-lounge-calgary.webp" alt="Relaxing sage-green patient waiting lounge at VeraVita Naturopathic Clinic" width="600" height="375" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="visit-interior-caption">
+              <span class="visit-interior-tag">Step 02 &middot; Unwind</span>
+              <h3>Quiet Patient Lounge</h3>
+              <p>Relax with herbal tea or water in our peaceful waiting lounge before your visit begins.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="visit-interior-card">
+            <div class="visit-interior-media">
+              <img src="images/Clinic/veravita-iv-lounge-calgary.webp" alt="Dedicated reclining IV therapy suite and private rooms at VeraVita South Calgary" width="600" height="375" loading="lazy" decoding="async" />
+            </div>
+            <figcaption class="visit-interior-caption">
+              <span class="visit-interior-tag">Step 03 &middot; Clinical Care</span>
+              <h3>IV Lounge &amp; Private Suites</h3>
+              <p>Purpose-built reclining IV chairs and private rooms for consultations and bodywork.</p>
+            </figcaption>
+          </figure>
         </div>
       </div>
     </section>
@@ -324,7 +467,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               <span class="cfaq-icon">+</span>
             </button>
             <div class="cfaq-a">
-              <p>Your first visit includes a detailed health history review, discussion of your goals, and &mdash; depending on the discipline &mdash; functional lab requisitions or a physical assessment and hands-on treatment plan. Initial <a href="/cat-naturopathic.html" class="text-link">naturopathic consultations</a> typically run 60&ndash;75 minutes.</p>
+              <p>Your first visit includes a detailed health history review, discussion of your goals, and &mdash; depending on the discipline &mdash; functional lab requisitions or a physical assessment and hands-on treatment plan. Initial <a href="/cat-naturopathic.html" class="text-link">naturopathic consultations</a> typically run 60&ndash;90 minutes.</p>
             </div>
           </div>
 
@@ -344,17 +487,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               <span class="cfaq-icon">+</span>
             </button>
             <div class="cfaq-a">
-              <p>We offer complimentary 10&ndash;15 minute Meet &amp; Greet consultations so you can ask questions before committing. A 60-minute <a href="/cat-naturopathic.html" class="text-link">Initial Naturopathic Consultation</a> is $220 CAD. View all session fees on our <a href="/pricing.html" class="text-link">Pricing &amp; Fee Guide</a>.</p>
+              <p>We offer complimentary 10&ndash;15 minute Meet &amp; Greet consultations so you can ask questions before committing. A 60-minute <a href="/cat-naturopathic.html" class="text-link">Initial Naturopathic Consultation</a> is $220 CAD, <a href="/service-glp1-consultation.html" class="text-link">GLP-1 Consultations</a> are $150 CAD, and <a href="/service-bhrt.html" class="text-link">Bioidentical HRT</a> or <a href="/service-iron-infusion.html" class="text-link">IV Iron Transfusions</a> are $450 CAD. View all session fees on our <a href="/pricing.html" class="text-link">Pricing &amp; Fee Guide</a>.</p>
             </div>
           </div>
 
           <div class="cfaq-item">
             <button class="cfaq-q" type="button" aria-expanded="false">
-              <span>Do you offer IV therapy and NAD+ infusions in Calgary?</span>
+              <span>Do you offer IV therapy, Iron Transfusions, and NAD+ infusions in Calgary?</span>
               <span class="cfaq-icon">+</span>
             </button>
             <div class="cfaq-a">
-              <p>Yes. VeraVita offers a full menu of <a href="/cat-iv-therapy.html" class="text-link">IV Therapy in South Calgary</a>, including <a href="/service-nad-iv.html" class="text-link">NAD+ infusions</a>, Myers&rsquo; Cocktail, glutathione, high-dose Vitamin C, and <a href="/service-vitamin-injections.html" class="text-link">vitamin injections</a>.</p>
+              <p>Yes. VeraVita offers a full menu of <a href="/cat-iv-therapy.html" class="text-link">IV Therapy in South Calgary</a>, including monitored <a href="/service-iron-infusion.html" class="text-link">IV Iron Transfusions</a>, <a href="/service-nad-iv.html" class="text-link">NAD+ infusions</a>, Myers&rsquo; Cocktail, glutathione, high-dose Vitamin C, and <a href="/service-vitamin-injections.html" class="text-link">vitamin injections</a>.</p>
             </div>
           </div>
 

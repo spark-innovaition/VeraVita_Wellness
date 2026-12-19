@@ -20,7 +20,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <link rel="canonical" href="https://www.veravitaclinic.com/cat-iv-therapy.html" />
   <meta property="og:title" content="Lab Testing, Iron Infusions &amp; IV Therapy in Calgary | VeraVita Clinic" />
   <meta property="og:description" content="Personalized IV nutrient drips, IV Iron Transfusions, DUTCH Hormone Testing, NAD+ infusions, and vitamin B12/D3 injections in South Calgary." />
-  <meta property="og:image" content="https://www.veravitaclinic.com/images/Service%20Hero%20secion%20images/IV%2016-9.webp" />
+  <meta property="og:image" content="https://www.veravitaclinic.com/images/Clinic/veravita-iv-lounge-calgary.webp" />
   <meta property="og:type" content="website" />
 
   <!-- FONTS & MODULAR CORE STYLES -->
@@ -38,6 +38,120 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <link rel="preload" as="image" href="images/Service%20Hero%20secion%20images/IV%2016-9.webp" media="(min-width: 769px)" fetchpriority="high" />
   <link rel="preload" as="image" href="images/Service%20Hero%20secion%20images/IV%209-16.webp" media="(max-width: 768px)" fetchpriority="high" />
 
+  <!-- IV SUITE SHOWCASE & ILLUSTRATED JOURNEY SCOPED STYLES -->
+  <style>
+    .iv-suite-showcase {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.35rem;
+      margin: 0 auto 2.75rem;
+    }
+    .iv-suite-card {
+      background: #FFFFFF;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid rgba(114, 140, 105, 0.16);
+      box-shadow: 0 10px 28px rgba(26, 43, 32, 0.05);
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.35s ease, box-shadow 0.35s ease;
+    }
+    .iv-suite-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 34px rgba(26, 43, 32, 0.1);
+    }
+    .iv-suite-media {
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background: #EDEAE3;
+    }
+    .iv-suite-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.55s ease;
+    }
+    .iv-suite-card:hover .iv-suite-media img {
+      transform: scale(1.04);
+    }
+    .iv-suite-caption {
+      padding: 1rem 1.2rem 1.15rem;
+    }
+    .iv-suite-tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #728C69;
+      margin-bottom: 0.2rem;
+    }
+    .iv-suite-caption h3 {
+      font-family: 'Libre Caslon Text', serif;
+      font-size: 1.04rem;
+      color: #1F2E23;
+      margin: 0 0 0.25rem;
+    }
+    .iv-suite-caption p {
+      font-size: 0.87rem;
+      color: #5A675D;
+      line-height: 1.5;
+      margin: 0;
+    }
+    .journey-panel-split {
+      display: grid;
+      grid-template-columns: 1.45fr 1fr;
+      gap: 2rem;
+      align-items: start;
+    }
+    .journey-panel-figure {
+      margin: 0;
+      background: #FAF8F4;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid rgba(114, 140, 105, 0.16);
+      position: sticky;
+      top: 6rem;
+    }
+    .journey-panel-figure img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      display: block;
+    }
+    .journey-panel-figure img.img-portrait-crop {
+      object-position: center 25%;
+    }
+    .journey-panel-figure figcaption {
+      padding: 0.85rem 1.05rem;
+      font-size: 0.83rem;
+      color: #4F5D52;
+      line-height: 1.45;
+      border-top: 1px solid rgba(114, 140, 105, 0.12);
+    }
+    .journey-panel-figure figcaption strong {
+      color: #1F2E23;
+      display: block;
+      margin-bottom: 0.15rem;
+      font-size: 0.86rem;
+    }
+    @media (max-width: 960px) {
+      .iv-suite-showcase {
+        grid-template-columns: 1fr;
+        gap: 1.1rem;
+      }
+      .journey-panel-split {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+      }
+      .journey-panel-figure {
+        position: static;
+      }
+    }
+  </style>
+
   <!-- STRUCTURED DATA: IV THERAPY & LAB TESTING -->
   <script type="application/ld+json">
   {
@@ -45,7 +159,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     "@type": "MedicalBusiness",
     "name": "VeraVita Naturopathic Clinic — Lab Testing & IV Therapy",
     "url": "https://www.veravitaclinic.com/cat-iv-therapy.html",
-    "image": "https://www.veravitaclinic.com/images/Logo/logo.webp",
+    "image": [
+      "https://www.veravitaclinic.com/images/Logo/logo.webp",
+      "https://www.veravitaclinic.com/images/Clinic/veravita-iv-lounge-calgary.webp",
+      "https://www.veravitaclinic.com/images/Clinic/veravita-iv-infusion-care.webp",
+      "https://www.veravitaclinic.com/images/Clinic/veravita-iv-vials-prep.webp",
+      "https://www.veravitaclinic.com/images/Clinic/veravita-vitamin-injection.webp"
+    ],
     "telephone": "+1-587-585-2524",
     "address": {
       "@type": "PostalAddress",
@@ -366,16 +486,52 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </section>
 
-  <!-- INTERACTIVE TABBED IV THERAPY JOURNEY -->
+  <!-- INTERACTIVE TABBED IV THERAPY JOURNEY + REAL CLINIC SHOWCASE -->
   <section class="journey-section" id="iv-journey">
     <div class="container">
       <div class="journey-header">
         <div class="botanical-divider" aria-hidden="true">
           <svg width="24" height="24" viewBox="0 0 100 100"><use href="#art-veravita-leaf"/></svg>
         </div>
-        <span class="section-label">Patient Guide</span>
+        <span class="section-label">Inside Our South Calgary IV Suite &middot; Patient Guide</span>
         <h2>Your IV Therapy <em>Journey</em></h2>
-        <p>To help ensure your IV treatment is safe and comfortable, please review the following instructions before, during, and after your appointment.</p>
+        <p>Every infusion is compounded cleanly and monitored in our natural-light South Calgary IV lounge. Review what to expect before, during, and after your visit.</p>
+      </div>
+
+      <!-- 3-PHOTO REAL IV SUITE SHOWCASE -->
+      <div class="iv-suite-showcase" aria-label="Inside VeraVita IV Therapy Lounge">
+        <figure class="iv-suite-card">
+          <div class="iv-suite-media">
+            <img src="images/Clinic/veravita-iv-vials-prep.webp" alt="Pharmaceutical-grade IV vitamins and minerals prepared at VeraVita Naturopathic Clinic Calgary" width="600" height="375" loading="lazy" decoding="async" />
+          </div>
+          <figcaption class="iv-suite-caption">
+            <span class="iv-suite-tag">01 &middot; Sterile Compounding</span>
+            <h3>Lab-Guided Formulations</h3>
+            <p>Therapeutic-grade vitamins, minerals, glutathione, NAD+, and iron tailored to your bloodwork.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="iv-suite-card">
+          <div class="iv-suite-media">
+            <img src="images/Clinic/veravita-iv-infusion-care.webp" alt="Licensed clinician administering a sterile IV infusion at VeraVita Clinic in South Calgary" width="600" height="375" loading="lazy" decoding="async" />
+          </div>
+          <figcaption class="iv-suite-caption">
+            <span class="iv-suite-tag">02 &middot; Licensed Clinicians</span>
+            <h3>Gentle, Monitored Care</h3>
+            <p>Administered directly by our licensed ND and dual ND/NP clinicians with attentive monitoring.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="iv-suite-card">
+          <div class="iv-suite-media">
+            <img src="images/Clinic/veravita-iv-lounge-calgary.webp" alt="Dedicated reclining IV therapy lounge chairs at VeraVita Naturopathic Clinic Calgary" width="600" height="375" loading="lazy" decoding="async" />
+          </div>
+          <figcaption class="iv-suite-caption">
+            <span class="iv-suite-tag">03 &middot; Reclining IV Lounge</span>
+            <h3>Calm South Calgary Suite</h3>
+            <p>Unwind in spacious reclining chairs with warm pillows, herbal tea, and natural window light.</p>
+          </figcaption>
+        </figure>
       </div>
 
       <div class="journey-tabs-container">
@@ -418,52 +574,96 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="journey-tabs-content">
           <!-- Panel 1 -->
           <div class="journey-panel active" id="tab-before" role="tabpanel">
-            <h3><i class="fa-solid fa-clipboard-list"></i> Before Your Treatment</h3>
-            <ul class="journey-list">
-              <li><strong>Eat a meal before your appointment.</strong> This can help maintain stable blood sugar levels during your treatment.</li>
-              <li><strong>Hydrate well.</strong> Drink at least 1 L (approximately 4 cups) of water before your appointment, unless you have been advised to restrict your fluid intake.</li>
-              <li><strong>First IV treatment:</strong> If this is your first IV treatment with us, please obtain a urine sample cup from our front desk and provide a urine sample. A urine dipstick may be performed as part of your initial assessment.</li>
-              <li><strong>Bring a snack.</strong> We recommend bringing a snack in case you need something to eat during or after your treatment. Protein bars may also be available for purchase at the clinic.</li>
-              <li><strong>Bring recent relevant bloodwork</strong> or other medical information that may be helpful for your practitioner.</li>
-              <li><strong>Wear comfortable, loose-fitting clothing.</strong> Avoid tight belts, scarves, shapewear, or other clothing that may restrict circulation or make access to your arm difficult.</li>
-              <li><strong>Avoid strenuous exercise before your appointment.</strong> Please allow yourself time to arrive and rest before your treatment, as physical activity can temporarily affect your blood pressure and other vital signs. If possible, use the elevator rather than taking the stairs immediately before your appointment.</li>
-              <li><strong>Tell your practitioner about your medications and supplements.</strong> Please advise us of all current prescription medications, over-the-counter medications, supplements, and any recent changes in dosage.</li>
-            </ul>
+            <div class="journey-panel-split">
+              <div>
+                <h3><i class="fa-solid fa-clipboard-list"></i> Before Your Treatment</h3>
+                <ul class="journey-list">
+                  <li><strong>Eat a meal before your appointment.</strong> This can help maintain stable blood sugar levels during your treatment.</li>
+                  <li><strong>Hydrate well.</strong> Drink at least 1 L (approximately 4 cups) of water before your appointment, unless you have been advised to restrict your fluid intake.</li>
+                  <li><strong>First IV treatment:</strong> If this is your first IV treatment with us, please obtain a urine sample cup from our front desk and provide a urine sample. A urine dipstick may be performed as part of your initial assessment.</li>
+                  <li><strong>Bring a snack.</strong> We recommend bringing a snack in case you need something to eat during or after your treatment. Protein bars may also be available for purchase at the clinic.</li>
+                  <li><strong>Bring recent relevant bloodwork</strong> or other medical information that may be helpful for your practitioner.</li>
+                  <li><strong>Wear comfortable, loose-fitting clothing.</strong> Avoid tight belts, scarves, shapewear, or other clothing that may restrict circulation or make access to your arm difficult.</li>
+                  <li><strong>Avoid strenuous exercise before your appointment.</strong> Please allow yourself time to arrive and rest before your treatment, as physical activity can temporarily affect your blood pressure and other vital signs. If possible, use the elevator rather than taking the stairs immediately before your appointment.</li>
+                  <li><strong>Tell your practitioner about your medications and supplements.</strong> Please advise us of all current prescription medications, over-the-counter medications, supplements, and any recent changes in dosage.</li>
+                </ul>
+              </div>
+              <figure class="journey-panel-figure">
+                <img src="images/Clinic/veravita-iv-vials-prep.webp" alt="Custom IV nutrient vials and sterile preparation station at VeraVita Calgary" width="520" height="390" loading="lazy" decoding="async" />
+                <figcaption>
+                  <strong>Custom Sterile Preparation</strong>
+                  Your clinician reviews your health history, vitals, and recent bloodwork before preparing your individualized IV bag.
+                </figcaption>
+              </figure>
+            </div>
           </div>
 
           <!-- Panel 2 -->
           <div class="journey-panel" id="tab-during" role="tabpanel">
-            <h3><i class="fa-solid fa-couch"></i> During Your Treatment</h3>
-            <ul class="journey-list">
-              <li><strong>Stay hydrated.</strong> Bring a water bottle with you. You may be advised to drink approximately 1&ndash;2 cups of water during your treatment. Water and tea are also available at the clinic.</li>
-              <li><strong>Keep your legs uncrossed</strong> during your treatment to help maintain comfortable circulation.</li>
-              <li><strong>Remain awake and responsive</strong> throughout your treatment so our team can monitor how you are feeling.</li>
-              <li><strong>You are welcome to bring a book,</strong> tablet, smartphone, or other quiet activity to enjoy during your treatment.</li>
-              <li><strong>Tell us immediately if you feel unwell.</strong> Notify your practitioner right away if you experience pain, discomfort, heart palpitations, headache, nausea, cramping, dizziness, difficulty breathing, or any other unusual symptoms. If you need immediate assistance, use the safety bell to alert our team.</li>
-              <li><strong>Keep the arm with the IV as still as possible.</strong> Avoid unnecessary movement of the arm with the IV line.</li>
-              <li><strong>Do not adjust the IV equipment.</strong> Do not change the drip rate, move the IV bag, or manipulate the IV tubing. Our clinical team will make any necessary adjustments.</li>
-            </ul>
+            <div class="journey-panel-split">
+              <div>
+                <h3><i class="fa-solid fa-couch"></i> During Your Treatment</h3>
+                <ul class="journey-list">
+                  <li><strong>Stay hydrated.</strong> Bring a water bottle with you. You may be advised to drink approximately 1&ndash;2 cups of water during your treatment. Water and tea are also available at the clinic.</li>
+                  <li><strong>Keep your legs uncrossed</strong> during your treatment to help maintain comfortable circulation.</li>
+                  <li><strong>Remain awake and responsive</strong> throughout your treatment so our team can monitor how you are feeling.</li>
+                  <li><strong>You are welcome to bring a book,</strong> tablet, smartphone, or other quiet activity to enjoy during your treatment.</li>
+                  <li><strong>Tell us immediately if you feel unwell.</strong> Notify your practitioner right away if you experience pain, discomfort, heart palpitations, headache, nausea, cramping, dizziness, difficulty breathing, or any other unusual symptoms. If you need immediate assistance, use the safety bell to alert our team.</li>
+                  <li><strong>Keep the arm with the IV as still as possible.</strong> Avoid unnecessary movement of the arm with the IV line.</li>
+                  <li><strong>Do not adjust the IV equipment.</strong> Do not change the drip rate, move the IV bag, or manipulate the IV tubing. Our clinical team will make any necessary adjustments.</li>
+                </ul>
+              </div>
+              <figure class="journey-panel-figure">
+                <img src="images/Clinic/veravita-iv-lounge-calgary.webp" alt="Reclining chairs inside the VeraVita IV Therapy lounge in South Calgary" width="520" height="390" loading="lazy" decoding="async" />
+                <figcaption>
+                  <strong>Relax in Our Reclining IV Lounge</strong>
+                  Settle in with water or herbal tea while our clinical team monitors your infusion rate and comfort.
+                </figcaption>
+              </figure>
+            </div>
           </div>
 
           <!-- Panel 3 -->
           <div class="journey-panel" id="tab-after" role="tabpanel">
-            <h3><i class="fa-solid fa-glass-water"></i> After Your Treatment</h3>
-            <ul class="journey-list">
-              <li><strong>Continue to hydrate.</strong> Unless otherwise directed by your practitioner, drink approximately 2&ndash;4 additional glasses of water after your treatment.</li>
-              <li><strong>Eat a meal after your treatment</strong> to help maintain your energy and blood sugar levels.</li>
-              <li><strong>Monitor your IV insertion site.</strong> Contact the clinic if the area becomes increasingly hot, red, swollen, itchy, painful, or if you develop a rash or fever.</li>
-            </ul>
+            <div class="journey-panel-split">
+              <div>
+                <h3><i class="fa-solid fa-glass-water"></i> After Your Treatment</h3>
+                <ul class="journey-list">
+                  <li><strong>Continue to hydrate.</strong> Unless otherwise directed by your practitioner, drink approximately 2&ndash;4 additional glasses of water after your treatment.</li>
+                  <li><strong>Eat a meal after your treatment</strong> to help maintain your energy and blood sugar levels.</li>
+                  <li><strong>Monitor your IV insertion site.</strong> Contact the clinic if the area becomes increasingly hot, red, swollen, itchy, painful, or if you develop a rash or fever.</li>
+                </ul>
+              </div>
+              <figure class="journey-panel-figure">
+                <img src="images/Clinic/veravita-iv-infusion-care.webp" alt="Attentive clinical IV care and post-infusion site check at VeraVita Calgary" width="520" height="390" loading="lazy" decoding="async" />
+                <figcaption>
+                  <strong>Post-Infusion Check &amp; Next Steps</strong>
+                  We dress your IV site cleanly and confirm you feel steady and refreshed before heading out.
+                </figcaption>
+              </figure>
+            </div>
           </div>
 
           <!-- Panel 4 -->
           <div class="journey-panel" id="tab-support" role="tabpanel">
-            <h3><i class="fa-solid fa-headset"></i> If You Have Concerns</h3>
-            <ul class="journey-list">
-              <li><strong>Please contact the clinic as soon as possible</strong> if you have concerns following your IV treatment.</li>
-              <li><strong>If you experience severe symptoms,</strong> significant difficulty breathing, chest pain, loss of consciousness, or another medical emergency, call 911 or seek emergency medical care immediately.</li>
-              <li><strong>For non-emergency health advice after clinic hours,</strong> you can contact Alberta Health Link at 811.</li>
-              <li><strong>If you are unsure whether a symptom is concerning,</strong> please seek medical advice rather than waiting for your next appointment.</li>
-            </ul>
+            <div class="journey-panel-split">
+              <div>
+                <h3><i class="fa-solid fa-headset"></i> If You Have Concerns</h3>
+                <ul class="journey-list">
+                  <li><strong>Please contact the clinic as soon as possible</strong> if you have concerns following your IV treatment.</li>
+                  <li><strong>If you experience severe symptoms,</strong> significant difficulty breathing, chest pain, loss of consciousness, or another medical emergency, call 911 or seek emergency medical care immediately.</li>
+                  <li><strong>For non-emergency health advice after clinic hours,</strong> you can contact Alberta Health Link at 811.</li>
+                  <li><strong>If you are unsure whether a symptom is concerning,</strong> please seek medical advice rather than waiting for your next appointment.</li>
+                </ul>
+              </div>
+              <figure class="journey-panel-figure">
+                <img src="images/Clinic/veravita-vitamin-injection.webp" alt="Clinician administering a quick intramuscular vitamin injection at VeraVita Calgary" width="520" height="390" class="img-portrait-crop" loading="lazy" decoding="async" />
+                <figcaption>
+                  <strong>Direct Clinic Support: (587) 585-2524</strong>
+                  Have a follow-up question or looking for quick 15-minute B12, D3, or NAD IM maintenance shots between IVs? Reach out anytime.
+                </figcaption>
+              </figure>
+            </div>
           </div>
         </div>
       </div>
