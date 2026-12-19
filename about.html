@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <!-- Google Tag Manager -->
@@ -30,13 +30,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/styles.css" />
 
-  <!-- PERFORMANCE: NON-RENDER-BLOCKING FONT AWESOME -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" media="print" onload="this.media='all'" />
-  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" /></noscript>
-
-  <!-- PERFORMANCE: SMART DEVICE-SPLIT HERO PRELOADING -->
-  <link rel="preload" as="image" href="images/About%20page%20hero%20-%20Desktop.webp" media="(min-width: 769px)" fetchpriority="high" />
-  <link rel="preload" as="image" href="images/About%20page%20hero%20-%20Mobile.webp" media="(max-width: 768px)" fetchpriority="high" />
+  <!-- PERFORMANCE: HERO IMAGE PRELOADING -->
+  <link rel="preload" as="image" href="images/Clinic/veravita-reception-calgary.webp" fetchpriority="high" />
 
   <!-- CLINIC GALLERY SCOPED STYLES -->
   <style>
@@ -179,6 +174,170 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     }
   }
   </script>
+  <style id="about-hero-upgrade">
+    /* Prevent horizontal scrollbars during image reveal across all viewports */
+    .hero-split, .hs-section {
+      overflow-x: clip;
+    }
+
+    /* Desktop & Ultrawide (1201px+): 38% text / 62% photo */
+    .hs-left {
+      flex: 0 0 38% !important;
+      width: 38% !important;
+      min-width: 440px;
+      max-width: none !important;
+      padding-right: clamp(1.5rem, 3vw, 3rem) !important;
+      position: relative;
+      z-index: 2;
+    }
+    .hs-right {
+      flex: 1 1 62% !important;
+      width: 62% !important;
+      background-image: url('images/Clinic/veravita-reception-calgary.webp') !important;
+      background-position: center center !important;
+      background-size: cover !important;
+      clip-path: polygon(6% 0, 100% 0, 100% 100%, 0% 100%) !important;
+      will-change: transform, opacity;
+      animation: hsImageReveal 1s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    /* Staggered left-side entrance animations */
+    @keyframes hsFadeUp {
+      from { opacity: 0; transform: translate3d(0, 20px, 0); }
+      to   { opacity: 1; transform: translate3d(0, 0, 0); }
+    }
+    @keyframes hsFadeUpCompact {
+      from { opacity: 0; transform: translate3d(0, 12px, 0); }
+      to   { opacity: 1; transform: translate3d(0, 0, 0); }
+    }
+    @keyframes hsImageReveal {
+      from { opacity: 0.45; transform: scale(1.03); }
+      to   { opacity: 1; transform: scale(1); }
+    }
+    @keyframes hsImageFade {
+      from { opacity: 0; }
+      to   { opacity: 1; }
+    }
+    @keyframes hsLeafFloat {
+      0%, 100% { transform: translate3d(0, 0, 0) rotate(0deg); }
+      50%      { transform: translate3d(0, -8px, 0) rotate(2deg); }
+    }
+
+    .hs-left > *:not(svg) {
+      opacity: 0;
+      will-change: transform, opacity;
+      animation: hsFadeUp 0.72s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .hs-left > *:nth-child(1) { animation-delay: 0.06s; }
+    .hs-left > *:nth-child(2) { animation-delay: 0.16s; }
+    .hs-left > *:nth-child(3) { animation-delay: 0.26s; }
+    .hs-left > *:nth-child(4) { animation-delay: 0.36s; }
+    .hs-left > *:nth-child(5) { animation-delay: 0.46s; }
+    .hs-left > *:nth-child(6) { animation-delay: 0.56s; }
+
+    .hs-left svg {
+      animation: hsLeafFloat 6s ease-in-out infinite;
+    }
+
+    /* Laptop (961px - 1200px): balanced 44% / 56% so text never wraps tightly */
+    @media (max-width: 1200px) and (min-width: 961px) {
+      .hs-left {
+        flex: 0 0 44% !important;
+        width: 44% !important;
+        min-width: 0 !important;
+        padding-right: 2rem !important;
+      }
+      .hs-right {
+        flex: 1 1 56% !important;
+        width: 56% !important;
+        clip-path: polygon(5% 0, 100% 0, 100% 100%, 0% 100%) !important;
+      }
+    }
+
+    /* Tablet (601px - 960px): stacked layout + crisp image height */
+    @media (max-width: 960px) {
+      .hs-left {
+        flex: 1 1 100% !important;
+        width: 100% !important;
+        min-width: 0 !important;
+        padding-right: 1.5rem !important;
+      }
+      .hs-right {
+        flex: 1 1 100% !important;
+        width: 100% !important;
+        min-height: 360px !important;
+        clip-path: none !important;
+        animation: hsImageFade 0.7s ease-out both;
+      }
+      .hs-left > *:not(svg) {
+        animation-name: hsFadeUpCompact;
+        animation-duration: 0.55s;
+      }
+      .hs-left > *:nth-child(1) { animation-delay: 0.04s; }
+      .hs-left > *:nth-child(2) { animation-delay: 0.11s; }
+      .hs-left > *:nth-child(3) { animation-delay: 0.18s; }
+      .hs-left > *:nth-child(4) { animation-delay: 0.25s; }
+      .hs-left > *:nth-child(5) { animation-delay: 0.32s; }
+      .hs-left > *:nth-child(6) { animation-delay: 0.39s; }
+    }
+
+    /* Phone (<= 600px): faster, lighter entrance + centered reception framing */
+    @media (max-width: 600px) {
+      .hs-right {
+        min-height: 260px !important;
+        background-position: 55% center !important;
+      }
+      .hs-left svg {
+        animation: none !important;
+      }
+    }
+
+    /* Accessibility: respect reduced-motion OS setting */
+    @media (prefers-reduced-motion: reduce) {
+      .hs-left > *, .hs-right, .hs-left svg {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+  </style>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style id="about-crop-fix">
+    /* Keep heads completely visible in founder circle & practitioner cards */
+    img[src*="Practitioner"],
+    .team-card img,
+    .prac-card img,
+    .about-team-card img {
+      object-fit: cover !important;
+      object-position: center top !important;
+    }
+
+    /* Balanced 16:9 height for the two stacked Mission & Governance photos */
+    img[src*="dr-jill-nazar-consultation-calgary.webp"],
+    img[src*="veravita-iv-infusion-care.webp"] {
+      width: 100% !important;
+      height: auto !important;
+      aspect-ratio: 16 / 9 !important;
+      object-fit: cover !important;
+      object-position: center 20% !important;
+    }
+
+    div:has(> img[src*="dr-jill-nazar-consultation-calgary.webp"]),
+    div:has(> img[src*="veravita-iv-infusion-care.webp"]) {
+      height: auto !important;
+      max-height: none !important;
+    }
+
+    /* Prevent the left Mission card from stretching with a huge empty gap */
+    *:has(> div > img[src*="dr-jill-nazar-consultation-calgary.webp"]) {
+      align-items: center !important;
+    }
+    *:has(> div > img[src*="dr-jill-nazar-consultation-calgary.webp"]) > :first-child {
+      height: fit-content !important;
+      justify-content: flex-start !important;
+      gap: 1.5rem !important;
+    }
+  </style>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -342,12 +501,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="clinic-gallery-grid">
         <figure class="clinic-gallery-card">
           <div class="clinic-gallery-media">
-            <img src="images/Clinic/veravita-reception-calgary.webp" alt="Warm patient check-in at VeraVita Naturopathic Clinic reception desk in South Calgary" width="600" height="450" loading="lazy" decoding="async" />
+            <img src="images/Clinic/dr-jill-nazar-consultation-calgary.webp" alt="Dr. Jill Nazar, ND conducting a one-on-one naturopathic consultation at VeraVita Calgary" width="600" height="450" style="object-position: center 22%;" loading="lazy" decoding="async" />
           </div>
           <figcaption class="clinic-gallery-caption">
-            <span class="clinic-gallery-tag">Arrival</span>
-            <h3>Welcoming Reception</h3>
-            <p>Easy check-in, supplement dispensary support, and extended-health insurance receipts.</p>
+            <span class="clinic-gallery-tag">Consultations</span>
+            <h3>Unhurried 1-on-1 Care</h3>
+            <p>60-to-90-minute assessments focused on functional labs, hormones, and root-cause answers.</p>
           </figcaption>
         </figure>
 

@@ -83,6 +83,55 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     ]
   }
   </script>
+  <style id="home-cta-btn-fix">
+    .btn-on-dark {
+      background-color: #728C69 !important;
+      color: #FFFFFF !important;
+      border: 1px solid rgba(255, 255, 255, 0.22) !important;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+    }
+    .btn-on-dark:hover {
+      background-color: #849F7A !important;
+      color: #FFFFFF !important;
+    }
+    .btn-on-dark .btn-ihb-blob {
+      background-color: #5F7856 !important;
+    }
+  </style>
+  <style id="home-hero-seam-fix">
+    /* Outer full-width wrapper: transparent, pulled over the seam */
+    div:has(> div > .hp-trust-item) {
+      background: transparent !important;
+      background-color: transparent !important;
+      border: none !important;
+      box-shadow: none !important;
+      position: relative !important;
+      z-index: 10 !important;
+      margin-top: -36px !important;
+      margin-bottom: -36px !important;
+    }
+
+    /* Inner floating pill bar: restore crisp white card, rounded corners & shadow */
+    div:has(> .hp-trust-item) {
+      background: #FFFFFF !important;
+      background-color: #FFFFFF !important;
+      border: 1px solid rgba(26, 46, 30, 0.08) !important;
+      border-radius: 16px !important;
+      box-shadow: 0 12px 32px -12px rgba(26, 46, 30, 0.14) !important;
+      padding: 1.1rem 2rem !important;
+      width: fit-content !important;
+      max-width: 92% !important;
+      margin: 0 auto !important;
+    }
+
+    /* Keep the cream section directly beneath seamless */
+    section.condition-router#conditions {
+      background-color: #FAF9F6 !important;
+      border-top: none !important;
+      padding-top: 5.5rem !important;
+      margin-top: 0 !important;
+    }
+  </style>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -497,7 +546,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <svg class="cert-banner-artwork" viewBox="0 0 280 300" aria-hidden="true"><use href="#art-botanical-branch"/></svg>
         <div class="wcu-cert-left" style="position:relative;z-index:1;">
           <h3 class="wcu-cert-title">Book your complimentary 15-minute Meet &amp; Greet or initial visit</h3>
-          <a href="https://veravitanaturopathicclinic.janeapp.com/" target="_blank" rel="noopener" class="btn-ihb btn-ihb--primary" style="margin-top:1.25rem;width:fit-content;">
+          <a href="https://veravitanaturopathicclinic.janeapp.com/" target="_blank" rel="noopener" class="btn-ihb btn-ihb--primary btn-on-dark" style="margin-top:1.25rem;width:fit-content;">
             <span class="btn-ihb-blob"></span>
             <span class="btn-ihb-default">Book online via Jane App</span>
             <span class="btn-ihb-reveal"><i class="fa-solid fa-arrow-right"></i> Book online via Jane App</span>
