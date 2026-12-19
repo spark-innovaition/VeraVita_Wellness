@@ -736,3 +736,54 @@ body[class*="svc-"] img[src*="roksana"]:hover {
   }
 }
 /* === END MOBILE TWO-PRACTITIONER AVATAR OVERLAP === */
+
+/* === MOBILE HOMEPAGE TEAM: 2-COLUMN GRID INSTEAD OF SLIDER === */
+@media (max-width: 768px) {
+  .team-section .full-width-track {
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 0.75rem !important;
+    overflow: visible !important;
+    scroll-snap-type: none !important;
+    padding: 0 1rem !important;
+    width: 100% !important;
+    transform: none !important;
+  }
+
+  .team-section .team-card-large {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 3 / 4 !important;
+    border-radius: 14px !important;
+    margin: 0 !important;
+    overflow: hidden !important;
+    position: relative !important;
+  }
+
+  .team-section .team-card-large img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center top !important;
+    display: block !important;
+  }
+
+  .team-section .team-card-large .tc-info {
+    padding: 0.65rem 0.5rem !important;
+    gap: 0.1rem !important;
+  }
+
+  .team-section .team-card-large .tc-name {
+    font-size: 0.92rem !important;
+    line-height: 1.2 !important;
+  }
+
+  .team-section .team-card-large .tc-title {
+    font-size: 0.62rem !important;
+    letter-spacing: 0.04em !important;
+    line-height: 1.2 !important;
+  }
+}
+/* === END MOBILE HOMEPAGE TEAM GRID === */
