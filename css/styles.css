@@ -697,3 +697,42 @@ body[class*="svc-"] img[src*="roksana"]:hover {
   }
 }
 /* === END MOBILE SUB-SERVICE LEAD PRACTITIONER CARD REDESIGN === */
+
+/* === MOBILE TWO-PRACTITIONER AVATAR OVERLAP === */
+@media (max-width: 768px) {
+  body .svc-lead-card .svc-lead-left .svc-lead-avatars,
+  .svc-lead-avatars {
+    display: inline-flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: auto !important;
+    height: auto !important;
+    gap: 0 !important;
+    margin: 0 auto 0.25rem !important;
+    padding: 0 !important;
+  }
+
+  body .svc-lead-card .svc-lead-left .svc-lead-avatars .svc-lead-avatar,
+  .svc-lead-avatars .svc-lead-avatar {
+    display: block !important;
+    width: 86px !important;
+    height: 86px !important;
+    min-width: 86px !important;
+    max-width: 86px !important;
+    border-radius: 50% !important;
+    object-fit: cover !important;
+    object-position: center top !important;
+    border: 3px solid #FFFFFF !important;
+    box-shadow: 0 4px 12px rgba(26, 46, 30, 0.14) !important;
+    margin: 0 !important;
+    position: relative !important;
+  }
+
+  body .svc-lead-card .svc-lead-left .svc-lead-avatars .svc-lead-avatar:nth-child(2),
+  .svc-lead-avatars .svc-lead-avatar:nth-child(2) {
+    margin-left: -20px !important;
+  }
+}
+/* === END MOBILE TWO-PRACTITIONER AVATAR OVERLAP === */
