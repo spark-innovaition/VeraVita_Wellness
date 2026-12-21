@@ -32,7 +32,7 @@ export const VERAVITA_PRACTITIONERS = [
     image: 'images/Practitioner%20Main%20page/Dr.%20Jill%20Nazar,%20ND.webp',
     alt: 'Dr. Jill Nazar, ND',
     aboutDesc: 'Specialises in naturopathic medicine, functional lab testing, IV nutrient therapy, and pediatric care.',
-    pracDesc: "Former Pediatric Medical Doctor with over a decade of experience, now leading VeraVita's naturopathic programs with a whole-body, evidence-informed approach."
+    pracDesc: 'Former Pediatric Medical Doctor with over a decade of experience, now leading VeraVita\'s naturopathic programs with a whole-body, evidence-informed approach.'
   },
   {
     name: 'Dr. Roksana Nor, ND, NP',
@@ -84,7 +84,7 @@ export const VERAVITA_PRACTITIONERS = [
     image: 'images/Practitioner%20Main%20page/Jianing%20Chen.webp',
     alt: 'Jianing Chen',
     aboutDesc: 'Experienced practitioner blending therapeutic massage and Traditional Chinese Medicine for integrative healing and pain relief.',
-    pracDesc: "With nearly 20 years of holistic healing experience, Jianing specializes in women's health, breast lymphatic drainage, pediatric wellness, and complex pain management through an integration of Acupuncture, TCM, and Massage Therapy."
+    pracDesc: 'With nearly 20 years of holistic healing experience, Jianing specializes in women\'s health, breast lymphatic drainage, pediatric wellness, and complex pain management through an integration of Acupuncture, TCM, and Massage Therapy.'
   },
   {
     name: 'Miranda Wolfe, RMT',
@@ -110,19 +110,6 @@ export const VERAVITA_PRACTITIONERS = [
     image: 'images/Practitioner%20Main%20page/Amy%20lutz%20Main%20page.webp',
     alt: 'Amy Lutz, MOMSc',
     aboutDesc: 'Gentle, hands-on osteopathic care rooted in classical principles to restore balance and support natural healing.',
-    pracDesc: "With 12 years of nursing experience and 4,200 hours of osteopathic training, Amy offers gentle, hands-on care to restore balance, improve mobility, and support the body's natural healing."
-  },
-  {
-    name: 'Larissa Harper, MOT, BSc (Kin)',
-    shortName: 'Larissa Harper',
-    shortTitle: 'MOT, BSc (Kin)',
-    aboutRole: 'Manual Osteopathic Therapist',
-    role: 'Manual Osteopathic Therapist',
-    url: '/larissa-harper.html',
-    bookingUrl: 'https://veravitanaturopathicclinic.janeapp.com/locations/veravita-naturopathic-clinic/book#/staff_member/36',
-    image: 'images/Practitioner%20Main%20page/Larissa%20Harper.webp',
-    alt: 'Larissa Harper, MOT, BSc (Kin)',
-    aboutDesc: 'Kinesiology-informed, client-centred manual osteopathy focused on uncovering root causes of pain and dysfunction.',
-    pracDesc: 'With a background in Kinesiology and a compassionate, client-centered approach, Larissa looks beyond surface symptoms to address the root factors contributing to pain and dysfunction.'
+    pracDesc: 'With 12 years of nursing experience and 4,200 hours of osteopathic training, Amy offers gentle, hands-on care to restore balance, improve mobility, and support the body\'s natural healing.'
   }
 ];

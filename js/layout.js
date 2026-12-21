@@ -1,4 +1,4 @@
-﻿/* ============================================
+/* ============================================
    VeraVita Clinic — Global Layout Injection
    Botanical SVGs, Navbar, Footer, Team Sync, Mobile Bar
    ============================================ */
@@ -132,7 +132,7 @@ function injectNavbar() {
                 </a>
                 <a href="/cat-osteopathy.html" class="nav-dd-item">
                   <div class="nav-dd-icon"><i class="fa-solid fa-person-rays"></i></div>
-                  <div class="nav-dd-text"><strong>Osteopathy</strong><span>Leads: Amy Lutz &amp; Larissa Harper</span></div>
+                  <div class="nav-dd-text"><strong>Osteopathy</strong><span>Lead: Amy Lutz</span></div>
                 </a>
 
                 <div class="nav-dd-footer">
