@@ -190,26 +190,6 @@
                               "aboutDesc":  "Kinesiology-informed, client-centred manual osteopathy focused on uncovering root causes of pain and dysfunction.",
                               "pracDesc":  "With a background in Kinesiology and a compassionate, client-centered approach, Larissa looks beyond surface symptoms to address the root factors contributing to pain and dysfunction.",
                               "redirectTo":  "/cat-osteopathy.html"
-                          },
-                          {
-                              "id":  "jane-doe",
-                              "active":  true,
-                              "departments":  [
-                                                  "naturopathic"
-                                              ],
-                              "name":  "Dr. Jane Doe, ND",
-                              "shortName":  "Dr. Jane Doe",
-                              "navName":  "Dr. Jane Doe",
-                              "shortTitle":  "Naturopathic Doctor",
-                              "aboutRole":  "Naturopathic Doctor",
-                              "role":  "Naturopathic Doctor",
-                              "url":  "/jane-doe.html",
-                              "bookingUrl":  "https://veravitanaturopathicclinic.janeapp.com/#/staff_member/99",
-                              "image":  "images/Practitioner%20Main%20page/Jane%20Doe.webp",
-                              "alt":  "Dr. Jane Doe, ND",
-                              "aboutDesc":  "Dedicated clinical practitioner providing evidence-informed, patient-centered care at VeraVita Naturopathic Clinic in South Calgary.",
-                              "pracDesc":  "Providing compassionate, root-cause clinical care tailored to your health and recovery goals at VeraVita in South Calgary.",
-                              "redirectTo":  "/cat-naturopathic.html"
                           }
                       ]
 }

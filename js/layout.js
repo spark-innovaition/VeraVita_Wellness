@@ -116,7 +116,7 @@ function injectNavbar() {
 
                 <a href="/cat-naturopathic.html" class="nav-dd-item">
                   <div class="nav-dd-icon"><i class="fa-solid fa-leaf"></i></div>
-                  <div class="nav-dd-text"><strong>Naturopathic Medicine</strong><span>Leads: Dr. Jill Nazar, Dr. Roksana Nor &amp; Dr. Jane Doe</span></div>
+                  <div class="nav-dd-text"><strong>Naturopathic Medicine</strong><span>Leads: Dr. Jill Nazar &amp; Dr. Roksana Nor</span></div>
                 </a>
                 <a href="/cat-iv-therapy.html" class="nav-dd-item">
                   <div class="nav-dd-icon"><i class="fa-solid fa-droplet"></i></div>
