@@ -111,5 +111,18 @@ export const VERAVITA_PRACTITIONERS = [
     alt: 'Amy Lutz, MOMSc',
     aboutDesc: 'Gentle, hands-on osteopathic care rooted in classical principles to restore balance and support natural healing.',
     pracDesc: 'With 12 years of nursing experience and 4,200 hours of osteopathic training, Amy offers gentle, hands-on care to restore balance, improve mobility, and support the body\'s natural healing.'
+  },
+  {
+    name: 'Dr. Jane Doe, ND',
+    shortName: 'Dr. Jane Doe',
+    shortTitle: 'Naturopathic Doctor',
+    aboutRole: 'Naturopathic Doctor',
+    role: 'Naturopathic Doctor',
+    url: '/jane-doe.html',
+    bookingUrl: 'https://veravitanaturopathicclinic.janeapp.com/#/staff_member/99',
+    image: 'images/Practitioner%20Main%20page/Jane%20Doe.webp',
+    alt: 'Dr. Jane Doe, ND',
+    aboutDesc: 'Dedicated clinical practitioner providing evidence-informed, patient-centered care at VeraVita Naturopathic Clinic in South Calgary.',
+    pracDesc: 'Providing compassionate, root-cause clinical care tailored to your health and recovery goals at VeraVita in South Calgary.'
   }
 ];
